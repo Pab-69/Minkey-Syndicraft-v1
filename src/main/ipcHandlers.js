@@ -6,6 +6,7 @@ const offlineAuth = require('./auth/offline');
 const microsoftAuth = require('./auth/microsoft');
 const { syncMods, fetchManifest } = require('./mods/sync');
 const { launchGame } = require('./game/launch');
+const { getLatestReleaseVersion } = require('./game/vanillaVersion');
 const skinManager = require('./skins/skinManager');
 const { checkForLauncherUpdate } = require('./updateCheck');
 
@@ -149,7 +150,7 @@ function registerIpcHandlers(mainWindow) {
     return { ok: true };
   });
 
-  ipcMain.handle('game:play', async () => {
+  ipcMain.handle('game:play', async (_event, profile = 'modpack') => {
     if (isPlaying) return { ok: false, error: 'Le jeu est deja en cours de lancement.' };
 
     const account = store.get('account');
@@ -159,15 +160,30 @@ function registerIpcHandlers(mainWindow) {
 
     isPlaying = true;
     try {
-      const manifestUrl = store.get('manifestUrl') || config.DEFAULT_MANIFEST_URL;
+      let manifest;
+      let instanceDir;
 
-      sendState('checking');
-      const { manifest } = await syncMods(manifestUrl, (payload) => {
-        sendState('updating');
-        sendProgress(payload);
-      });
+      if (profile === 'vanilla') {
+        // Profil sans mods (ex: LAN entre amis) : toujours la derniere
+        // version officielle, dans son propre dossier d'instance, jamais
+        // melange avec le modpack.
+        sendState('checking', { profile });
+        const version = await getLatestReleaseVersion();
+        manifest = { minecraft: { version, type: 'release' } };
+        instanceDir = config.getVanillaInstanceDir();
+      } else {
+        instanceDir = config.getInstanceDir();
+        const manifestUrl = store.get('manifestUrl') || config.DEFAULT_MANIFEST_URL;
 
-      sendState('authenticating');
+        sendState('checking', { profile });
+        const result = await syncMods(manifestUrl, (payload) => {
+          sendState('updating', { profile });
+          sendProgress({ ...payload, profile });
+        });
+        manifest = result.manifest;
+      }
+
+      sendState('authenticating', { profile });
       let authorization;
       if (account.type === 'microsoft') {
         const fresh = await microsoftAuth.getFreshAuthorization();
@@ -176,33 +192,36 @@ function registerIpcHandlers(mainWindow) {
         authorization = offlineAuth.getOfflineAuth(account.username);
       }
 
-      await skinManager.syncSkinToInstance(authorization.name);
+      if (profile !== 'vanilla') {
+        await skinManager.syncSkinToInstance(authorization.name);
+      }
 
-      sendState('preparing');
+      sendState('preparing', { profile });
       const { minGb, maxGb } = { minGb: store.get('memoryMinGb'), maxGb: store.get('memoryMaxGb') };
       const { process: gameProcess } = await launchGame({
         manifest,
         authorization,
+        instanceDir,
         memoryMinGb: minGb,
         memoryMaxGb: maxGb,
         gameWindowWidth: store.get('gameWindowWidth'),
         gameWindowHeight: store.get('gameWindowHeight'),
         gameWindowFullscreen: store.get('gameWindowFullscreen'),
-        onProgress: sendProgress,
+        onProgress: (payload) => sendProgress({ ...payload, profile }),
         onLog: sendLog
       });
 
-      sendState('playing');
+      sendState('playing', { profile });
 
       gameProcess.on('close', () => {
         isPlaying = false;
-        sendState('idle');
+        sendState('idle', { profile });
       });
 
       return { ok: true };
     } catch (err) {
       isPlaying = false;
-      sendState('error', { message: err.message || String(err) });
+      sendState('error', { profile, message: err.message || String(err) });
       return { ok: false, error: err.message || String(err) };
     }
   });

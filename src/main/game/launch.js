@@ -11,6 +11,7 @@ const { ensureNeoForgeInstaller } = require('./neoforgeInstaller');
 async function launchGame({
   manifest,
   authorization,
+  instanceDir,
   memoryMinGb,
   memoryMaxGb,
   gameWindowWidth,
@@ -66,7 +67,7 @@ async function launchGame({
 
   const opts = {
     authorization,
-    root: config.getInstanceDir(),
+    root: instanceDir || config.getInstanceDir(),
     javaPath,
     version: {
       number: mcVersion,

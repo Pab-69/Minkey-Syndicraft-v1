@@ -13,6 +13,13 @@ function getInstanceDir() {
   return path.join(app.getPath('userData'), 'instance');
 }
 
+// Instance separee pour le profil "Vanilla" (parties sans mods, ex: LAN
+// entre amis) : jamais le meme dossier que le modpack, pour ne jamais
+// melanger mondes/options/mods entre les deux.
+function getVanillaInstanceDir() {
+  return path.join(app.getPath('userData'), 'instance-vanilla');
+}
+
 function getJavaDir() {
   return path.join(app.getPath('userData'), 'java-runtime');
 }
@@ -28,6 +35,7 @@ function getInstalledFilesLockPath() {
 module.exports = {
   DEFAULT_MANIFEST_URL,
   getInstanceDir,
+  getVanillaInstanceDir,
   getJavaDir,
   getSettingsPath,
   getInstalledFilesLockPath

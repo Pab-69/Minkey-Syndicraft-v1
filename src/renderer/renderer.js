@@ -196,6 +196,15 @@ fullscreenCheckbox.addEventListener('change', () => {
 });
 
 // --- Lancement du jeu ---
+// Deux profils independants : "vanilla" (derniere version officielle, sans
+// mods, pratique pour une LAN) et "modpack" (le pack moddé synchronise
+// depuis le manifest). Chacun a son bouton, son propre dossier d'instance
+// cote main process, et on ne peut en lancer qu'un seul a la fois.
+
+const PLAY_BUTTONS = {
+  vanilla: { button: 'btn-play-vanilla', label: 'btn-play-vanilla-label', defaultText: 'Dernière version' },
+  modpack: { button: 'btn-play-modpack', label: 'btn-play-modpack-label', defaultText: 'Jouer' }
+};
 
 const STATE_LABELS = {
   checking: 'Vérification des mises à jour...',
@@ -207,53 +216,65 @@ const STATE_LABELS = {
   error: 'Une erreur est survenue.'
 };
 
-function resetPlayButton() {
-  el('btn-play').disabled = false;
-  el('btn-play-label').textContent = 'JOUER';
+function setAllButtonsDisabled(disabled) {
+  Object.values(PLAY_BUTTONS).forEach(({ button }) => {
+    el(button).disabled = disabled;
+  });
+}
+
+function resetPlayButtons() {
+  setAllButtonsDisabled(false);
+  Object.values(PLAY_BUTTONS).forEach(({ label, defaultText }) => {
+    el(label).textContent = defaultText;
+  });
   el('status-text').textContent = '';
   el('progress-fill').style.width = '0%';
   el('progress-fill').classList.remove('error');
 }
 
-async function startPlay() {
-  el('btn-play').disabled = true;
-  el('btn-play-label').textContent = 'LANCEMENT...';
+async function startPlay(profile) {
+  setAllButtonsDisabled(true);
+  el(PLAY_BUTTONS[profile].label).textContent = 'Lancement...';
   el('progress-fill').classList.remove('error');
 
-  const result = await window.launcher.play();
+  const result = await window.launcher.play(profile);
   if (!result.ok) {
     // L'etat "error" a deja ete envoye via les evenements, rien a faire ici.
     return;
   }
 }
 
-el('btn-play').addEventListener('click', () => startPlay());
+el(PLAY_BUTTONS.vanilla.button).addEventListener('click', () => startPlay('vanilla'));
+el(PLAY_BUTTONS.modpack.button).addEventListener('click', () => startPlay('modpack'));
 
 window.launcher.onState((payload) => {
-  const { state: gameState, message } = payload;
+  const { state: gameState, profile, message } = payload;
+  const active = PLAY_BUTTONS[profile] || PLAY_BUTTONS.modpack;
 
   if (gameState === 'idle') {
-    resetPlayButton();
+    resetPlayButtons();
     return;
   }
 
   if (gameState === 'playing') {
-    el('btn-play-label').textContent = 'EN JEU';
+    el(active.label).textContent = 'En jeu';
     el('status-text').textContent = STATE_LABELS.playing;
     el('progress-fill').style.width = '100%';
     return;
   }
 
   if (gameState === 'error') {
-    el('btn-play').disabled = false;
-    el('btn-play-label').textContent = 'JOUER';
+    setAllButtonsDisabled(false);
+    Object.values(PLAY_BUTTONS).forEach(({ label, defaultText }) => {
+      el(label).textContent = defaultText;
+    });
     el('status-text').textContent = message || STATE_LABELS.error;
     el('progress-fill').classList.add('error');
     el('progress-fill').style.width = '100%';
     return;
   }
 
-  el('btn-play-label').textContent = 'LANCEMENT...';
+  el(active.label).textContent = 'Lancement...';
   el('status-text').textContent = STATE_LABELS[gameState] || gameState;
 });
 

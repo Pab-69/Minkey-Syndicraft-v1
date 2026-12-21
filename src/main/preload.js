@@ -33,7 +33,7 @@ contextBridge.exposeInMainWorld('launcher', {
   clearSkin: () => ipcRenderer.invoke('skin:clear'),
 
   // Jeu
-  play: () => ipcRenderer.invoke('game:play'),
+  play: (profile) => ipcRenderer.invoke('game:play', profile),
   openInstanceFolder: () => ipcRenderer.invoke('game:open-instance-folder'),
 
   // Evenements (main -> renderer)

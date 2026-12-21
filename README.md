@@ -8,7 +8,11 @@ que tout le monde ait exactement les mêmes mods avant l'aventure annuelle.
 - Compatible **compte Microsoft officiel** et **pseudo sans compte (crack)**.
 - Java est géré automatiquement (téléchargé si besoin, personne n'a rien à
   installer).
-- Un seul bouton : **Jouer**.
+- Deux boutons : **Modpack** (le pack moddé synchronisé depuis le manifest)
+  et **Vanilla (LAN)** (toujours la toute dernière version officielle de
+  Minecraft, sans aucun mod, pratique pour une session LAN improvisée).
+  Chacun a son propre dossier de jeu : lancer l'un n'affecte jamais l'autre
+  (mondes, options, mods...).
 
 ## Pour tes potes (les joueurs)
 
@@ -21,11 +25,15 @@ que tout le monde ait exactement les mêmes mods avant l'aventure annuelle.
    ou entrer un pseudo (mode sans compte).
 4. Choisir un skin (optionnel, on peut importer une image ou récupérer le
    skin d'un pseudo Minecraft existant).
-5. Cliquer sur **Jouer**. Le launcher télécharge les mods manquants, installe
-   Java/Fabric/Forge si besoin, puis lance le jeu.
+5. Cliquer sur **Modpack** (pour jouer avec tous les mods du groupe) ou sur
+   **Vanilla (LAN)** (jeu vanilla, dernière version, pour une partie
+   improvisée sans rien installer de spécial). Le launcher télécharge ce qui
+   manque (mods, Java, Fabric/Forge/NeoForge si besoin) puis lance le jeu.
 6. Une fois dans Minecraft, ajouter le serveur depuis le menu multijoueur
    (une seule fois, comme d'habitude) : l'adresse reste ensuite enregistrée
-   dans la liste des serveurs.
+   dans la liste des serveurs. Pour une partie Vanilla en LAN, pas besoin de
+   serveur : un joueur ouvre son monde au LAN (Échap → Ouvrir au LAN) et les
+   autres le rejoignent directement depuis l'onglet "LAN" du menu multijoueur.
 
 Ils n'ont rien d'autre à toucher : à chaque lancement suivant, le launcher
 vérifie tout seul s'il y a des mods à mettre à jour.
