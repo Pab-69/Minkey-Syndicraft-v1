@@ -24,12 +24,50 @@ function adoptiumArch() {
   return 'x64';
 }
 
+function latestLtsCachePath() {
+  return path.join(config.getJavaDir(), 'latest-lts.json');
+}
+
+// Les versions de Minecraft les plus recentes ont quitte le schema "1.x" :
+// on ne peut plus se fier a une table figee dans le code pour savoir quelle
+// version de Java elles attendent (ca a change au moins une fois par le
+// passe, ex: class file version 69.0 = Java 25 requis alors que le code ne
+// connaissait que Java 21). On demande donc a Adoptium quelle est la
+// derniere version LTS disponible, avec un cache sur disque en secours si
+// jamais la requete echoue (pas d'internet...).
+async function resolveLatestLtsFeatureVersion() {
+  try {
+    const res = await fetch('https://api.adoptium.net/v3/info/available_releases', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const version = data && data.most_recent_lts;
+    if (!version) throw new Error('Reponse Adoptium invalide');
+
+    await fsp.mkdir(path.dirname(latestLtsCachePath()), { recursive: true });
+    await fsp.writeFile(latestLtsCachePath(), JSON.stringify({ version }), 'utf-8');
+    return version;
+  } catch (err) {
+    try {
+      const cached = JSON.parse(await fsp.readFile(latestLtsCachePath(), 'utf-8'));
+      if (cached.version) return cached.version;
+    } catch {
+      // Pas de cache non plus : on remonte l'erreur d'origine ci-dessous.
+    }
+    throw new Error(
+      `Impossible de determiner la version de Java a utiliser (${err.message}). Verifie ta connexion internet.`
+    );
+  }
+}
+
 // Determine la version de Java requise en fonction de la version de Minecraft.
-function requiredJavaFeatureVersion(mcVersion) {
+async function requiredJavaFeatureVersion(mcVersion) {
   const [major, minor] = mcVersion.split('.').map((n) => parseInt(n, 10));
   if (major === 1 && minor <= 16) return 8;
   if (major === 1 && minor <= 20) return 17;
-  return 21;
+  if (major === 1) return 21;
+  // Schema de version post-"1.x" (ex: "26.4.1") : version de Java inconnue
+  // a l'avance, on prend la derniere LTS disponible.
+  return resolveLatestLtsFeatureVersion();
 }
 
 function javaBinaryName() {
@@ -75,7 +113,7 @@ async function ensureJava(mcVersion, onProgress) {
     if (onProgress) onProgress(payload);
   };
 
-  const featureVersion = requiredJavaFeatureVersion(mcVersion);
+  const featureVersion = await requiredJavaFeatureVersion(mcVersion);
   const targetDir = path.join(config.getJavaDir(), `jre-${featureVersion}`);
 
   if (fs.existsSync(targetDir)) {
