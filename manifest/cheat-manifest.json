@@ -1,12 +1,25 @@
 {
-  "modpackVersion": "1.0.0",
+  "modpackVersion": "1.1.0",
   "minecraft": {
     "version": "1.21.1",
     "type": "release",
     "modLoader": "fabric"
   },
-  "info": "Profil CHEAT (defi PvP full triche en LAN) !\n\nPour l'instant ce profil installe juste Fabric sans aucun mod : va chercher un vrai client triche (Wurst Client, Impact Client ou Meteor Client, sur leur site officiel) qui supporte Minecraft 1.21.1 Fabric, puis envoie le .jar pour qu'il soit ajoute ici automatiquement chez tout le monde.\n\nSi le client que vous choisissez vise une autre version de Minecraft, demande le changement de version ici aussi.",
-  "files": [],
+  "info": "Profil CHEAT (defi PvP full triche en LAN) !\n\nWurst Client 7.51.2 est installe. En jeu, ouvre son menu avec la touche Right Shift (verifiable/modifiable dans Options > Controles > Wurst Client). Active par exemple Combat > KillAura, Combat > Aim Assist et Other > AutoClicker (clic droit sur un module pour regler ses options). Pense a vous mettre d'accord sur les memes reglages (portee, CPS...) pour que le duel reste equilibre !\n\nSi vous preferez un autre client (Impact, Meteor...), dites-le pour que je l'ajoute a la place.",
+  "files": [
+    {
+      "name": "Fabric API",
+      "path": "mods/fabric-api-0.116.7+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/fabric-api-0.116.7+1.21.1.jar",
+      "sha1": "79e9f3e82499fbae5bd667b96a79927ae68f90eb"
+    },
+    {
+      "name": "Wurst Client",
+      "path": "mods/Wurst-Client-v7.51.2-MC1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/Wurst-Client-v7.51.2-MC1.21.1.jar",
+      "sha1": "813946747c10e0f540eff3369a3acbe95fdc6d72"
+    }
+  ],
   "archives": [],
   "excludes": []
 }
