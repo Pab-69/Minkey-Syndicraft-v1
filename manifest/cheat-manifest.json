@@ -1,0 +1,12 @@
+{
+  "modpackVersion": "1.0.0",
+  "minecraft": {
+    "version": "1.21.1",
+    "type": "release",
+    "modLoader": "fabric"
+  },
+  "info": "Profil CHEAT (defi PvP full triche en LAN) !\n\nPour l'instant ce profil installe juste Fabric sans aucun mod : va chercher un vrai client triche (Wurst Client, Impact Client ou Meteor Client, sur leur site officiel) qui supporte Minecraft 1.21.1 Fabric, puis envoie le .jar pour qu'il soit ajoute ici automatiquement chez tout le monde.\n\nSi le client que vous choisissez vise une autre version de Minecraft, demande le changement de version ici aussi.",
+  "files": [],
+  "archives": [],
+  "excludes": []
+}

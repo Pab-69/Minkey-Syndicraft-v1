@@ -7,7 +7,7 @@ const config = require('../config');
 // l'API meta de Fabric fournit directement le "profil" (JSON) dont a besoin
 // minecraft-launcher-core pour lancer le jeu, exactement comme si l'installeur
 // avait tourne en local.
-async function ensureFabric(mcVersion, loaderVersion) {
+async function ensureFabric(mcVersion, loaderVersion, instanceDir = config.getInstanceDir()) {
   let resolvedLoaderVersion = loaderVersion;
 
   if (!resolvedLoaderVersion || resolvedLoaderVersion === 'latest') {
@@ -32,7 +32,7 @@ async function ensureFabric(mcVersion, loaderVersion) {
   }
   const profile = await res.json();
 
-  const versionsDir = path.join(config.getInstanceDir(), 'versions', profile.id);
+  const versionsDir = path.join(instanceDir, 'versions', profile.id);
   await fsp.mkdir(versionsDir, { recursive: true });
   await fsp.writeFile(path.join(versionsDir, `${profile.id}.json`), JSON.stringify(profile, null, 2));
 

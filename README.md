@@ -8,9 +8,10 @@ que tout le monde ait exactement les mêmes mods avant l'aventure annuelle.
 - Compatible **compte Microsoft officiel** et **pseudo sans compte (crack)**.
 - Java est géré automatiquement (téléchargé si besoin, personne n'a rien à
   installer).
-- Deux boutons : **Modpack** (le pack moddé synchronisé depuis le manifest)
-  et **Vanilla (LAN)** (toujours la toute dernière version officielle de
-  Minecraft, sans aucun mod, pratique pour une session LAN improvisée).
+- Trois boutons : **Modpack** (le pack moddé synchronisé depuis le manifest),
+  **Vanilla (LAN)** (toujours la toute dernière version officielle de
+  Minecraft, sans aucun mod, pratique pour une session LAN improvisée) et
+  **Cheat (PvP)** (profil Fabric dédié au défi PvP full triche en LAN).
   Chacun a son propre dossier de jeu : lancer l'un n'affecte jamais l'autre
   (mondes, options, mods...).
 
@@ -25,9 +26,10 @@ que tout le monde ait exactement les mêmes mods avant l'aventure annuelle.
    ou entrer un pseudo (mode sans compte).
 4. Choisir un skin (optionnel, on peut importer une image ou récupérer le
    skin d'un pseudo Minecraft existant).
-5. Cliquer sur **Modpack** (pour jouer avec tous les mods du groupe) ou sur
+5. Cliquer sur **Modpack** (pour jouer avec tous les mods du groupe),
    **Vanilla (LAN)** (jeu vanilla, dernière version, pour une partie
-   improvisée sans rien installer de spécial). Le launcher télécharge ce qui
+   improvisée sans rien installer de spécial) ou **Cheat (PvP)** (profil dédié
+   au défi 1v1 full triche du week-end LAN). Le launcher télécharge ce qui
    manque (mods, Java, Fabric/Forge/NeoForge si besoin) puis lance le jeu.
 6. Une fois dans Minecraft, ajouter le serveur depuis le menu multijoueur
    (une seule fois, comme d'habitude) : l'adresse reste ensuite enregistrée

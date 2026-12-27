@@ -196,14 +196,16 @@ fullscreenCheckbox.addEventListener('change', () => {
 });
 
 // --- Lancement du jeu ---
-// Deux profils independants : "vanilla" (derniere version officielle, sans
-// mods, pratique pour une LAN) et "modpack" (le pack moddé synchronise
-// depuis le manifest). Chacun a son bouton, son propre dossier d'instance
-// cote main process, et on ne peut en lancer qu'un seul a la fois.
+// Trois profils independants : "vanilla" (derniere version officielle, sans
+// mods, pratique pour une LAN), "modpack" (le pack moddé synchronise depuis
+// le manifest) et "cheat" (defi PvP full triche, son propre manifest Fabric).
+// Chacun a son bouton, son propre dossier d'instance cote main process, et
+// on ne peut en lancer qu'un seul a la fois.
 
 const PLAY_BUTTONS = {
   vanilla: { button: 'btn-play-vanilla', label: 'btn-play-vanilla-label', defaultText: 'Dernière version' },
-  modpack: { button: 'btn-play-modpack', label: 'btn-play-modpack-label', defaultText: 'Jouer' }
+  modpack: { button: 'btn-play-modpack', label: 'btn-play-modpack-label', defaultText: 'Jouer' },
+  cheat: { button: 'btn-play-cheat', label: 'btn-play-cheat-label', defaultText: 'Full triche' }
 };
 
 const STATE_LABELS = {
@@ -246,6 +248,7 @@ async function startPlay(profile) {
 
 el(PLAY_BUTTONS.vanilla.button).addEventListener('click', () => startPlay('vanilla'));
 el(PLAY_BUTTONS.modpack.button).addEventListener('click', () => startPlay('modpack'));
+el(PLAY_BUTTONS.cheat.button).addEventListener('click', () => startPlay('cheat'));
 
 window.launcher.onState((payload) => {
   const { state: gameState, profile, message } = payload;

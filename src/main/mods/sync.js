@@ -63,9 +63,9 @@ async function downloadFile(url, destPath) {
   await fsp.rename(tmpPath, destPath);
 }
 
-function readLock() {
+function readLock(instanceDir) {
   try {
-    const raw = fs.readFileSync(config.getInstalledFilesLockPath(), 'utf-8');
+    const raw = fs.readFileSync(config.getInstalledFilesLockPath(instanceDir), 'utf-8');
     const data = JSON.parse(raw);
     return Array.isArray(data) ? data : [];
   } catch {
@@ -73,8 +73,8 @@ function readLock() {
   }
 }
 
-function writeLock(paths) {
-  const lockPath = config.getInstalledFilesLockPath();
+function writeLock(paths, instanceDir) {
+  const lockPath = config.getInstalledFilesLockPath(instanceDir);
   fs.mkdirSync(path.dirname(lockPath), { recursive: true });
   fs.writeFileSync(lockPath, JSON.stringify(paths, null, 2), 'utf-8');
 }
@@ -83,13 +83,13 @@ function writeLock(paths) {
 // trop nombreux en fichiers individuels pour etre distribues un par un) :
 // associe le dossier de destination au sha1 de l'archive installee, pour
 // savoir s'il faut re-telecharger/re-extraire sans avoir a tout re-hasher.
-function getInstalledArchivesLockPath() {
-  return path.join(config.getInstanceDir(), '.launcher', 'installed-archives.json');
+function getInstalledArchivesLockPath(instanceDir) {
+  return path.join(instanceDir, '.launcher', 'installed-archives.json');
 }
 
-function readArchiveLock() {
+function readArchiveLock(instanceDir) {
   try {
-    const raw = fs.readFileSync(getInstalledArchivesLockPath(), 'utf-8');
+    const raw = fs.readFileSync(getInstalledArchivesLockPath(instanceDir), 'utf-8');
     const data = JSON.parse(raw);
     return data && typeof data === 'object' ? data : {};
   } catch {
@@ -97,8 +97,8 @@ function readArchiveLock() {
   }
 }
 
-function writeArchiveLock(map) {
-  const lockPath = getInstalledArchivesLockPath();
+function writeArchiveLock(map, instanceDir) {
+  const lockPath = getInstalledArchivesLockPath(instanceDir);
   fs.mkdirSync(path.dirname(lockPath), { recursive: true });
   fs.writeFileSync(lockPath, JSON.stringify(map, null, 2), 'utf-8');
 }
@@ -155,15 +155,13 @@ async function syncArchive(archive, instanceDir) {
 // ceux qui ne sont plus references, sans jamais toucher aux fichiers que le
 // joueur aurait ajoutes lui-meme (mondes sauvegardes, options.txt, etc.)
 // puisqu'on ne supprime que ce que le launcher a lui-meme installe.
-async function syncMods(manifestUrl, onProgress) {
+async function syncMods(manifestUrl, onProgress, instanceDir = config.getInstanceDir()) {
   const report = (payload) => {
     if (onProgress) onProgress(payload);
   };
 
   report({ phase: 'manifest', message: 'Recuperation de la liste des mods...' });
   const manifest = await fetchManifest(manifestUrl);
-
-  const instanceDir = config.getInstanceDir();
 
   // Archives (config/, kubejs/, un pack complet...) : dossiers entiers geres
   // a part des fichiers individuels, trop nombreux pour etre distribues un
@@ -172,7 +170,7 @@ async function syncMods(manifestUrl, onProgress) {
   // archive (ex: mise a jour ponctuelle d'un mod deja inclus dans un gros
   // pack), sans quoi la ré-extraction de l'archive écraserait la mise à jour.
   const archives = manifest.archives || [];
-  const previousArchives = readArchiveLock();
+  const previousArchives = readArchiveLock(instanceDir);
   const currentArchivePaths = archives.map((a) => a.path);
 
   const resolvedInstanceDir = path.resolve(instanceDir);
@@ -201,7 +199,7 @@ async function syncMods(manifestUrl, onProgress) {
   for (const archive of archives) {
     newArchiveLock[archive.path] = archive.sha1;
   }
-  writeArchiveLock(newArchiveLock);
+  writeArchiveLock(newArchiveLock, instanceDir);
 
   // Retire des fichiers precis fournis par une archive (ex: un mod pose
   // probleme dans un gros pack tout-en-un) sans avoir a re-heberger et
@@ -215,7 +213,7 @@ async function syncMods(manifestUrl, onProgress) {
     }
   }
 
-  const previousInstalled = readLock();
+  const previousInstalled = readLock(instanceDir);
   const currentPaths = manifest.files.map((f) => f.path);
 
   const toRemove = previousInstalled.filter((p) => !currentPaths.includes(p));
@@ -252,7 +250,7 @@ async function syncMods(manifestUrl, onProgress) {
     }
   }
 
-  writeLock(currentPaths);
+  writeLock(currentPaths, instanceDir);
 
   // Active automatiquement les resource packs du manifest dans les options
   // du joueur (Minecraft ne les active jamais tout seul, meme telecharges).

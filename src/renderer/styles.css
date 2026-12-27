@@ -343,6 +343,8 @@ input[type="text"]:focus {
 .play-buttons {
   display: flex;
   gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .btn-play {
@@ -384,6 +386,14 @@ input[type="text"]:focus {
     inset 0 3px 0 var(--bevel-light),
     inset 0 -4px 0 var(--bevel-dark),
     0 12px 30px -10px rgba(63, 155, 63, 0.6);
+}
+
+.btn-play-cheat {
+  background: linear-gradient(135deg, #ff6b6b, #c43232);
+  box-shadow:
+    inset 0 3px 0 var(--bevel-light),
+    inset 0 -4px 0 var(--bevel-dark),
+    0 12px 30px -10px rgba(196, 50, 50, 0.6);
 }
 
 .btn-play:hover:not(:disabled) {

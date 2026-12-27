@@ -171,6 +171,20 @@ function registerIpcHandlers(mainWindow) {
         const version = await getLatestReleaseVersion();
         manifest = { minecraft: { version, type: 'release' } };
         instanceDir = config.getVanillaInstanceDir();
+      } else if (profile === 'cheat') {
+        // Profil "defi PvP full triche" : son propre manifest/instance,
+        // jamais melange avec le modpack ou le vanilla.
+        instanceDir = config.getCheatInstanceDir();
+        sendState('checking', { profile });
+        const result = await syncMods(
+          config.CHEAT_MANIFEST_URL,
+          (payload) => {
+            sendState('updating', { profile });
+            sendProgress({ ...payload, profile });
+          },
+          instanceDir
+        );
+        manifest = result.manifest;
       } else {
         instanceDir = config.getInstanceDir();
         const manifestUrl = store.get('manifestUrl') || config.DEFAULT_MANIFEST_URL;
@@ -192,7 +206,7 @@ function registerIpcHandlers(mainWindow) {
         authorization = offlineAuth.getOfflineAuth(account.username);
       }
 
-      if (profile !== 'vanilla') {
+      if (profile === 'modpack') {
         await skinManager.syncSkinToInstance(authorization.name);
       }
 

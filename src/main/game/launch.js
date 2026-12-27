@@ -39,7 +39,7 @@ async function launchGame({
 
   if (modLoader === 'fabric') {
     report({ phase: 'loader', message: 'Installation de Fabric...' });
-    const { customId } = await ensureFabric(mcVersion, mc.loaderVersion);
+    const { customId } = await ensureFabric(mcVersion, mc.loaderVersion, instanceDir);
     versionCustom = customId;
   } else if (modLoader === 'forge') {
     report({ phase: 'loader', message: 'Installation de Forge...' });
