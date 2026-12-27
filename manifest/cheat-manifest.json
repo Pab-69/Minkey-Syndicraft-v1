@@ -1,11 +1,11 @@
 {
-  "modpackVersion": "1.1.0",
+  "modpackVersion": "1.2.0",
   "minecraft": {
     "version": "1.21.1",
     "type": "release",
     "modLoader": "fabric"
   },
-  "info": "Profil CHEAT (defi PvP full triche en LAN) !\n\nWurst Client 7.51.2 est installe. En jeu, ouvre son menu avec la touche Right Shift (verifiable/modifiable dans Options > Controles > Wurst Client). Active par exemple Combat > KillAura, Combat > Aim Assist et Other > AutoClicker (clic droit sur un module pour regler ses options). Pense a vous mettre d'accord sur les memes reglages (portee, CPS...) pour que le duel reste equilibre !\n\nSi vous preferez un autre client (Impact, Meteor...), dites-le pour que je l'ajoute a la place.",
+  "info": "Profil CHEAT (defi PvP full triche en LAN) !\n\nWurst Client 7.51.2 est installe, avec un loadout combat deja active par defaut : Killaura (attaque automatique), Aim Assist, Bow Aimbot (arc), TriggerBot (clic automatique), Reach et Criticals. Ouvre le menu Wurst avec Right Shift (verifiable/modifiable dans Options > Controles > Wurst Client) si tu veux ajuster ou desactiver un module.\n\nAttention : ce loadout par defaut est reinstalle a chaque lancement (comme le reste du profil), donc un module que tu desactives en jeu reviendra active la prochaine fois que tu cliques sur CHEAT (PVP). C'est voulu, pour que les deux joueurs repartent toujours du meme point de depart equilibre a chaque match.\n\nSi vous preferez un autre client (Impact, Meteor...) ou un autre loadout, dites-le pour que je l'ajuste.",
   "files": [
     {
       "name": "Fabric API",
@@ -18,6 +18,12 @@
       "path": "mods/Wurst-Client-v7.51.2-MC1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/Wurst-Client-v7.51.2-MC1.21.1.jar",
       "sha1": "813946747c10e0f540eff3369a3acbe95fdc6d72"
+    },
+    {
+      "name": "Wurst - Loadout combat par defaut",
+      "path": "wurst/enabled-hacks.json",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/cheat-config/enabled-hacks.json",
+      "sha1": "fa17f65b8dcdaa7ab0faa9bf6dbeb729bd4c7d1a"
     }
   ],
   "archives": [],
