@@ -1,115 +1,3243 @@
 {
-  "modpackVersion": "6.12.1",
+  "modpackVersion": "7.0.0",
   "minecraft": {
-    "version": "1.21.1",
+    "version": "1.20.1",
     "type": "release",
-    "modLoader": "neoforge",
-    "loaderVersion": "21.1.249"
+    "modLoader": "fabric",
+    "loaderVersion": "0.19.5"
   },
-  "info": "Bienvenue sur Minkey Syndicraft !\n\nAjoute ici les dernières infos pour la bande (règles, date de l'aventure, changements récents...). Ce texte est modifiable à tout moment dans manifest.json et se met à jour tout seul chez tout le monde.",
+  "info": "Nouveau modpack : Prominence II - Hasturian Era (RPG) !\n\nBase du pack Prominence II v4.3.0 (Fabric 1.20.1) + quelques mods de confort/deco ajoutes pour le groupe.\n\nL'ancien modpack (NeoForge 1.21.1) est conserve de cote dans l'historique du depot si jamais vous voulez y rejouer un jour.",
   "files": [
     {
-      "name": "Tim's Ultimately Comprehensive Cobblemon Edits of Destiny",
-      "path": "mods/tims-ultimately-comprehensive-cobblemon-edits-of-destiny-1.6.1-4.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/tims-ultimately-comprehensive-cobblemon-edits-of-destiny-1.6.1-4.jar",
-      "sha1": "6bcf0960b89c2fff8492ef689dbd052b774e4148"
+      "name": "YeetusExperimentus-Fabric-2.3.1-build.6+mc1.20.1.jar",
+      "path": "mods/YeetusExperimentus-Fabric-2.3.1-build.6+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/HaaH232J/versions/PL3wftcT/YeetusExperimentus-Fabric-2.3.1-build.6%2Bmc1.20.1.jar",
+      "sha1": "bc2e21c296832260f229bad759e803c5795f9cb4"
     },
     {
-      "name": "FancyMenu",
-      "path": "mods/fancymenu_neoforge_3.9.12_MC_1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/fancymenu_neoforge_3.9.12_MC_1.21.1.jar",
-      "sha1": "388d2380529fc175bfe1337e1a5b46b694284ccb"
+      "name": "despawntweaks-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/despawntweaks-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ahQrpeXp/versions/DaaZAwXC/despawntweaks-fabric-1.0.0-1.20.1.jar",
+      "sha1": "19627abbc7329f92a3e8a01f0d8085c82496139b"
     },
     {
-      "name": "Melody (dependance de FancyMenu)",
-      "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/melody_neoforge_1.0.10_MC_1.21.jar",
-      "sha1": "e83052a92c4ca0016bcfe7f0207273983dc84698"
+      "name": "leawind_third_person-v2.2.0-mc1.20-1.20.1-fabric.jar",
+      "path": "mods/leawind_third_person-v2.2.0-mc1.20-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/S3D3QF0M/versions/KWdKGh98/leawind_third_person-v2.2.0-mc1.20-1.20.1-fabric.jar",
+      "sha1": "55b58e22003e4a7900765add418646a3d03be8f1"
     },
     {
-      "name": "CustomSkinLoader (skins pour comptes crack)",
-      "path": "mods/CustomSkinLoader_Universal-15.0.1.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/CustomSkinLoader_Universal-15.0.1.jar",
-      "sha1": "ab8dd841cafc3b4ecbf0250d3f5aee8a1fdb506a"
+      "name": "TravelersComfortCompat.zip",
+      "path": "resourcepacks/TravelersComfortCompat.zip",
+      "url": "https://cdn.modrinth.com/data/MQ9dMBNj/versions/105UhFg2/TravelersComfortCompat.zip",
+      "sha1": "91f9ecdde42ca13a503ed63b5050a9d95404e7d6"
     },
     {
-      "name": "CD Player",
-      "path": "mods/cdplayer-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/cdplayer-1.0.0.jar",
-      "sha1": "f60cd4641868103771d5f028373272d0b030d06c"
+      "name": "merequester-fabric-1.20.1-1.1.4.jar",
+      "path": "mods/merequester-fabric-1.20.1-1.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/E6BFl96N/versions/NmhR6jIY/merequester-fabric-1.20.1-1.1.4.jar",
+      "sha1": "83af552ca49a5fea68687bf4c12986d48755fa2d"
     },
     {
-      "name": "Robot NPCs",
-      "path": "mods/robotnpcs-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/robotnpcs-1.0.0.jar",
-      "sha1": "04c4d96ea45a2908beb5fa11509272b9424c9690"
+      "name": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "path": "mods/Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar",
+      "sha1": "5a28ec56457cf1bf154e993cf73dba0428a7921b"
     },
     {
-      "name": "Inventory Tweaks Refoxed",
-      "path": "mods/invtweaks-1.21.1-1.3.2.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/invtweaks-1.21.1-1.3.2.jar",
-      "sha1": "76969e26520ab060d51515757db25282bed71b10"
+      "name": "mcda-5.0.2.jar",
+      "path": "mods/mcda-5.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/oMitr7dU/versions/kOZVEfRn/mcda-5.0.2.jar",
+      "sha1": "b65ccedcc1323b02eb66433e0c8c99c7ddcfe7b9"
     },
     {
-      "name": "Cobblemon Journey Mounts",
-      "path": "mods/cobblemonjourneymounts-1.7.1.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/cobblemonjourneymounts-1.7.1.jar",
-      "sha1": "253fefa941016d42f1e6eb66c63816f5273247e7"
+      "name": "HTP-Handcrafted-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Handcrafted-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/q99xAqhl/versions/JmfsAl6j/HTP-Handcrafted-TranslationPack-v1.0.0.zip",
+      "sha1": "251dbf0052b49d745791e9f94c3227a111621c70"
     },
     {
-      "name": "Cobblemon: Shiny & Legendary Fossils (Patched, 0.9.31)",
-      "path": "mods/shinyfossils-0.9.31.jar",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/shinyfossils-0.9.31.jar",
-      "sha1": "09e211ca3ace97b83c353cf7eb86ff1eb09a9b43"
+      "name": "mixintrace-1.1.1+1.17.jar",
+      "path": "mods/mixintrace-1.1.1+1.17.jar",
+      "url": "https://cdn.modrinth.com/data/sGmHWmeL/versions/1.1.1%2B1.17/mixintrace-1.1.1%2B1.17.jar",
+      "sha1": "7fbb0130db0e427ee7180d304dfa65c46f0e3b69"
     },
     {
-      "name": "Decocraft",
-      "path": "mods/decocraft-3.0.11-1.21.1-neoforge.jar",
-      "url": "https://github.com/Pab-69/Minkey-Syndicraft-v1/releases/download/asset-mod-4/decocraft-3.0.11-1.21.1-neoforge.jar",
-      "sha1": "6704940aa352d1acf3cf9362e5ef8dd4e65b563c"
+      "name": "DEUF_Refabricated-MC1.20.1-1.1.0.jar",
+      "path": "mods/DEUF_Refabricated-MC1.20.1-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/US6QuKdU/versions/pizP8FAq/DEUF_Refabricated-MC1.20.1-1.1.0.jar",
+      "sha1": "0d02a861b18bb253c15335f72a3ce8185307da2a"
     },
     {
-      "name": "ModernDecorMod",
-      "path": "mods/mdm-26.9-neoforge-1.21.1.jar",
-      "url": "https://github.com/Pab-69/Minkey-Syndicraft-v1/releases/download/asset-mod-4/mdm-26.9-neoforge-1.21.1.jar",
-      "sha1": "75d980e360f5cb8aa051026f5d0b06c775f6ab65"
+      "name": "HTP-Oxidized-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Oxidized-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/T47axCaB/versions/eWaQRr2L/HTP-Oxidized-TranslationPack-v1.0.0.zip",
+      "sha1": "653975d64f29109becd71f8e6039c1cb2d91dde7"
     },
     {
-      "name": "Resource pack Minkey Syndicraft (menu principal)",
-      "path": "resourcepacks/MinkeySyndicraft.zip",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/resourcepacks/MinkeySyndicraft.zip",
-      "sha1": "cd2cbe23d5a01670e27969576bd065e6d37e2cf9"
+      "name": "cristellib-1.1.5-fabric.jar",
+      "path": "mods/cristellib-1.1.5-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/tBnivdbu/cristellib-1.1.5-fabric.jar",
+      "sha1": "fbf3e76abc2da1a31db0f998c39e64b69300e9bc"
     },
     {
-      "name": "Fond d'ecran menu principal (pour FancyMenu)",
-      "path": "config/fancymenu/assets/menu_background.jpg",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/src/renderer/assets/background.jpg",
-      "sha1": "a702df1e8bc1d04825971eed705d6327e9f80862"
+      "name": "reacharound+1.20-1.3.1.jar",
+      "path": "mods/reacharound+1.20-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/r3VgI4QN/versions/S2mz6cYu/reacharound%2B1.20-1.3.1.jar",
+      "sha1": "8f39f7b3692a632befd8bb1983be5842522a3278"
     },
     {
-      "name": "Shader BSL v10.1.5",
-      "path": "shaderpacks/BSL_v10.1.5.zip",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/shaderpacks/BSL_v10.1.5.zip",
-      "sha1": "49bed4894881b22fa680b97504f0c3265bafbcbc"
+      "name": "ExtendedAE-1.20-1.0.2-fabric.jar",
+      "path": "mods/ExtendedAE-1.20-1.0.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/JiOqfoFM/versions/Wmmw6SrO/ExtendedAE-1.20-1.0.2-fabric.jar",
+      "sha1": "712edf150e4dc26d4a00476e4bd0d66392ebe3c8"
     },
     {
-      "name": "Shader Complementary Reimagined r5.9",
-      "path": "shaderpacks/ComplementaryReimagined_r5.9.zip",
-      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/shaderpacks/ComplementaryReimagined_r5.9.zip",
-      "sha1": "90c08f60ac5db0ef07bc029452b8cd4cdd26ee1a",
-      "activateShader": true
+      "name": "connectiblechains-2.5.7+1.20.1.jar",
+      "path": "mods/connectiblechains-2.5.7+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ykSfIgTw/versions/NHbp3EAm/connectiblechains-2.5.7%2B1.20.1.jar",
+      "sha1": "fec74b747c842bcf923f675dd0416a8c6b00d595"
+    },
+    {
+      "name": "Spell_Engine_OPAC_Compat-1.0.0.jar",
+      "path": "mods/Spell_Engine_OPAC_Compat-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/HQVXAnZf/versions/SsgmPFRu/Spell_Engine_OPAC_Compat-1.0.0.jar",
+      "sha1": "08e32c38b022dff2cc8179550008ec63f79540a0"
+    },
+    {
+      "name": "stateobserver-fabric-1.20.1-1.4.3.jar",
+      "path": "mods/stateobserver-fabric-1.20.1-1.4.3.jar",
+      "url": "https://cdn.modrinth.com/data/D1lhcTKz/versions/i9usHey7/stateobserver-fabric-1.20.1-1.4.3.jar",
+      "sha1": "f243afd1975c5bd787c7117db8abe678a28db7d0"
+    },
+    {
+      "name": "transmog-fabric-1.3.0+1.20.jar",
+      "path": "mods/transmog-fabric-1.3.0+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/Th33t82F/versions/UnYsgubm/transmog-fabric-1.3.0%2B1.20.jar",
+      "sha1": "abb0563086c258941355b4f092b3a4c18b91896f"
+    },
+    {
+      "name": "ReBalance-FABRIC-1.2.0.jar",
+      "path": "mods/ReBalance-FABRIC-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/uZQipe0a/versions/3tK7PkkM/ReBalance-FABRIC-1.2.0.jar",
+      "sha1": "42dfe3160385c579b71a0df227593cb7587d3fdc"
+    },
+    {
+      "name": "Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "path": "mods/Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/A4nZEDyK/Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "sha1": "d41d4d6dd7e41c238c5120831ee35d5cd8673235"
+    },
+    {
+      "name": "AE2-MouseTweaks-Fix-2.0.0+1.20.1+fabric.jar",
+      "path": "mods/AE2-MouseTweaks-Fix-2.0.0+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/r3Ge6Tj5/versions/jJpmiNJP/AE2-MouseTweaks-Fix-2.0.0%2B1.20.1%2Bfabric.jar",
+      "sha1": "5ec6eda1b3c78787bb8f89966f55fcf2aa915eb4"
+    },
+    {
+      "name": "Powah-5.0.11.jar",
+      "path": "mods/Powah-5.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/KZO4S4DO/versions/6beFT60p/Powah-5.0.11.jar",
+      "sha1": "8885884da9e4470520faed11347507e3195e642d"
+    },
+    {
+      "name": "quartz-elevator-2.2.7+1.20.4.jar",
+      "path": "mods/quartz-elevator-2.2.7+1.20.4.jar",
+      "url": "https://cdn.modrinth.com/data/O9C0qdu8/versions/szdkhw2r/quartz-elevator-2.2.7%2B1.20.4.jar",
+      "sha1": "ef93268eb8caaebddaa4bcdc616c378a79636242"
+    },
+    {
+      "name": "ItemBorders-1.20.1-fabric-1.2.2.jar",
+      "path": "mods/ItemBorders-1.20.1-fabric-1.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/b1fMg6sH/versions/Ycvq9kpk/ItemBorders-1.20.1-fabric-1.2.2.jar",
+      "sha1": "37dce3e1ff7fe7d1577365e0ddec257c7fa1e275"
+    },
+    {
+      "name": "azurelib-fabric-1.20.1-3.0.27.jar",
+      "path": "mods/azurelib-fabric-1.20.1-3.0.27.jar",
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/s06haAvm/azurelib-fabric-1.20.1-3.0.27.jar",
+      "sha1": "53cd28642531a039b51d2a3a84d9ec5189decf46"
+    },
+    {
+      "name": "Ashen_Custom_Mobs.zip",
+      "path": "resourcepacks/Ashen_Custom_Mobs.zip",
+      "url": "https://cdn.modrinth.com/data/GQGN9FhO/versions/qA5pOlW6/Ashen_Custom_Mobs.zip",
+      "sha1": "eddfe6d9417a312fb86c4081c184a8b378b04957"
+    },
+    {
+      "name": "emi_ores-1.3+1.20.1+fabric.jar",
+      "path": "mods/emi_ores-1.3+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/sG4TqDb8/versions/MFaIVu0T/emi_ores-1.3%2B1.20.1%2Bfabric.jar",
+      "sha1": "fee01878b2a254d4d89fae830c6bcf50727d0f3d"
+    },
+    {
+      "name": "MoreRpgClasses-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/MoreRpgClasses-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/s5IICeyt/versions/E8iEq6m2/MoreRpgClasses-Spanish-v1.0.0.zip",
+      "sha1": "fc13db0a2b5c83c51d689a88684b7db7bc609692"
+    },
+    {
+      "name": "YungsApi-1.20-Fabric-4.0.6.jar",
+      "path": "mods/YungsApi-1.20-Fabric-4.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/lscV1N5k/YungsApi-1.20-Fabric-4.0.6.jar",
+      "sha1": "8d39c739b534e7351e9fdabf045f171a4e45c98a"
+    },
+    {
+      "name": "Thaumon-PT-BR-v1.zip",
+      "path": "resourcepacks/Thaumon-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/AP7qBxmn/versions/re8gVUyH/Thaumon-PT-BR-v1.zip",
+      "sha1": "fe552a5b40d2aabdaefd4441d4344a046616958d"
+    },
+    {
+      "name": "FauxCustomEntityData-fabric-1.20.1-6.0.1.jar",
+      "path": "mods/FauxCustomEntityData-fabric-1.20.1-6.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/E7ZFR7qk/versions/11wR6r8x/FauxCustomEntityData-fabric-1.20.1-6.0.1.jar",
+      "sha1": "5c9c840aeda651dd23395ef82a81ea1b8fa2d23a"
+    },
+    {
+      "name": "Ashen_Mod_Compatibility.zip",
+      "path": "resourcepacks/Ashen_Mod_Compatibility.zip",
+      "url": "https://cdn.modrinth.com/data/O7XvzQkN/versions/i1wOdqoH/Ashen_Mod_Compatibility.zip",
+      "sha1": "5b45c12f5431a53938c94b57f8b00183ad0d66e6"
+    },
+    {
+      "name": "immersivemessages-fabric-1.0.18-1.20.1.jar",
+      "path": "mods/immersivemessages-fabric-1.0.18-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/WEpkwUwg/immersivemessages-fabric-1.0.18-1.20.1.jar",
+      "sha1": "fefcf2f5d78a9c4302a9baa1af1d1fcb32a8feb3"
+    },
+    {
+      "name": "Merequester-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Merequester-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/2LDYYQFM/versions/2TWRlpUM/Merequester-Spanish-v1.0.0.zip",
+      "sha1": "eb1e63d76b958aa7f5bd4be3f1f79491f6a70331"
+    },
+    {
+      "name": "simplyskills-1.7.2+1.20.1.jar",
+      "path": "mods/simplyskills-1.7.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/lyvwxqAy/versions/iW1p2lwn/simplyskills-1.7.2%2B1.20.1.jar",
+      "sha1": "34cf56aa27a6b238e1a4ef9d4d179902f7dd1b3f"
+    },
+    {
+      "name": "simple_snowy_fix-fabric-1.19-1.21-2.1.5.jar",
+      "path": "mods/simple_snowy_fix-fabric-1.19-1.21-2.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/3WP3HZRG/versions/AoG97Lm1/simple_snowy_fix-fabric-1.19-1.21-2.1.5.jar",
+      "sha1": "dd9ac62ab49cd4b36790b83cee259b819927ecd1"
+    },
+    {
+      "name": "rpg_series_loot_table_tweaks_1.20.1_1.1.0.zip",
+      "path": "datapacks/rpg_series_loot_table_tweaks_1.20.1_1.1.0.zip",
+      "url": "https://cdn.modrinth.com/data/oHnkD7jC/versions/PsKYUGVi/rpg_series_loot_table_tweaks_1.20.1_1.1.0.zip",
+      "sha1": "ea1379f4eaa3221ae4ee6b0ac48ee0c56e3b728e"
+    },
+    {
+      "name": "botarium-fabric-1.20.1-2.3.4.jar",
+      "path": "mods/botarium-fabric-1.20.1-2.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/2u6LRnMa/versions/f3ATcSfq/botarium-fabric-1.20.1-2.3.4.jar",
+      "sha1": "20e1c12cd5e4b4127c7b20ab7e7f81e7119dbf8b"
+    },
+    {
+      "name": "veinmining-fabric-1.5.0+1.20.1.jar",
+      "path": "mods/veinmining-fabric-1.5.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/bRAPbNyF/versions/PFFXEfYV/veinmining-fabric-1.5.0%2B1.20.1.jar",
+      "sha1": "ce6cb2fde3383c5a5e67e268d7ad060988a88e28"
+    },
+    {
+      "name": "MagnumTorch-v8.0.2-1.20.1-Fabric.jar",
+      "path": "mods/MagnumTorch-v8.0.2-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/jorDmSKv/versions/JCiAyLV3/MagnumTorch-v8.0.2-1.20.1-Fabric.jar",
+      "sha1": "194fa271356f83b75d4a4c9cca2856ee52556e05"
+    },
+    {
+      "name": "welcomescreen-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/welcomescreen-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/EzQkPElf/versions/aZ4sQ9P7/welcomescreen-fabric-1.0.0-1.20.1.jar",
+      "sha1": "76ac08b9a9cbce4b475283ea9145c78338490624"
+    },
+    {
+      "name": "HTP-Eldritch_end-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Eldritch_end-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Ycg48pvk/versions/pk6xqPk2/HTP-Eldritch_end-TranslationPack-v1.0.0.zip",
+      "sha1": "ac542c0b1296f4166748ffcfa12cccf096a1d9e1"
+    },
+    {
+      "name": "BoatBreakFix-Universal-1.0.2.jar",
+      "path": "mods/BoatBreakFix-Universal-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/OVb8ZE5p/versions/Uf9jCC3m/BoatBreakFix-Universal-1.0.2.jar",
+      "sha1": "f0bc583479532b7a83cded5ac86f0b3622c69558"
+    },
+    {
+      "name": "Vinery-PT-BR-v1.zip",
+      "path": "resourcepacks/Vinery-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/QaStitHg/versions/EKuX3FgU/Vinery-PT-BR-v1.zip",
+      "sha1": "ba8b9f6e3f42a035bcacb1dec1e73ee3980e342d"
+    },
+    {
+      "name": "extraspellattributes-1.3.2.jar",
+      "path": "mods/extraspellattributes-1.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/oskghcoj/versions/7L8lwUTs/extraspellattributes-1.3.2.jar",
+      "sha1": "d385d6b2cac6b45da39f7d2c8e8c733e70f2ca04"
+    },
+    {
+      "name": "artifacts-fabric-9.5.17.jar",
+      "path": "mods/artifacts-fabric-9.5.17.jar",
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/txBP6ArM/artifacts-fabric-9.5.17.jar",
+      "sha1": "c851630a411fa287ac64214ba73d1c978d805048"
+    },
+    {
+      "name": "integrated_stronghold-1.1.1+1.20.1-fabric.jar",
+      "path": "mods/integrated_stronghold-1.1.1+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/KUJdfPQz/versions/Lti02S2N/integrated_stronghold-1.1.1%2B1.20.1-fabric.jar",
+      "sha1": "d332f8d6087e87eb11257d418c97b91a0c4a4ac6"
+    },
+    {
+      "name": "Eldritch_End-FABRIC-MC1.20.1-0.3.4.jar",
+      "path": "mods/Eldritch_End-FABRIC-MC1.20.1-0.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/nBaXIQY9/versions/aM2npsuI/Eldritch_End-FABRIC-MC1.20.1-0.3.4.jar",
+      "sha1": "ee250b9796fa3af0396adc5ff8de8ec1931cf6fc"
+    },
+    {
+      "name": "txnilib-fabric-1.0.24-1.20.1.jar",
+      "path": "mods/txnilib-fabric-1.0.24-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/7toCynAY/txnilib-fabric-1.0.24-1.20.1.jar",
+      "sha1": "ef3d09633f44a6a7ee818c9872cb12472bc420ba"
+    },
+    {
+      "name": "TreeChop-1.20.1-fabric-0.19.0.jar",
+      "path": "mods/TreeChop-1.20.1-fabric-0.19.0.jar",
+      "url": "https://cdn.modrinth.com/data/gHoB7SHO/versions/tIdTnzkf/TreeChop-1.20.1-fabric-0.19.0.jar",
+      "sha1": "2b2821168355d9c96fcd26d59c4138ac9d155f00"
+    },
+    {
+      "name": "adventurez-1.4.20.jar",
+      "path": "mods/adventurez-1.4.20.jar",
+      "url": "https://cdn.modrinth.com/data/defK2XM3/versions/mBYmRou0/adventurez-1.4.20.jar",
+      "sha1": "a727891db0b750fda3c4e6f15e2781b89c490647"
+    },
+    {
+      "name": "swampier_swamps-1.20-4.0.0.jar",
+      "path": "mods/swampier_swamps-1.20-4.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/C909jS7n/versions/PpV4xVsg/swampier_swamps-fabric-1.20-4.0.0.jar",
+      "sha1": "a2576244ffc709106789c82609b2a28178448913"
+    },
+    {
+      "name": "ResourcePackOverrides-v8.0.3-1.20.1-Fabric.jar",
+      "path": "mods/ResourcePackOverrides-v8.0.3-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/YsFycamt/versions/2LDowIR8/ResourcePackOverrides-v8.0.3-1.20.1-Fabric.jar",
+      "sha1": "4caf15fe7fd80186f5bb414ec61628f094570a17"
+    },
+    {
+      "name": "Modern-Industrialization-1.8.6.jar",
+      "path": "mods/Modern-Industrialization-1.8.6.jar",
+      "url": "https://cdn.modrinth.com/data/Gov5Dboq/versions/18Bcl0A4/Modern-Industrialization-1.8.6.jar",
+      "sha1": "cf1f266420d1cd3776fef05a5ec690802268656a"
+    },
+    {
+      "name": "artifacts_loot_table_tweaks_1.20.1_1.0.1.zip",
+      "path": "datapacks/artifacts_loot_table_tweaks_1.20.1_1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/cAsbyZ0Z/versions/pcXD1fZr/artifacts_loot_table_tweaks_1.20.1_1.0.1.zip",
+      "sha1": "7bb164a0884f932b244c6a2d9de26fc4846ede6d"
+    },
+    {
+      "name": "quiver_recipe_supplementaries-1.20.1_1.0.zip",
+      "path": "datapacks/quiver_recipe_supplementaries-1.20.1_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/hYx5D7nV/versions/4X7eYaP5/quiver_recipe_supplementaries-1.20.1_1.0.zip",
+      "sha1": "60b124218f68fa3c1c90dfc5d48f3fea6485e92b"
+    },
+    {
+      "name": "PhilipsRuins1.20.1-5.7-Fabric.jar",
+      "path": "mods/PhilipsRuins1.20.1-5.7-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/KdJhOYVV/versions/VbesHzqU/PhilipsRuins1.20.1-5.7-Fabric.jar",
+      "sha1": "762ed8d4fb46ca53d47f29718cd13e27fd440d71"
+    },
+    {
+      "name": "death_knights-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/death_knights-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/2EQER1gD/versions/3uS9blRi/death_knights-fabric-1.0.0-1.20.1.jar",
+      "sha1": "61511112de79a2e712b9a7520e9b7807ad19c190"
+    },
+    {
+      "name": "cat_jam-fabric-mc1.20-1.3.1.jar",
+      "path": "mods/cat_jam-fabric-mc1.20-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/x3s69afN/versions/Q4DJyoRR/cat_jam-fabric-mc1.20-1.3.1.jar",
+      "sha1": "2bcc06b3a2e191c965b8436b18bcd466220b49f9"
+    },
+    {
+      "name": "alloy-forgery-2.1.2+1.20.jar",
+      "path": "mods/alloy-forgery-2.1.2+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/jhl28YkY/versions/j3GoCoCc/alloy-forgery-2.1.2%2B1.20.jar",
+      "sha1": "2a5b1cdd7dacaba4012c0a3d116d726302f62dca"
+    },
+    {
+      "name": "piratesdoom-1.0.0-fabric.jar",
+      "path": "mods/piratesdoom-1.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/c5Wlu9aL/versions/3VTWdUcs/piratesdoom-1.0.0-fabric.jar",
+      "sha1": "e4bf9adac37d98b1d5c8a1237ee4a9a6f98113d9"
+    },
+    {
+      "name": "Adventurez-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Adventurez-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/5qhF9SEg/versions/i9MRCKaN/Adventurez-Spanish-v1.0.0.zip",
+      "sha1": "a90dab1b776cd28f3e68b047fcabafde8cd2fb80"
+    },
+    {
+      "name": "InventorySorter-1.9.0-1.20.jar",
+      "path": "mods/InventorySorter-1.9.0-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/5ibSyLAz/versions/tr2ZGtz4/InventorySorter-1.9.0-1.20.jar",
+      "sha1": "19b4af69600fc940112f36a3256d492670d8d4c5"
+    },
+    {
+      "name": "Mythicmounts-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Mythicmounts-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/ArV9vz2G/versions/TZ5awLTI/Mythicmounts-Spanish-v1.0.0.zip",
+      "sha1": "5e86758c4e26890f74f3ca0bb62c794e18310612"
+    },
+    {
+      "name": "puffish_skills-0.17.3-1.20-fabric.jar",
+      "path": "mods/puffish_skills-0.17.3-1.20-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/qVsD2ve6/puffish_skills-0.17.3-1.20-fabric.jar",
+      "sha1": "0c0877e606fbf7bd2f2189ccc2faefabe239c004"
+    },
+    {
+      "name": "extra_thicc_packets-1.0.jar",
+      "path": "mods/extra_thicc_packets-1.0.jar",
+      "url": "https://cdn.modrinth.com/data/Gc56DHid/versions/EFH2Xt0X/extra_thicc_packets-1.0.jar",
+      "sha1": "976ebc913d0ea3c3b2e14a47ee4db6e28294d013"
+    },
+    {
+      "name": "Ashen_Regions_Unexplored_Support_1.0.zip",
+      "path": "resourcepacks/Ashen_Regions_Unexplored_Support_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/Bw7Oyi0i/versions/AFG6kvzk/Ashen_Regions_Unexplored_Support_1.0.zip",
+      "sha1": "7e6d7165bad374ca57e46569b532bb920321991b"
+    },
+    {
+      "name": "Stoneworks-PT-BR-v1.zip",
+      "path": "resourcepacks/Stoneworks-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/eHcTj0K3/versions/oW2NOyyr/Stoneworks-PT-BR-v1.zip",
+      "sha1": "2aa01d102b0d072d04b8c93f1c0f9c6316cdc3a4"
+    },
+    {
+      "name": "HTP-Winterly-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Winterly-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/gw2ZB6gB/versions/bTPLKAkK/HTP-Winterly-TranslationPack-v1.0.0.zip",
+      "sha1": "a518efb927798340c753aac4292e627697850793"
+    },
+    {
+      "name": "Not Enough Recipe Book-FABRIC-0.4.1+1.20.1.jar",
+      "path": "mods/Not Enough Recipe Book-FABRIC-0.4.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/hiLb6QFe/Not%20Enough%20Recipe%20Book-FABRIC-0.4.1%2B1.20.1.jar",
+      "sha1": "9088cb96c16372b339ca7f5b6e928938ebf97442"
+    },
+    {
+      "name": "watut-fabric-1.20.1-1.2.3.jar",
+      "path": "mods/watut-fabric-1.20.1-1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/Ub8MHZaV/watut-fabric-1.20.1-1.2.3.jar",
+      "sha1": "e3b5da7d097e95d5b8c244f8f6c7947e1f5fdf92"
+    },
+    {
+      "name": "LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+      "path": "mods/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/fvJtXL6i/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+      "sha1": "64170c3a1b42b8f8c430d4f2400644f8131a47a1"
+    },
+    {
+      "name": "melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+      "path": "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/2o0oW8Yv/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+      "sha1": "15eeff0c0fd8b4734492915c656077592b2d9e67"
+    },
+    {
+      "name": "immersivelanterns-fabric-1.0.6-1.20.1.jar",
+      "path": "mods/immersivelanterns-fabric-1.0.6-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/vskzdsyT/versions/rV2IXfB7/immersivelanterns-fabric-1.0.6-1.20.1.jar",
+      "sha1": "15348c0ff30cfdb43c1cc262f4a8ea5a00064518"
+    },
+    {
+      "name": "owo-lib-0.11.2+1.20.jar",
+      "path": "mods/owo-lib-0.11.2+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/zyOBB7J4/owo-lib-0.11.2%2B1.20.jar",
+      "sha1": "be88938ca5df78271e64bc9f85c3575754f33e2a"
+    },
+    {
+      "name": "enchanted-fabric-1.20.1-3.1.14.jar",
+      "path": "mods/enchanted-fabric-1.20.1-3.1.14.jar",
+      "url": "https://cdn.modrinth.com/data/HsbpdVo9/versions/JQc2jrQz/enchanted-fabric-1.20.1-3.1.14.jar",
+      "sha1": "206b980524abd5bf4fd0603cd03664f8fcc96508"
+    },
+    {
+      "name": "create-fabric-6.0.8.1+build.1744-mc1.20.1.jar",
+      "path": "mods/create-fabric-6.0.8.1+build.1744-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Xbc0uyRg/versions/HAqwA6X1/create-fabric-6.0.8.1%2Bbuild.1744-mc1.20.1.jar",
+      "sha1": "f750d019bc1230c8c7a8a4ccf549d1db192d7a69"
+    },
+    {
+      "name": "twigs-3.1.0-fabric.jar",
+      "path": "mods/twigs-3.1.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/RG50cUrX/versions/aJj6NXkv/twigs-3.1.0-fabric.jar",
+      "sha1": "44b3fbfa9c70104b08e7c474e57234dc3b560bdd"
+    },
+    {
+      "name": "invoke-1.0.3.1-1.20.1.jar",
+      "path": "mods/invoke-1.0.3.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/xwHe8V3O/versions/j8kun0VM/invoke-1.0.3.1-1.20.1.jar",
+      "sha1": "70e4711d393a7e22764e1f046b74d74a110baf9f"
+    },
+    {
+      "name": "Ashen_Prominence_OST_Support.zip",
+      "path": "resourcepacks/Ashen_Prominence_OST_Support.zip",
+      "url": "https://cdn.modrinth.com/data/VsX5R47V/versions/BObU8dN0/Ashen_Prominence_OST_Support.zip",
+      "sha1": "e9fff4edf6e2278990dac5f1a6ac893bb86b0ae6"
+    },
+    {
+      "name": "YungsBridges-1.20-Fabric-4.0.3.jar",
+      "path": "mods/YungsBridges-1.20-Fabric-4.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/hvfjXu8d/YungsBridges-1.20-Fabric-4.0.3.jar",
+      "sha1": "e6be5c5fb116b50ff75910015b19fcc6dadaf4e6"
+    },
+    {
+      "name": "Prism-1.20.1-fabric-1.0.5.jar",
+      "path": "mods/Prism-1.20.1-fabric-1.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/Fmetb8IP/Prism-1.20.1-fabric-1.0.5.jar",
+      "sha1": "cd169ef91788fed7e1025e5d2273d61978898e52"
+    },
+    {
+      "name": "rogues-1.2.0+1.20.1.jar",
+      "path": "mods/rogues-1.2.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/ONjutVUi/rogues-1.2.0%2B1.20.1.jar",
+      "sha1": "de43a6cfb24127ecb47aeca18af5f201c47bc61b"
+    },
+    {
+      "name": "onlyExcavators-balancing-1.20.1-1.0.0.zip",
+      "path": "datapacks/onlyExcavators-balancing-1.20.1-1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/C9s5awwW/versions/nYyvplbP/onlyExcavators-balancing-1.20.1-1.0.0.zip",
+      "sha1": "411a68a22e9b4a7819d244ec02011b6e0ebcd55c"
+    },
+    {
+      "name": "wither_spawn_fix-MC1.20.1-1.0.0.jar",
+      "path": "mods/wither_spawn_fix-MC1.20.1-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/KseM6VIg/versions/xEFCYq5M/wither_spawn_fix-MC1.20.1-1.0.0%281%29.jar",
+      "sha1": "91f6272c914b3b69f14080749a7f6b88ee6e9af7"
+    },
+    {
+      "name": "emi_enchanting-0.1.2+1.20.1.jar",
+      "path": "mods/emi_enchanting-0.1.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/wbWoo11W/versions/lb6uuVk3/emi_enchanting-0.1.2%2B1.20.1.jar",
+      "sha1": "dbc3c4acecdce9b083cde7b91cc95e5ba57b3892"
+    },
+    {
+      "name": "bwncr-fabric-1.20.1-3.17.2.jar",
+      "path": "mods/bwncr-fabric-1.20.1-3.17.2.jar",
+      "url": "https://cdn.modrinth.com/data/lL2MtE37/versions/Ekf2IOd0/bwncr-fabric-1.20.1-3.17.2.jar",
+      "sha1": "1ac39c36d08d887b4d1fcd6faf1f570405323061"
+    },
+    {
+      "name": "MutantMonsters-v8.0.8-1.20.1-Fabric.jar",
+      "path": "mods/MutantMonsters-v8.0.8-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/derP0ten/versions/W1xZlM32/MutantMonsters-v8.0.8-1.20.1-Fabric.jar",
+      "sha1": "c697d776ff761b98fa4da289502a173feda06cba"
+    },
+    {
+      "name": "ae2wtlib-15.2.1-fabric.jar",
+      "path": "mods/ae2wtlib-15.2.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/QewbGM3G/ae2wtlib-15.2.1-fabric.jar",
+      "sha1": "180a4e0b62e65930e0aef9dc0380c425e7d5d7b4"
+    },
+    {
+      "name": "PickUpNotifier-v8.0.0-1.20.1-Fabric.jar",
+      "path": "mods/PickUpNotifier-v8.0.0-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ZX66K16c/versions/sdb70E1E/PickUpNotifier-v8.0.0-1.20.1-Fabric.jar",
+      "sha1": "1b7884c545556c4b693353ed4cff64aa29d8eb9c"
+    },
+    {
+      "name": "Jewelry-1.3.7+1.20.1.jar",
+      "path": "mods/Jewelry-1.3.7+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/sNJAIjUm/versions/O9B6r9VO/Jewelry-1.3.7%2B1.20.1.jar",
+      "sha1": "4943324eb735305ae42e619a78d11e5136e1d321"
+    },
+    {
+      "name": "lootr-fabric-1.20-0.7.35.86.jar",
+      "path": "mods/lootr-fabric-1.20-0.7.35.86.jar",
+      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/nj1zDLc6/lootr-fabric-1.20-0.7.35.86.jar",
+      "sha1": "7750c9abdc5b0e023b69461e9d0350fbfb066fda"
+    },
+    {
+      "name": "Ironchests-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Ironchests-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/lA8Vx2aI/versions/eal7Rfxd/Ironchests-Spanish-v1.0.0.zip",
+      "sha1": "ad0943b6169165b41ffd945c40e4ad93b85f2e4b"
+    },
+    {
+      "name": "Paxi-1.20-Fabric-4.0.jar",
+      "path": "mods/Paxi-1.20-Fabric-4.0.jar",
+      "url": "https://cdn.modrinth.com/data/CU0PAyzb/versions/UVPLKCqf/Paxi-1.20-Fabric-4.0.jar",
+      "sha1": "21ef7cc460c6c1fd15443a69f77b165a4096b135"
+    },
+    {
+      "name": "alms_oil_compat_1.20.1-1.0.0.zip",
+      "path": "datapacks/alms_oil_compat_1.20.1-1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/CwsqDMpa/versions/WnkD4khF/alms_oil_compat_1.20.1-1.0.0.zip",
+      "sha1": "02efb26427ad182c9e2b3d9ae7b44cbfa4deb6d5"
+    },
+    {
+      "name": "sodiumextras-fabric-1.0.7-1.20.1.jar",
+      "path": "mods/sodiumextras-fabric-1.0.7-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/FdVKLVds/sodiumextras-fabric-1.0.7-1.20.1.jar",
+      "sha1": "415f6d815b673f6d719c55a7caaa44e03f62bf56"
+    },
+    {
+      "name": "fabric-end-remastered-5.2.4.jar",
+      "path": "mods/fabric-end-remastered-5.2.4.jar",
+      "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/4wKvHwVW/fabric-end-remastered-5.2.4.jar",
+      "sha1": "815834a73e893f6520ea2d12e6b1e3397a1b65b2"
+    },
+    {
+      "name": "youre-in-grave-danger-fabric-2.0.16.jar",
+      "path": "mods/youre-in-grave-danger-fabric-2.0.16.jar",
+      "url": "https://cdn.modrinth.com/data/HnD1GX6e/versions/FsXdhUb2/youre-in-grave-danger-fabric-2.0.16.jar",
+      "sha1": "b396513f5e9bb8c2e0adf00e011011cf7d90a0b3"
+    },
+    {
+      "name": "bettercombat-fabric-1.9.0+1.20.1.jar",
+      "path": "mods/bettercombat-fabric-1.9.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/OtwNg4r4/bettercombat-fabric-1.9.0%2B1.20.1.jar",
+      "sha1": "5a86bc3e543c764411bd20c56d1a33d7d73de26d"
+    },
+    {
+      "name": "Convenientdecor-PT-BR-v1.zip",
+      "path": "resourcepacks/Convenientdecor-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/ZhhKu5nT/versions/MILSn0Py/Convenientdecor-PT-BR-v1.zip",
+      "sha1": "634646ec66adaa4fd3d5ff16c97359c050acc862"
+    },
+    {
+      "name": "ExplorersCompass-1.20.1-2.6.0-fabric.jar",
+      "path": "mods/ExplorersCompass-1.20.1-2.6.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qD2j03H6/ExplorersCompass-1.20.1-2.6.0-fabric.jar",
+      "sha1": "b24709f8ac486a5107532a9f572cefcf28298598"
+    },
+    {
+      "name": "thaumon-fabric-2.3.0+1.20.1.jar",
+      "path": "mods/thaumon-fabric-2.3.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/PvssKrgi/versions/64yDWSGv/thaumon-fabric-2.3.0%2B1.20.1.jar",
+      "sha1": "4160788cce0b4febd49d6699455dd4e2e8deaa88"
+    },
+    {
+      "name": "lightning_unlimited-1.20.1-1.1.0.zip",
+      "path": "datapacks/lightning_unlimited-1.20.1-1.1.0.zip",
+      "url": "https://cdn.modrinth.com/data/nqelNCPM/versions/AlJsxomk/lightning_unlimited-1.20.1-1.1.0.zip",
+      "sha1": "8fc0f8793c11b94f6edbad9595d075deadda3df8"
+    },
+    {
+      "name": "MCDA_x_RPG_Series.zip",
+      "path": "resourcepacks/MCDA_x_RPG_Series.zip",
+      "url": "https://cdn.modrinth.com/data/iI48bQii/versions/80RIv7qm/MCDA_x_RPG_Series.zip",
+      "sha1": "dbd0a7c13f9357dd704a27054eafbf7f877f7fb8"
+    },
+    {
+      "name": "Mythicmounts-PT-BR-v1.zip",
+      "path": "resourcepacks/Mythicmounts-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/Khcd7PUK/versions/9Qq6ldmX/Mythicmounts-PT-BR-v1.zip",
+      "sha1": "c87f49f87df050a27ee16949d7f12005e7dd4c57"
+    },
+    {
+      "name": "DarkPaintings-Fabric-1.20.1-17.0.6.jar",
+      "path": "mods/DarkPaintings-Fabric-1.20.1-17.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/lFGQ4Hnk/versions/LzKVkhMv/DarkPaintings-Fabric-1.20.1-17.0.6.jar",
+      "sha1": "04aaae48f8d15f8f99a62f3a342aa0f8a4b1ed74"
+    },
+    {
+      "name": "Ashen_Visuality_Support_1.1.zip",
+      "path": "resourcepacks/Ashen_Visuality_Support_1.1.zip",
+      "url": "https://cdn.modrinth.com/data/ARf3yR3v/versions/DzjuPdiL/Ashen_Visuality_Support_1.1.zip",
+      "sha1": "c936e15570f23ad242efe37f019ef992a873409e"
+    },
+    {
+      "name": "allthetrims-3.4.3-fabric+1.20.1.jar",
+      "path": "mods/allthetrims-3.4.3-fabric+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/pnsUKrap/versions/SWChq0M8/allthetrims-3.4.3-fabric%2B1.20.1.jar",
+      "sha1": "c9360422d9ccb4611a29de6c71e7f7aecd6d43a9"
+    },
+    {
+      "name": "alternate-current-mc1.20-1.9.0.jar",
+      "path": "mods/alternate-current-mc1.20-1.9.0.jar",
+      "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/ckuIQWvo/alternate-current-mc1.20-1.9.0.jar",
+      "sha1": "f09b6c60556ca329b82d4bdb965dd4f574c0e1e3"
+    },
+    {
+      "name": "Debugify-1.20.1+2.0.jar",
+      "path": "mods/Debugify-1.20.1+2.0.jar",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/6XDJoCks/Debugify-1.20.1%2B2.0.jar",
+      "sha1": "ca859180ad2b57856fbcc8db4995c1871a7d556c"
+    },
+    {
+      "name": "createestrogen-1.0.1+1.20.1-fabric.jar",
+      "path": "mods/createestrogen-1.0.1+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/OEAJaSuI/versions/dfNdB0gV/createestrogen-1.0.1%2B1.20.1-fabric.jar",
+      "sha1": "47cdab68820ab4aebc14f378e44fe4cf8035e4d8"
+    },
+    {
+      "name": "Wizards-PT-BR-v1.zip",
+      "path": "resourcepacks/Wizards-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/tQpw9bjN/versions/aigEIcuL/Wizards-PT-BR-v1.zip",
+      "sha1": "4a03e9cb3204c1a2053c119da974ea90593bd7cb"
+    },
+    {
+      "name": "Handcrafted-PT-BR-v1.zip",
+      "path": "resourcepacks/Handcrafted-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/Z1YxhJSN/versions/BqE9clxj/Handcrafted-PT-BR-v1.zip",
+      "sha1": "25c79600cf7d58900b900ac145fc6118f748acff"
+    },
+    {
+      "name": "winterly-0.9.3+1.20.jar",
+      "path": "mods/winterly-0.9.3+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/CEvDfomf/versions/5tRFmRAm/winterly-0.9.3%2B1.20.jar",
+      "sha1": "6586e290b065930d0560a0f2cd459d8a324e0ac3"
+    },
+    {
+      "name": "end_food_for_everyone-1.20.1_1.0.0.zip",
+      "path": "datapacks/end_food_for_everyone-1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/9Qe6JYaQ/versions/GIyQ4VCj/end_food_for_everyone-1.20.1_1.0.0.zip",
+      "sha1": "7938a00cc2542789a25fe72acee96ef4f9bccf5f"
+    },
+    {
+      "name": "Ae2wtlib-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Ae2wtlib-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/QeaSo21o/versions/TrnAeH4x/Ae2wtlib-Spanish-v1.0.0.zip",
+      "sha1": "14eb14a125e8933c3f095abe20cc5b9c66223b4c"
+    },
+    {
+      "name": "archers-1.3.0+1.20.1.jar",
+      "path": "mods/archers-1.3.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/H5nqeKSL/archers-1.3.0%2B1.20.1.jar",
+      "sha1": "ef28eaebd580ec432330e303ce64eb541e95860c"
+    },
+    {
+      "name": "Philipsruins-PT-BR-v1.zip",
+      "path": "resourcepacks/Philipsruins-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/ErKC4bKz/versions/vpXWykd3/Philipsruins-PT-BR-v1.zip",
+      "sha1": "dad4342365f1d8cee0cb72c97615de55f8ea5160"
+    },
+    {
+      "name": "Tiered_Spellbooks.zip",
+      "path": "resourcepacks/Tiered_Spellbooks.zip",
+      "url": "https://cdn.modrinth.com/data/TlLDtNwS/versions/8ssXPxSu/Tiered_Spellbooks.zip",
+      "sha1": "34398b9eddbb260b2711d5bfe8b5427b975ee3cb"
+    },
+    {
+      "name": "YungsBetterEndIsland-1.20-Fabric-2.0.6.jar",
+      "path": "mods/YungsBetterEndIsland-1.20-Fabric-2.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/qJTsmyiE/YungsBetterEndIsland-1.20-Fabric-2.0.6.jar",
+      "sha1": "169bc72b247240b79cad00751e2d5a2b7493a389"
+    },
+    {
+      "name": "Create_Applied_Energistics_2.zip",
+      "path": "resourcepacks/Create_Applied_Energistics_2.zip",
+      "url": "https://cdn.modrinth.com/data/wNukWjYj/versions/Bs7kIwYJ/Create_Applied_Energistics_2.zip",
+      "sha1": "69d11e76d636a372f08a314d28624edd855eecae"
+    },
+    {
+      "name": "Mythicupgrades-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Mythicupgrades-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/q2EnXVjg/versions/liFJQgQq/Mythicupgrades-Spanish-v1.0.0.zip",
+      "sha1": "9549f338f866ed18a709dd6a6f8daaf7c5d3fdd7"
+    },
+    {
+      "name": "cicada-lib-0.14.3+1.20.1.jar",
+      "path": "mods/cicada-lib-0.14.3+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/IwCkru1D/versions/BWXjXtWI/cicada-lib-0.14.3%2B1.20.1.jar",
+      "sha1": "7020750b6da78cc12de1607c79b099714c178b35"
+    },
+    {
+      "name": "applied-botanics-fabric-1.5.2.jar",
+      "path": "mods/applied-botanics-fabric-1.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/545hUrw9/versions/xyBemygB/applied-botanics-fabric-1.5.2.jar",
+      "sha1": "87a4bc95365d9473f09741db373d92493b3bed35"
+    },
+    {
+      "name": "mobhealthbar-fabric-1.20.x-2.3.0.jar",
+      "path": "mods/mobhealthbar-fabric-1.20.x-2.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/wtk2r10e/versions/x38ZMwb1/mobhealthbar-fabric-1.20.x-2.3.0.jar",
+      "sha1": "07b7f6a929c42a815d5fd32cd62b628b6f0df296"
+    },
+    {
+      "name": "architectury-9.2.14-fabric.jar",
+      "path": "mods/architectury-9.2.14-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WbL7MStR/architectury-9.2.14-fabric.jar",
+      "sha1": "4fa65e32dbf63a871a30fe8ec6fbff9a4b8d007d"
+    },
+    {
+      "name": "Tierify-FABRIC-1.20.1-1.2.0.jar",
+      "path": "mods/Tierify-FABRIC-1.20.1-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/k4TNt1mM/versions/7ear4nmy/Tierify-FABRIC-1.20.1-1.2.0.jar",
+      "sha1": "d518fb9afefbd23acc9c0a41c5f7752cda5e7c55"
+    },
+    {
+      "name": "no-report-button-fabric-1.5.0.jar",
+      "path": "mods/no-report-button-fabric-1.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/9WJeSpTH/versions/rq7A1SX4/no-report-button-fabric-1.5.0.jar",
+      "sha1": "11363303661a54cc14376e23cbc32c189dbae92a"
+    },
+    {
+      "name": "AttributeFix-Fabric-1.20.1-21.0.5.jar",
+      "path": "mods/AttributeFix-Fabric-1.20.1-21.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/9PvB3nqH/AttributeFix-Fabric-1.20.1-21.0.5.jar",
+      "sha1": "181c94abb434890b4d1422544b8e400b73b6f8c6"
+    },
+    {
+      "name": "dawn-5.0.0.jar",
+      "path": "mods/dawn-5.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/meZK2DCX/versions/J6b05anw/dawn-5.0.0.jar",
+      "sha1": "9421690865083eac83332125eb7696b27e80e723"
+    },
+    {
+      "name": "cherishedworlds-fabric-6.1.7+1.20.1.jar",
+      "path": "mods/cherishedworlds-fabric-6.1.7+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/3azQ6p0W/versions/K58Y722e/cherishedworlds-fabric-6.1.7%2B1.20.1.jar",
+      "sha1": "da9ecf9e350accf60a2f428217f336631b03d603"
+    },
+    {
+      "name": "BarteringStation-v8.0.0-1.20.1-Fabric.jar",
+      "path": "mods/BarteringStation-v8.0.0-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/EOig9U0j/versions/tCw8RpfZ/BarteringStation-v8.0.0-1.20.1-Fabric.jar",
+      "sha1": "876084f943972639ce4997a80fb72f0f78ac8dec"
+    },
+    {
+      "name": "azurelibarmor-fabric-1.20.1-2.0.14.jar",
+      "path": "mods/azurelibarmor-fabric-1.20.1-2.0.14.jar",
+      "url": "https://cdn.modrinth.com/data/pduQXSbl/versions/tSxCdYXC/azurelibarmor-fabric-1.20.1-2.0.14.jar",
+      "sha1": "df49117310e310999c5508a36acbf15e7d1319bf"
+    },
+    {
+      "name": "createaddition-fabric+1.20.1-1.3.4.jar",
+      "path": "mods/createaddition-fabric+1.20.1-1.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/KIAYldwh/createaddition-fabric%2B1.20.1-1.3.4.jar",
+      "sha1": "22843b7edd3f1b151a8aaeffe72ec3c827929b36"
+    },
+    {
+      "name": "sorted_enchantments-2.0.0+1.19.3+fabric.jar",
+      "path": "mods/sorted_enchantments-2.0.0+1.19.3+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/jmHEp0Dv/versions/NYJkzA3f/sorted_enchantments-2.0.0%2B1.19.3%2Bfabric.jar",
+      "sha1": "e0cd809dc3bb7973f21325437f7e4e17ba04787d"
+    },
+    {
+      "name": "HTP-Extendedae-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Extendedae-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/IIdvkT4S/versions/p7u57GSs/HTP-Extendedae-TranslationPack-v1.0.0.zip",
+      "sha1": "6ba22030873059a195507df3f903d079c78a0b9e"
+    },
+    {
+      "name": "Derelict-PT-BR-v1.zip",
+      "path": "resourcepacks/Derelict-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/DvRN9Ccb/versions/g5SuKKsk/Derelict-PT-BR-v1.zip",
+      "sha1": "09a460fc9d2486740fef3c2ffa774b03eca2f04e"
+    },
+    {
+      "name": "crossbows_reloaded_1.20.1_1.0.0.zip",
+      "path": "datapacks/crossbows_reloaded_1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/7LEP4XD2/versions/BpCbW0JK/crossbows_reloaded_1.20.1_1.0.0.zip",
+      "sha1": "9fd3b16e706cd4ca1f42cb7c073535069df60621"
+    },
+    {
+      "name": "Ends_delight-PT-BR-v1.zip",
+      "path": "resourcepacks/Ends_delight-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/tWoWOrgw/versions/X14pWowf/Ends_delight-PT-BR-v1.zip",
+      "sha1": "dafb0149fc40df0b6dd53063db371660d5245a53"
+    },
+    {
+      "name": "YouShallNotSpawn-fabric-1.20.x-2.0.2.jar",
+      "path": "mods/YouShallNotSpawn-fabric-1.20.x-2.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/EjXcpmEA/versions/2CpnF7bC/YouShallNotSpawn-fabric-1.20.x-2.0.2.jar",
+      "sha1": "6ae7a59c180302a3dfa83611dbdbea6305a28547"
+    },
+    {
+      "name": "NightConfigFixes-v8.0.0-1.20.1-Fabric.jar",
+      "path": "mods/NightConfigFixes-v8.0.0-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/HgALhmVM/versions/AITsoSM2/NightConfigFixes-v8.0.0-1.20.1-Fabric.jar",
+      "sha1": "cfdaacb6252b51e92362a15cc7a0212b1a225780"
+    },
+    {
+      "name": "YungsBetterDungeons-1.20-Fabric-4.0.4.jar",
+      "path": "mods/YungsBetterDungeons-1.20-Fabric-4.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/nidyvq2m/YungsBetterDungeons-1.20-Fabric-4.0.4.jar",
+      "sha1": "cb4ea32fe75c9dbcd62f6f3d3f912c1b79ac697a"
+    },
+    {
+      "name": "structure_pool_api-1.0+1.20.1.jar",
+      "path": "mods/structure_pool_api-1.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Syp6lSTL/structure_pool_api-1.0%2B1.20.1.jar",
+      "sha1": "4af199a3930dc5b1d343a7824b69063d240f0c0f"
+    },
+    {
+      "name": "ExtremeSoundMuffler-3.51-fabric-1.20.1.jar",
+      "path": "mods/ExtremeSoundMuffler-3.51-fabric-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/G2IPOBt4/ExtremeSoundMuffler-3.51-fabric-1.20.1.jar",
+      "sha1": "333a5be61046d093dc7b8f59866e161c2349472a"
+    },
+    {
+      "name": "HTP-Mcda-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Mcda-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Wp1eCPRb/versions/RvVm0I9b/HTP-Mcda-TranslationPack-v1.0.0.zip",
+      "sha1": "0542823853432f99907c75f39ad2747b7ecdbad8"
+    },
+    {
+      "name": "gun-scaling-2.1.0.jar",
+      "path": "mods/gun-scaling-2.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/dbVomK9Z/versions/xObOj5b9/gun-scaling-2.1.0.jar",
+      "sha1": "21639434c330115770a6210fb778fe39ddc6f787"
+    },
+    {
+      "name": "iris-1.7.6+mc1.20.1.jar",
+      "path": "mods/iris-1.7.6+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
+      "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
+    },
+    {
+      "name": "HTP-Archers_expansion-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Archers_expansion-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/hFbSMpp7/versions/95s7X8n0/HTP-Archers_expansion-TranslationPack-v1.0.0.zip",
+      "sha1": "0400a26719a1f487e840ed35db7a55c86e4145fc"
+    },
+    {
+      "name": "ArchersExpansion-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/ArchersExpansion-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Pgkg613e/versions/FPIqYwlz/ArchersExpansion-Spanish-v1.0.0.zip",
+      "sha1": "1f5a072112f50bb9020792e51818af62c0c553e5"
+    },
+    {
+      "name": "shut-up-mcd-1.2.0.jar",
+      "path": "mods/shut-up-mcd-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/VL4V3sqR/versions/YFaYYTrw/shut-up-mcd-1.2.0.jar",
+      "sha1": "356297767da64864c71cc13ff6184dfa12856b45"
+    },
+    {
+      "name": "Stoneworks-v8.0.0-1.20.1-Fabric.jar",
+      "path": "mods/Stoneworks-v8.0.0-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/FzyTKtVF/versions/t4FwBQrZ/Stoneworks-v8.0.0-1.20.1-Fabric.jar",
+      "sha1": "aa3cf672107f9707425ee9f80f15fbaeaf493f94"
+    },
+    {
+      "name": "Highlighter-1.20.1-fabric-1.1.9.jar",
+      "path": "mods/Highlighter-1.20.1-fabric-1.1.9.jar",
+      "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/vyEyvJgV/Highlighter-1.20.1-fabric-1.1.9.jar",
+      "sha1": "12fd494098bbcf8d34b1cb939587599594d4e9bf"
+    },
+    {
+      "name": "Appbot-PT-BR-v1.zip",
+      "path": "resourcepacks/Appbot-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/D8HOJ4zh/versions/lSlLs4ui/Appbot-PT-BR-v1.zip",
+      "sha1": "ea208d471fa8b17918857b058fd303e8e7368401"
+    },
+    {
+      "name": "spellbladenext-2.3.0+1.20.1.jar",
+      "path": "mods/spellbladenext-2.3.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/VJkx9nDN/versions/720mYNSd/spellbladenext-2.3.0%2B1.20.1.jar",
+      "sha1": "e1624284d3b9678128d5b33b3b15d6170374ab34"
+    },
+    {
+      "name": "oxidized-1.8.2.jar",
+      "path": "mods/oxidized-1.8.2.jar",
+      "url": "https://cdn.modrinth.com/data/wOZRkmgG/versions/dH4eImYJ/oxidized-1.8.2.jar",
+      "sha1": "4a558272d318212a92bf81ceaa7bb78d865582aa"
+    },
+    {
+      "name": "ae2-emi-crafting-1.3.1.jar",
+      "path": "mods/ae2-emi-crafting-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/eVAp8Nkw/versions/lEmazn2j/ae2-emi-crafting-1.3.1.jar",
+      "sha1": "1a8d8e4a58c9be517c05c14f36c7d663f65a569f"
+    },
+    {
+      "name": "HTP-More_rpg_classes-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-More_rpg_classes-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Vf1JmUQw/versions/ZFZE5u6M/HTP-More_rpg_classes-TranslationPack-v1.0.0.zip",
+      "sha1": "91469667d79953aa295feef729fa169e89bdc856"
+    },
+    {
+      "name": "Boat-Item-View-Fabric-1.20.1-0.0.5.jar",
+      "path": "mods/Boat-Item-View-Fabric-1.20.1-0.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/BdKIyOLe/versions/Q3Z6GESL/Boat-Item-View-Fabric-1.20.1-0.0.5.jar",
+      "sha1": "c71b4fa8fd4ca580f39f94f278c1864c3befca51"
+    },
+    {
+      "name": "Chunky-1.3.146.jar",
+      "path": "mods/Chunky-1.3.146.jar",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/NHWYq9at/Chunky-1.3.146.jar",
+      "sha1": "b5672d69dc2b210ab2165a27afc03a424fa2b46a"
+    },
+    {
+      "name": "RunicGrimoireDisabler.zip",
+      "path": "resourcepacks/RunicGrimoireDisabler.zip",
+      "url": "https://cdn.modrinth.com/data/Wfi30LiS/versions/fRnj0V2l/RunicGrimoireDisabler.zip",
+      "sha1": "d598d780ba7ec857d5b2b24c2fdc53701757f427"
+    },
+    {
+      "name": "Herbalbrews-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Herbalbrews-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/C50W3aIB/versions/y1a8HBfC/Herbalbrews-Spanish-v1.0.0.zip",
+      "sha1": "7a9c5b26c0d2a14d12908ec46a249f1503dbe47b"
+    },
+    {
+      "name": "create_applied_energistics_recipes_alts_1.20.1-1.0.zip",
+      "path": "datapacks/create_applied_energistics_recipes_alts_1.20.1-1.0.zip",
+      "url": "https://cdn.modrinth.com/data/6whQ8BR6/versions/MdbffYfH/create_applied_energistics_recipes_alts_1.20.1-1.0.1.zip",
+      "sha1": "933b0a7f6cdc29c47e90b7bd911ad29b1fba1263"
+    },
+    {
+      "name": "mythic-mounts-1.20.1-7.2.jar",
+      "path": "mods/mythic-mounts-1.20.1-7.2.jar",
+      "url": "https://cdn.modrinth.com/data/xP7vOoRA/versions/a9GfsY3e/mythic-mounts-1.20.1-7.2.jar",
+      "sha1": "95e811ab49cb4fc579258270a84648c325a2b80a"
+    },
+    {
+      "name": "justhammers-fabric-20.1.5+mc1.20.1.jar",
+      "path": "mods/justhammers-fabric-20.1.5+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/edU0NbZZ/versions/B5VNswMi/justhammers-fabric-20.1.5%2Bmc1.20.1.jar",
+      "sha1": "f250d3ad5739bb95549bafbdc2d1c36605ef9362"
+    },
+    {
+      "name": "comforts-fabric-6.4.0+1.20.1.jar",
+      "path": "mods/comforts-fabric-6.4.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/pMr60Kkq/comforts-fabric-6.4.0%2B1.20.1.jar",
+      "sha1": "96c1b52fa6dcff140b56e17ce980d2a5c528fad2"
+    },
+    {
+      "name": "HTP-Tierify-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Tierify-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/leeLBFjP/versions/x2oRtzUp/HTP-Tierify-TranslationPack-v1.0.0.zip",
+      "sha1": "a40ac3e01ed6cfa7202776fab0815b71374e7e57"
+    },
+    {
+      "name": "redirected-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/redirected-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/QkgWbSnA/redirected-fabric-1.0.0-1.20.1.jar",
+      "sha1": "3f7ced13e94394b12cb6d6092aba7cf0d884b748"
+    },
+    {
+      "name": "BetterCompatibilityChecker-fabric-4.0.8+mc1.20.1.jar",
+      "path": "mods/BetterCompatibilityChecker-fabric-4.0.8+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/KJhXPbHQ/versions/1Z83Pw2p/BetterCompatibilityChecker-fabric-4.0.8%2Bmc1.20.1.jar",
+      "sha1": "8aa26b0ec2f48e65598fab5cf08cea569d87dc48"
+    },
+    {
+      "name": "HTP-Things-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Things-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Kwfjfn3m/versions/e9wLGA1A/HTP-Things-TranslationPack-v1.0.0.zip",
+      "sha1": "6ba5d9af57f8771d53c099daea44f2e617086985"
+    },
+    {
+      "name": "Ashen_Custom_Mobs_x_Fresh_Animations.zip",
+      "path": "resourcepacks/Ashen_Custom_Mobs_x_Fresh_Animations.zip",
+      "url": "https://cdn.modrinth.com/data/rpaqVyiI/versions/zaN2hl9z/Ashen_Custom_Mobs_x_Fresh_Animations.zip",
+      "sha1": "4f6c9780caf6438b834987371322049ffd64212e"
+    },
+    {
+      "name": "player-animation-lib-fabric-1.0.2-rc1+1.20.jar",
+      "path": "mods/player-animation-lib-fabric-1.0.2-rc1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/yDqYTUaf/player-animation-lib-fabric-1.0.2-rc1%2B1.20.jar",
+      "sha1": "9182c38bcf614d0ed7091b15f7e099a7f2fb3617"
+    },
+    {
+      "name": "ShowMeWhatYouGot-1.20-1.1.1.jar",
+      "path": "mods/ShowMeWhatYouGot-1.20-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/jTUiUpsh/versions/fQQ8wvKT/ShowMeWhatYouGot-1.20-1.1.1.jar",
+      "sha1": "ffbce7e75dbede02dd9f86fc8fb543598d1c336d"
+    },
+    {
+      "name": "icaruswings_transmog_compat-1.0.1.jar",
+      "path": "mods/icaruswings_transmog_compat-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/zMdf1n8V/versions/gbBKCDQe/icaruswings_transmog_compat-1.0.1.jar",
+      "sha1": "5f3a4711e459c85f8977f6761c9aaa144848d64d"
+    },
+    {
+      "name": "tbtransmog_compat-1.0.0.jar",
+      "path": "mods/tbtransmog_compat-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/A1AYC7WC/versions/sF5UdZQ6/tbtransmog_compat-1.0.0.jar",
+      "sha1": "fed56d10a00daa650a0b649cd6288ab7e275f668"
+    },
+    {
+      "name": "expandeddelight-0.3.2.jar",
+      "path": "mods/expandeddelight-0.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/e9V6wFcR/versions/4KEfJPHI/expandeddelight-0.3.2.jar",
+      "sha1": "694a256f1dae0d70c352fe34c9ce6727c2ef37b3"
+    },
+    {
+      "name": "bettertrims-2.3.2.jar",
+      "path": "mods/bettertrims-2.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/98ytUvlc/versions/Fcx2XZ7O/bettertrims-2.3.2.jar",
+      "sha1": "e2d704ce12d694e546a58b3d0e78d55ec1c47ed5"
+    },
+    {
+      "name": "resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+      "path": "mods/resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/2gStMKhM/resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+      "sha1": "d351fd7247c8adc0fe41d6b3a04bf869fdf4ddbc"
+    },
+    {
+      "name": "Archon-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Archon-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/jpr1yVwC/versions/6G7tczWW/Archon-Spanish-v1.0.0.zip",
+      "sha1": "94369f6c5ce013be7e6c2ba0231c662d0dd231b9"
+    },
+    {
+      "name": "coroutil-fabric-1.20.1-1.3.7.jar",
+      "path": "mods/coroutil-fabric-1.20.1-1.3.7.jar",
+      "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/7tRnsYkP/coroutil-fabric-1.20.1-1.3.7.jar",
+      "sha1": "0b9a1b0db34d1271fe7bcc4ec0e451c3fb25a04c"
+    },
+    {
+      "name": "letsdo-vinery-fabric-1.4.41.jar",
+      "path": "mods/letsdo-vinery-fabric-1.4.41.jar",
+      "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/Xv8zHKzi/letsdo-vinery-fabric-1.4.41.jar",
+      "sha1": "3e65b576e50b6c1ffdd8213ecc43bf91f1477785"
+    },
+    {
+      "name": "Ashen_Advanced_Netherite_Support_1.0.zip",
+      "path": "resourcepacks/Ashen_Advanced_Netherite_Support_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/MnivJnH2/versions/DHd7izzX/Ashen_Advanced_Netherite_Support_1.0.zip",
+      "sha1": "e2b21aa7f5dad3e2a1f0da59e597cf159aa83a53"
+    },
+    {
+      "name": "Ad_astra-PT-BR-v1.zip",
+      "path": "resourcepacks/Ad_astra-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/VDIeoFRm/versions/g6Z0TfZv/Ad_astra-PT-BR-v1.zip",
+      "sha1": "0a7fc7195edc7896aea588cd8928bffc138aa40a"
+    },
+    {
+      "name": "extra-mod-integrations-0.4.7+1.20.1.jar",
+      "path": "mods/extra-mod-integrations-0.4.7+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/bpRHnWUb/versions/V1QbMdYW/extra-mod-integrations-0.4.7%2B1.20.1.jar",
+      "sha1": "3c7c6645130f35772d81ba8a9cd70e6a85d0bbc8"
+    },
+    {
+      "name": "Spellbladenext-PT-BR-v1.zip",
+      "path": "resourcepacks/Spellbladenext-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/sMJRdGt5/versions/8smWOoDz/Spellbladenext-PT-BR-v1.zip",
+      "sha1": "eecf8fd63d1a8b095292cf6e1e83458c29d5fb26"
+    },
+    {
+      "name": "YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar",
+      "path": "mods/YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/lYpHN3iF/YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar",
+      "sha1": "2803abcf20bf150aa735faa409a23406da69415c"
+    },
+    {
+      "name": "death_knights_spell_tweaks_1.20.1-1.0.zip",
+      "path": "datapacks/death_knights_spell_tweaks_1.20.1-1.0.zip",
+      "url": "https://cdn.modrinth.com/data/EwzciLmm/versions/OduJIxpX/death_knights_spell_tweaks_1.20.1-1.0.zip",
+      "sha1": "749706b90770415a0aaf253b06e0fd0fed693409"
+    },
+    {
+      "name": "modpack-update-checker-1.20.1-fabric-0.15.6.jar",
+      "path": "mods/modpack-update-checker-1.20.1-fabric-0.15.6.jar",
+      "url": "https://cdn.modrinth.com/data/rR4tY6Cw/versions/LVoowSbQ/modpack-update-checker-1.20.1-fabric-0.15.6.jar",
+      "sha1": "5acd6bafbdde41d3d6b025772b4eacce5a710e0f"
+    },
+    {
+      "name": "Decorative Blocks-fabric-1.20.1-4.0.3.jar",
+      "path": "mods/Decorative Blocks-fabric-1.20.1-4.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/Cq0m2EIu/versions/qOSiOXBm/Decorative%20Blocks-fabric-1.20.1-4.0.3.jar",
+      "sha1": "5f2f0ed8fc1e032502bcb5ad5a8069d7a832caca"
+    },
+    {
+      "name": "ChippedExpress-universal-20x.jar",
+      "path": "mods/ChippedExpress-universal-20x.jar",
+      "url": "https://cdn.modrinth.com/data/dQIcJONI/versions/afYSWdXF/ChippedExpress-universal-20x.jar",
+      "sha1": "47fd0dc3aff5b5069e657629646541c688383bc0"
+    },
+    {
+      "name": "chefs-delight-1.0.4-fabric-1.20.1.jar",
+      "path": "mods/chefs-delight-1.0.4-fabric-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/XYvlR0wq/chefs-delight-1.0.4-fabric-1.20.1.jar",
+      "sha1": "8742572ac85ac1fe28c6f3cf19909583dd3fc718"
+    },
+    {
+      "name": "archers_expansion_spell_tweaks_1.20.1_1.2.0.zip",
+      "path": "datapacks/archers_expansion_spell_tweaks_1.20.1_1.2.0.zip",
+      "url": "https://cdn.modrinth.com/data/E0OyXto2/versions/yyC5jXit/archers_expansion_spell_tweaks_1.20.1_1.2.0.zip",
+      "sha1": "f96fd7627ef2236886bf5da61261abd9c3dde629"
+    },
+    {
+      "name": "do_a_barrel_roll-fabric-3.6.1+1.20.1.jar",
+      "path": "mods/do_a_barrel_roll-fabric-3.6.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/6FtRfnLg/versions/CuLlUIYD/do_a_barrel_roll-fabric-3.6.1%2B1.20.1.jar",
+      "sha1": "2efedb58832380d3a6f6445033b12222aa247f9a"
+    },
+    {
+      "name": "modmenu-7.2.2.jar",
+      "path": "mods/modmenu-7.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar",
+      "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+    },
+    {
+      "name": "convenientdecor-0.4.3.jar",
+      "path": "mods/convenientdecor-0.4.3.jar",
+      "url": "https://cdn.modrinth.com/data/gMWAhU1n/versions/JrcEJiEH/convenientdecor-0.4.3.jar",
+      "sha1": "652c4b2908baa6cfeffaaecb2399f0ed41549bf8"
+    },
+    {
+      "name": "spark-1.10.53-fabric.jar",
+      "path": "mods/spark-1.10.53-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/XGW2fviP/spark-1.10.53-fabric.jar",
+      "sha1": "252de323db10d2b49ef74f8e7a6a5c72929be140"
+    },
+    {
+      "name": "satisfying_buttons-fabric-1.1.2-1.20.1.jar",
+      "path": "mods/satisfying_buttons-fabric-1.1.2-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Zf8HMFM5/versions/QscaKxur/satisfying_buttons-fabric-1.1.2-1.20.1.jar",
+      "sha1": "858fc0bf84af02d97fc5f2ff712ebbee39b2f2ad"
+    },
+    {
+      "name": "archers-expansion-0.2.6-1.20.1.jar",
+      "path": "mods/archers-expansion-0.2.6-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/1BHIIm4m/versions/ZQgCdsbG/archers-expansion-0.2.6-1.20.1.jar",
+      "sha1": "5242f51c8d4d44f8526b0e9ab54c4b21a304ddb8"
+    },
+    {
+      "name": "BHMenu-Fabric-1.20.1-2.4.2.jar",
+      "path": "mods/BHMenu-Fabric-1.20.1-2.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/yWSAtnfH/versions/HAi7y1XH/BHMenu-Fabric-1.20.1-2.4.2.jar",
+      "sha1": "f2c97fabe85e708ef9dbab0c024ca19072ac9150"
+    },
+    {
+      "name": "ranged_weapon_api-1.1.4+1.20.1.jar",
+      "path": "mods/ranged_weapon_api-1.1.4+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/6LUH2hok/ranged_weapon_api-1.1.4%2B1.20.1.jar",
+      "sha1": "0766a20408c19c5abed47784220f9d33fbac22dd"
+    },
+    {
+      "name": "indium-1.0.36+mc1.20.1.jar",
+      "path": "mods/indium-1.0.36+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Orvt0mRa/versions/nQHYSjxO/indium-1.0.36%2Bmc1.20.1.jar",
+      "sha1": "d824614e7a173d273167969f427702f51846aca7"
+    },
+    {
+      "name": "betterarcheology-1.2.1-1.20.1.jar",
+      "path": "mods/betterarcheology-1.2.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/zCh7omyG/versions/QNQXrdhi/betterarcheology-1.2.1-1.20.1.jar",
+      "sha1": "6bdf69749295de368fac4ee1822c2517a1f345a8"
+    },
+    {
+      "name": "DeathKnights-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/DeathKnights-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/qNyryQao/versions/HRJIQRlL/DeathKnights-Spanish-v1.0.0.zip",
+      "sha1": "84e61903a5cd04df1d2b7dc598f29cd5523ff586"
+    },
+    {
+      "name": "letsdo-herbalbrews-fabric-1.0.12.jar",
+      "path": "mods/letsdo-herbalbrews-fabric-1.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/Eh11TaTm/versions/txZ8qKXK/letsdo-herbalbrews-fabric-1.0.12.jar",
+      "sha1": "9776b9cd5c06dd76fc7d4b75de971eec9d84bb26"
+    },
+    {
+      "name": "ltxtbfix-1.20.1-fabric-1.0.2.jar",
+      "path": "mods/ltxtbfix-1.20.1-fabric-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/QDRnCqG7/versions/fBO3iw2h/ltxtbfix-1.20.1-fabric-1.0.2.jar",
+      "sha1": "3b3c2bd8d2520f2a073ae4445995cb6cb1dcb0c0"
+    },
+    {
+      "name": "megacells-fabric-2.4.6-1.20.1.jar",
+      "path": "mods/megacells-fabric-2.4.6-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/jjuIRIVr/versions/NINqmdmJ/megacells-fabric-2.4.6-1.20.1.jar",
+      "sha1": "5838fad5b38552b607d93bb8c1fc6040929b2c55"
+    },
+    {
+      "name": "opacpvp-fabric-1.0.1-1.20.1.jar",
+      "path": "mods/opacpvp-fabric-1.0.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/xcparckV/versions/r68vfHEY/opacpvp-fabric-1.0.1-1.20.1.jar",
+      "sha1": "202987c41993094dcea283e51f266f197381bfa7"
+    },
+    {
+      "name": "emi-1.1.24+1.20.1+fabric.jar",
+      "path": "mods/emi-1.1.24+1.20.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/YbXDHf8W/emi-1.1.24%2B1.20.1%2Bfabric.jar",
+      "sha1": "fe02a2fa876cf7a651db39af12d3d2c02d0ae397"
+    },
+    {
+      "name": "blur-3.1.0.jar",
+      "path": "mods/blur-3.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/dki8Ab2D/blur-3.1.0.jar",
+      "sha1": "3a0811af7f425daab896fbfc38898a22e7af39cf"
+    },
+    {
+      "name": "betterbeds-1.3.0-1.19.3.jar",
+      "path": "mods/betterbeds-1.3.0-1.19.3.jar",
+      "url": "https://cdn.modrinth.com/data/kKwy3HU9/versions/oA7DgMo2/betterbeds-1.3.0-1.19.3.jar",
+      "sha1": "be8020ab06b679bb33f93a7e9ade8a783985eab0"
+    },
+    {
+      "name": "letsdo-brewery-fabric-1.1.9.jar",
+      "path": "mods/letsdo-brewery-fabric-1.1.9.jar",
+      "url": "https://cdn.modrinth.com/data/cV5LQXKx/versions/bNIWDoVP/letsdo-brewery-fabric-1.1.9.jar",
+      "sha1": "1a4e55678c4f679526f2ea252329b6d5aa12d7b8"
+    },
+    {
+      "name": "Ashen_Simple_Foliage.zip",
+      "path": "resourcepacks/Ashen_Simple_Foliage.zip",
+      "url": "https://cdn.modrinth.com/data/Mddj0vpG/versions/HOyYStCg/Ashen_Simple_Foliage.zip",
+      "sha1": "7e0d7abcaa13ce24723cf73cb558454bb0a3e7c7"
+    },
+    {
+      "name": "Prominent_OST-GLOBAL-MC1.20.1-1.0.0.jar",
+      "path": "mods/Prominent_OST-GLOBAL-MC1.20.1-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/J9S0jXBm/versions/dxBTwEBg/Prominent_OST-GLOBAL-MC1.20.1-1.0.0.jar",
+      "sha1": "49e96f6600199775147a0047c566d5851199c3cb"
+    },
+    {
+      "name": "Prominence-Custom-Lootr.zip",
+      "path": "resourcepacks/Prominence-Custom-Lootr.zip",
+      "url": "https://cdn.modrinth.com/data/J0bGM0Lw/versions/N8OygPDq/Prominence-Custom-Lootr.zip",
+      "sha1": "7c06954da01e05a21219fd287017a730d7169462"
+    },
+    {
+      "name": "LeavesBeGone-v8.0.0-1.20.1-Fabric.jar",
+      "path": "mods/LeavesBeGone-v8.0.0-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/I6xyij66/LeavesBeGone-v8.0.0-1.20.1-Fabric.jar",
+      "sha1": "ba9bef859e585a25818c46113d3f33a42f0048a8"
+    },
+    {
+      "name": "emitrades-fabric-1.2.1+mc1.20.1.jar",
+      "path": "mods/emitrades-fabric-1.2.1+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/j2HhbEE7/versions/kWMqVWTm/emitrades-fabric-1.2.1%2Bmc1.20.1.jar",
+      "sha1": "72b51627c09e539e9f6194fc5aad862ff5f09461"
+    },
+    {
+      "name": "HTP-Thaumon-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Thaumon-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/F6zl5lF8/versions/WZMnytA4/HTP-Thaumon-TranslationPack-v1.0.0.zip",
+      "sha1": "cf2ae6a9d07728c13c5148082b26ecbcdf22da32"
+    },
+    {
+      "name": "Darkutils-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Darkutils-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/qR3igL44/versions/yZpcPP0z/Darkutils-Spanish-v1.0.0.zip",
+      "sha1": "521a6a72386799356e358a0508c2122bcfad5938"
+    },
+    {
+      "name": "Insanity-Shader-Universal-v1.650.zip",
+      "path": "shaderpacks/Insanity-Shader-Universal-v1.650.zip",
+      "url": "https://cdn.modrinth.com/data/EQWX2WiO/versions/TK0ZSsk0/Insanity-Shader-Universal-v1.650.zip",
+      "sha1": "10f06492bd7cdab8b71de10033e7f199c94e5717"
+    },
+    {
+      "name": "mobs_of_mythology-fabric-1.20.1-2.1.2.jar",
+      "path": "mods/mobs_of_mythology-fabric-1.20.1-2.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/avrKhvsK/versions/KGcX3jv3/mobs_of_mythology-fabric-1.20.1-2.1.2.jar",
+      "sha1": "5a0f34cdb6d43c5d6a6417997d9d8c4dffab890c"
+    },
+    {
+      "name": "Death_knights-PT-BR-v1.zip",
+      "path": "resourcepacks/Death_knights-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/XZFdSQKE/versions/K2H3ANbY/Death_knights-PT-BR-v1.zip",
+      "sha1": "4f31a1a7e45817c979b361b97b33087068311853"
+    },
+    {
+      "name": "resourcefullib-fabric-1.20.1-2.1.29.jar",
+      "path": "mods/resourcefullib-fabric-1.20.1-2.1.29.jar",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/UOdaYbhh/resourcefullib-fabric-1.20.1-2.1.29.jar",
+      "sha1": "e1d85a3100c2f3683a65dca20518e3914d82b0f0"
+    },
+    {
+      "name": "ends_delight-refabricated-1.20.1-2.5.jar",
+      "path": "mods/ends_delight-refabricated-1.20.1-2.5.jar",
+      "url": "https://cdn.modrinth.com/data/yHN0njMr/versions/kNmI1WJu/ends_delight-refabricated-1.20.1-2.5.jar",
+      "sha1": "8e87b47ae494350297c6b936ddc0bdf6b44e85ff"
+    },
+    {
+      "name": "MSW Guns' Upswing.zip",
+      "path": "datapacks/MSW Guns' Upswing.zip",
+      "url": "https://cdn.modrinth.com/data/YrjK7iO7/versions/T5G5EERS/MSW%20Guns%27%20Upswing.zip",
+      "sha1": "ef63120d0d9625eb6676a81577e2a02d6099f467"
+    },
+    {
+      "name": "spell_enchants_for_all_1.1.zip",
+      "path": "datapacks/spell_enchants_for_all_1.1.zip",
+      "url": "https://cdn.modrinth.com/data/FKNSGsFd/versions/pSbmJUmP/spell_enchants_for_all_1.1.zip",
+      "sha1": "c4f5fa679950d89c49bc1b4ea0fe62aaada1727b"
+    },
+    {
+      "name": "wraith-waystones-3.3.3+mc1.20.1.jar",
+      "path": "mods/wraith-waystones-3.3.3+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/sTZr7NVo/versions/pVMFGW45/wraith-waystones-3.3.3%2Bmc1.20.1.jar",
+      "sha1": "ac9364386ec7d2db1701c02f8774085ee7ebe6c7"
+    },
+    {
+      "name": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+      "path": "mods/reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/Rc9pkPug/reeses_sodium_options-1.7.2%2Bmc1.20.1-build.101.jar",
+      "sha1": "206f1b01b99ac3df99ddd84ed96b466a8700412d"
+    },
+    {
+      "name": "GamerAxeRebalance.zip",
+      "path": "resourcepacks/GamerAxeRebalance.zip",
+      "url": "https://cdn.modrinth.com/data/zBS0rEJM/versions/x3hwRJ4i/GamerAxeRebalance.zip",
+      "sha1": "e7d2fda62246ab4f3734322cda77334a669130c6"
+    },
+    {
+      "name": "HTP-Megacells-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Megacells-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/vIMJ9yGd/versions/FHLZWF7j/HTP-Megacells-TranslationPack-v1.0.0.zip",
+      "sha1": "76d3661ea66308fa74c3d1cdb9f4bb56705fbcfb"
+    },
+    {
+      "name": "Justhammers-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Justhammers-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/3uviEXfi/versions/awYahs74/Justhammers-Spanish-v1.0.0.zip",
+      "sha1": "e9faad771dba860b58a7c7d0c037e4dab893556f"
+    },
+    {
+      "name": "paladins_all_the_smites-1.20.1_1.0.zip",
+      "path": "datapacks/paladins_all_the_smites-1.20.1_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/upC4bJJu/versions/35guV4kO/paladins_all_the_smites-1.20.1_1.0.zip",
+      "sha1": "aed80330d5c0a9cf4c8981f31fed6050807352b6"
+    },
+    {
+      "name": "mcdw_all_the_smites-1.20.1_1.0.zip",
+      "path": "datapacks/mcdw_all_the_smites-1.20.1_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/aWXygxuL/versions/fgY1A6jP/mcdw_all_the_smites-1.20.1_1.0.zip",
+      "sha1": "abe39d83c07b8ada5ad85b31e85f1dbabc50e2ab"
+    },
+    {
+      "name": "farmersknives-3.2.jar",
+      "path": "mods/farmersknives-3.2.jar",
+      "url": "https://cdn.modrinth.com/data/uc3VdfLM/versions/dH5N4o0F/farmersknives-3.2.jar",
+      "sha1": "eb79d941a640f7abe75e0ba453e9c894384c3d3b"
+    },
+    {
+      "name": "eternal_attributes-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/eternal_attributes-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/gRpWzx1s/versions/AIfteXrs/eternal_attributes-fabric-1.0.0-1.20.1.jar",
+      "sha1": "b256a1e8c45eba5e576b0b8165b0e9cf90024f0f"
+    },
+    {
+      "name": "HTP-Mcdw-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Mcdw-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/BBf2hpDQ/versions/W2S03CIZ/HTP-Mcdw-TranslationPack-v1.0.0.zip",
+      "sha1": "1f917c360402f674954b171f45987c0d48335ae2"
+    },
+    {
+      "name": "soulslikeweaponry_all_the_smites-1.20.1_1.0.0.zip",
+      "path": "datapacks/soulslikeweaponry_all_the_smites-1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/EtJPWDwR/versions/cVxnwP5k/soulslikeweaponry_all_the_smites-1.20.1_1.0.0.zip",
+      "sha1": "a757159ca5ce83153931271e2537094bbb286ebe"
+    },
+    {
+      "name": "better-trim-tooltips-1.0.1.jar",
+      "path": "mods/better-trim-tooltips-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/WMoUFmXc/versions/azD5oArr/better-trim-tooltips-1.0.1.jar",
+      "sha1": "5cb640048145f647fd879d68b2db953607610c8e"
+    },
+    {
+      "name": "RegionsUnexploredFabric-0.5.6+1.20.1.jar",
+      "path": "mods/RegionsUnexploredFabric-0.5.6+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/rhE8MT9Z/RegionsUnexploredFabric-0.5.6%2B1.20.1.jar",
+      "sha1": "3b5df7c76431a47d80669f5c1be07136c3e160c0"
+    },
+    {
+      "name": "Pastel-Shaders-Universal-v1.200.zip",
+      "path": "shaderpacks/Pastel-Shaders-Universal-v1.200.zip",
+      "url": "https://cdn.modrinth.com/data/BkTdFBUU/versions/w3Pxx3b4/Pastel-Shaders-Universal-v1.200.zip",
+      "sha1": "d9492996359ddaad54707f21671a6c47b7189f07"
+    },
+    {
+      "name": "HTP-Spell_power-TranslationPack-vunknown.zip",
+      "path": "resourcepacks/HTP-Spell_power-TranslationPack-vunknown.zip",
+      "url": "https://cdn.modrinth.com/data/mEoXNmGB/versions/KmYh4EFv/HTP-Spell_power-TranslationPack-vunknown.zip",
+      "sha1": "21ffa99ea8bd1ffeeba8596eae40b84378f2f748"
+    },
+    {
+      "name": "SimpleDiscordRichPresence-fabric-4.0.3-build.40+mc1.20.1.jar",
+      "path": "mods/SimpleDiscordRichPresence-fabric-4.0.3-build.40+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/SCAopByd/versions/LwiSX3us/SimpleDiscordRichPresence-fabric-4.0.3-build.40%2Bmc1.20.1.jar",
+      "sha1": "2c38bd166aadfd63a946de2a768eef6c99a7cf0b"
+    },
+    {
+      "name": "windchimes-1.2.4+1.20.jar",
+      "path": "mods/windchimes-1.2.4+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/iM50gcBD/versions/JapPN4QV/windchimes-1.2.4%2B1.20.jar",
+      "sha1": "98aa3508f6537ceddba1032812e4625df931f0f8"
+    },
+    {
+      "name": "animal_feeding_trough-1.1.0+1.20.1.jar",
+      "path": "mods/animal_feeding_trough-1.1.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/bRFWnJ87/versions/WkJeqkhZ/animal_feeding_trough-1.1.0%2B1.20.1.jar",
+      "sha1": "48a06994464e0e9e1751676de15b2eecccfd8ad4"
+    },
+    {
+      "name": "handcrafted-fabric-1.20.1-3.0.6.jar",
+      "path": "mods/handcrafted-fabric-1.20.1-3.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/NRw0CDAc/handcrafted-fabric-1.20.1-3.0.6.jar",
+      "sha1": "459ccaa507c4c28738c6d821e12b66de31861c66"
+    },
+    {
+      "name": "Archon-1.1.5.jar",
+      "path": "mods/Archon-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/qAHEe69a/versions/2M6Fhhxf/Archon-1.1.5.jar",
+      "sha1": "f8f4f0762543dd900cced5c68f66ea19d4e74361"
+    },
+    {
+      "name": "riverredux-0.3.1.jar",
+      "path": "mods/riverredux-0.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/dhhdnacC/versions/QDhJW5Y8/riverredux-0.3.1.jar",
+      "sha1": "2abd29414ad41aaa330a37a18f51a6b2e62db95f"
+    },
+    {
+      "name": "Log-Begone-Fabric-1.20.1-1.0.8.jar",
+      "path": "mods/Log-Begone-Fabric-1.20.1-1.0.8.jar",
+      "url": "https://cdn.modrinth.com/data/9ON3zv6e/versions/IknbjT7v/Log-Begone-Fabric-1.20.1-1.0.8.jar",
+      "sha1": "f1c697ffcf7ec79e458b3af3d32392d75bf2caff"
+    },
+    {
+      "name": "carryon-fabric-1.20.1-2.1.2.7.jar",
+      "path": "mods/carryon-fabric-1.20.1-2.1.2.7.jar",
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/Mkla4B3q/carryon-fabric-1.20.1-2.1.2.7.jar",
+      "sha1": "8f3858977becfbc26f67f4a5579881e15e07d69d"
+    },
+    {
+      "name": "Expandeddelight-PT-BR-v1.zip",
+      "path": "resourcepacks/Expandeddelight-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/l4uDl3mR/versions/S7GF2NpO/Expandeddelight-PT-BR-v1.zip",
+      "sha1": "d0769c78532402671c26e17c50cf3d5d9387f7fb"
+    },
+    {
+      "name": "Brewery-PT-BR-v1.zip",
+      "path": "resourcepacks/Brewery-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/LQ2zpXDe/versions/7czmNvIL/Brewery-PT-BR-v1.zip",
+      "sha1": "96bf8d60f8c5cc08b415aa0eb7d0af793c799700"
+    },
+    {
+      "name": "fallingleaves-1.15.6+1.20.1.jar",
+      "path": "mods/fallingleaves-1.15.6+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/flPXaySR/fallingleaves-1.15.6%2B1.20.1.jar",
+      "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb"
+    },
+    {
+      "name": "language-reload-1.7.5+1.20.1.jar",
+      "path": "mods/language-reload-1.7.5+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/UmzbPud1/language-reload-1.7.5%2B1.20.1.jar",
+      "sha1": "d825fcd495bcf53ab9ed3974a57f87b4d56d6a26"
+    },
+    {
+      "name": "TinySkeletons-v8.0.1-1.20.1-Fabric.jar",
+      "path": "mods/TinySkeletons-v8.0.1-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/A2xcMSUn/versions/pPzF5vy3/TinySkeletons-v8.0.1-1.20.1-Fabric.jar",
+      "sha1": "f91764a744e282fc8656142eaaf13966e6add76c"
+    },
+    {
+      "name": "Block Swap-fabric-1.20.1-5.0.0.0.jar",
+      "path": "mods/Block Swap-fabric-1.20.1-5.0.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/f9kXyjJX/versions/o1meCfdj/Block%20Swap-fabric-1.20.1-5.0.0.0.jar",
+      "sha1": "c1efa0ef991b8144b8aece91c3d8df956aa9717c"
+    },
+    {
+      "name": "MindfulDarkness-v8.0.3-1.20.1-Fabric.jar",
+      "path": "mods/MindfulDarkness-v8.0.3-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/pzCY6C3e/versions/hynR8fnB/MindfulDarkness-v8.0.3-1.20.1-Fabric.jar",
+      "sha1": "1dfd349b98ccba31a0da2e551e8caed439dc4b56"
+    },
+    {
+      "name": "Transmog-Spanish-v1.0.0 (1).zip",
+      "path": "resourcepacks/Transmog-Spanish-v1.0.0 (1).zip",
+      "url": "https://cdn.modrinth.com/data/BoiulX6x/versions/syygRI2u/Transmog-Spanish-v1.0.0%20%281%29.zip",
+      "sha1": "571b2727978708e29cce6ea50d95dbe2e467e373"
+    },
+    {
+      "name": "ResistanceBalancer-FABRIC-1.1.0.jar",
+      "path": "mods/ResistanceBalancer-FABRIC-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/cC1LNyTQ/versions/NYUNgXyg/ResistanceBalancer-FABRIC-1.1.0.jar",
+      "sha1": "647c8dedea3da094102a93c65aedfcc1d63797aa"
+    },
+    {
+      "name": "Philipsruins-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Philipsruins-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/MyJ2aV1h/versions/BoWwHCh8/Philipsruins-Spanish-v1.0.0.zip",
+      "sha1": "42352514dbf3551933188050db10b65007ed947a"
+    },
+    {
+      "name": "lazy-language-loader-0.3.3.jar",
+      "path": "mods/lazy-language-loader-0.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/Nz0RSWrF/versions/VkswlqCU/lazy-language-loader-0.3.3.jar",
+      "sha1": "6273d4bfd443d5f8ce9b039602da5f6fb9107f62"
+    },
+    {
+      "name": "GrassOverhaul-Fabric-1.20.1-v25.01.31.jar",
+      "path": "mods/GrassOverhaul-Fabric-1.20.1-v25.01.31.jar",
+      "url": "https://cdn.modrinth.com/data/Eeb4VkF6/versions/t2NIt8Pe/GrassOverhaul-Fabric-1.20.1-v25.01.31.jar",
+      "sha1": "6f34f8fd97556fd92e0d622dc1cb0986fed8f79f"
+    },
+    {
+      "name": "spell_engine-0.15.12+1.20.1.jar",
+      "path": "mods/spell_engine-0.15.12+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/Fh2MJAAe/spell_engine-0.15.12%2B1.20.1.jar",
+      "sha1": "beb07c4466257c32821c8461d52e121931e85de2"
+    },
+    {
+      "name": "trinkets-3.7.2.jar",
+      "path": "mods/trinkets-3.7.2.jar",
+      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/AHxQGtuC/trinkets-3.7.2.jar",
+      "sha1": "d58cc8759587f03f320f188972ca66baa788d008"
+    },
+    {
+      "name": "almostunified-fabric-1.20.1-0.11.0.jar",
+      "path": "mods/almostunified-fabric-1.20.1-0.11.0.jar",
+      "url": "https://cdn.modrinth.com/data/sdaSaQEz/versions/caNOXtur/almostunified-fabric-1.20.1-0.11.0.jar",
+      "sha1": "ecdeda6f53f373321011acfde3fc4e4d3cf0c652"
+    },
+    {
+      "name": "simplyswordsashen.zip",
+      "path": "resourcepacks/simplyswordsashen.zip",
+      "url": "https://cdn.modrinth.com/data/ViJ3HL61/versions/yBBuuE5A/simplyswordsashen.zip",
+      "sha1": "6ec00691c98192650832cde99a8a3cb229a90883"
+    },
+    {
+      "name": "athena-fabric-1.20.1-3.1.2.jar",
+      "path": "mods/athena-fabric-1.20.1-3.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/mXJWSwbJ/athena-fabric-1.20.1-3.1.2.jar",
+      "sha1": "53014ceff1e10085609c16adbe246df51113bfe9"
+    },
+    {
+      "name": "Farmersknives-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Farmersknives-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/wglDL6H5/versions/nxo9cThN/Farmersknives-Spanish-v1.0.0.zip",
+      "sha1": "14919555f13a40f3a99aa68d584f98a510c2e88b"
+    },
+    {
+      "name": "Droppable_Iron_Barrels_Fix.zip",
+      "path": "resourcepacks/Droppable_Iron_Barrels_Fix.zip",
+      "url": "https://cdn.modrinth.com/data/XWegyg4H/versions/yXEqayFU/Droppable_Iron_Barrels_Fix.zip",
+      "sha1": "e14d5b4ca05043a557b47c33e255a5336d94db4e"
+    },
+    {
+      "name": "yosbr-0.1.2.jar",
+      "path": "mods/yosbr-0.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+      "sha1": "f0340e9c0bc95d67f3f3e9c1cd79b61054af11f9"
+    },
+    {
+      "name": "Iceberg-1.20.1-fabric-1.1.25.jar",
+      "path": "mods/Iceberg-1.20.1-fabric-1.1.25.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/AiO84cp2/Iceberg-1.20.1-fabric-1.1.25.jar",
+      "sha1": "365e70abde54faab847d2594420dc2bbd589ad3d"
+    },
+    {
+      "name": "Mcdw-PT-BR-v1.zip",
+      "path": "resourcepacks/Mcdw-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/Mf4LTdOp/versions/G6lBkVKD/Mcdw-PT-BR-v1.zip",
+      "sha1": "f3c91a013ffd1835b72d23bce609e6c8d93d0ec5"
+    },
+    {
+      "name": "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/dvS5DjUA/yet_another_config_lib_v3-3.6.6%2B1.20.1-fabric.jar",
+      "sha1": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55"
+    },
+    {
+      "name": "ForgeConfigScreens-v8.0.2-1.20.1-Fabric.jar",
+      "path": "mods/ForgeConfigScreens-v8.0.2-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/5WeWGLoJ/versions/nwy63zfI/ForgeConfigScreens-v8.0.2-1.20.1-Fabric.jar",
+      "sha1": "d10defe8ab8ebf93c6adf33ab36bb9dc4e82b825"
+    },
+    {
+      "name": "MythicUpgrades_x_Advanced_Netherite.zip",
+      "path": "resourcepacks/MythicUpgrades_x_Advanced_Netherite.zip",
+      "url": "https://cdn.modrinth.com/data/Dsw6Y8uq/versions/QoZQybxV/MythicUpgrades_x_Advanced_Netherite.zip",
+      "sha1": "c9a24cd9af0b91537fa996a230525f342bfb7ec7"
+    },
+    {
+      "name": "spell_power-0.12.0+1.20.1.jar",
+      "path": "mods/spell_power-0.12.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/G74msHHs/spell_power-0.12.0%2B1.20.1.jar",
+      "sha1": "777fcfb31857f233977172370fd612d087650f94"
+    },
+    {
+      "name": "Ashen_Better_End_Support_1.1.zip",
+      "path": "resourcepacks/Ashen_Better_End_Support_1.1.zip",
+      "url": "https://cdn.modrinth.com/data/ur1ZuVtB/versions/nW18MYXm/Ashen_Better_End_Support_1.1.zip",
+      "sha1": "48a3bed1ac69c9f373b80f1baa4ded7078c5b78f"
+    },
+    {
+      "name": "Scarecrow_Obliterator.zip",
+      "path": "resourcepacks/Scarecrow_Obliterator.zip",
+      "url": "https://cdn.modrinth.com/data/7GSwMeoa/versions/yvNAKoSJ/Scarecrow_Obliterator.zip",
+      "sha1": "93a080efdb8a07f92f1ae805f0259f65c2a465ce"
+    },
+    {
+      "name": "eating-animation-1.20+1.9.61.jar",
+      "path": "mods/eating-animation-1.20+1.9.61.jar",
+      "url": "https://cdn.modrinth.com/data/rUgZvGzi/versions/AqXSvu6M/eating-animation-1.20%2B1.9.61.jar",
+      "sha1": "d5a8909b0b864eb1a7a2d62368932d264eb60317"
+    },
+    {
+      "name": "chunksavefix-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/chunksavefix-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/vXHsAlRC/versions/67cHKrp4/chunksavefix-fabric-1.0.0-1.20.1.jar",
+      "sha1": "72ac52513e007f9bdf66c6f53ec3dac37328f2ec"
+    },
+    {
+      "name": "StackDeobfuscatorFabric-1.4.3+08e71cc.jar",
+      "path": "mods/StackDeobfuscatorFabric-1.4.3+08e71cc.jar",
+      "url": "https://cdn.modrinth.com/data/NusMqsjF/versions/pyiVLk9R/StackDeobfuscatorFabric-1.4.3%2B08e71cc.jar",
+      "sha1": "c36982af69e6d9d9dbac52e4d6c43e8a64fc6163"
+    },
+    {
+      "name": "htp-citoptimizer-1.0.0.jar",
+      "path": "mods/htp-citoptimizer-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/YcTfIoOe/versions/XC7z2taD/htp-citoptimizer-1.0.0.jar",
+      "sha1": "e23f675042f691cb416717c9925f7da2c45a7427"
+    },
+    {
+      "name": "mythicupgrades-4.2.0+mc1.20.1.jar",
+      "path": "mods/mythicupgrades-4.2.0+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ERH7cFoy/versions/cD4zn9kb/mythicupgrades-4.2.0%2Bmc1.20.1.jar",
+      "sha1": "20977e8848b8920e6559c2d5af588594bd593b04"
+    },
+    {
+      "name": "highlight-fabric-1.20-2.0.1.jar",
+      "path": "mods/highlight-fabric-1.20-2.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/Vz96hXMh/versions/4TlGcdsH/highlight-fabric-1.20-2.0.1.jar",
+      "sha1": "5714ec9fb4fac05cec51494a8ffa0d43ffca527f"
+    },
+    {
+      "name": "lmft-1.1.1+1.21.9-fabric.jar",
+      "path": "mods/lmft-1.1.1+1.21.9-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/67kVxsaO/versions/mn7K4mkS/lmft-1.1.1%2B1.21.9-fabric.jar",
+      "sha1": "9ec52b054e91c7f0a0a37edd4b2a3832699135dc"
+    },
+    {
+      "name": "Mythicupgrades-PT-BR-v1.zip",
+      "path": "resourcepacks/Mythicupgrades-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/DCR38Jcy/versions/4CrpD2uM/Mythicupgrades-PT-BR-v1.zip",
+      "sha1": "906e80efba54137995c9d657e590431f22bc47ac"
+    },
+    {
+      "name": "[fabric]ctov-3.4.14.jar",
+      "path": "mods/[fabric]ctov-3.4.14.jar",
+      "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/xaqkr8Ey/%5Bfabric%5Dctov-3.4.14.jar",
+      "sha1": "398954d32ba01fe63e2ae8a49c5921089f7e3eb7"
+    },
+    {
+      "name": "sunnier_skies_for_archon_1.20.1_1.0.0.zip",
+      "path": "datapacks/sunnier_skies_for_archon_1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/S4AEz9J5/versions/N0xTSNhl/sunnier_skies_for_archon_1.20.1_1.0.0.zip",
+      "sha1": "8968e45bc08472479a99b8ff9a2fa2a766ab6a92"
+    },
+    {
+      "name": "Megacells-PT-BR-v1.zip",
+      "path": "resourcepacks/Megacells-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/a4zv90HS/versions/F6b5U9wp/Megacells-PT-BR-v1.zip",
+      "sha1": "1b13fb66efebeb6801100248772a9956231170ad"
+    },
+    {
+      "name": "shield_overhaul-2.0.4.jar",
+      "path": "mods/shield_overhaul-2.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/XGoaJBjR/versions/BPxqRmMP/shield_overhaul-2.0.4.jar",
+      "sha1": "8cc1df0d7e334ab9de44aeef82776b8b48b56bbf"
+    },
+    {
+      "name": "advancednetherite-fabric-2.1.3-1.20.1.jar",
+      "path": "mods/advancednetherite-fabric-2.1.3-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/KLFf6PpA/advancednetherite-fabric-2.1.3-1.20.1.jar",
+      "sha1": "f5a8f912232ccaeac0e2167f2e9347b5da1bb26e"
+    },
+    {
+      "name": "Ashen_Lets_Do_Support_1.0.zip",
+      "path": "resourcepacks/Ashen_Lets_Do_Support_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/LxWe8vLh/versions/Ab2CIzJJ/Ashen_Lets_Do_Support_1.0.zip",
+      "sha1": "2346e672a6946f217b6f00e4f47c9de7b63a90a2"
+    },
+    {
+      "name": "HTP-Twigs-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Twigs-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/FqJvCsOH/versions/eIU7ij6m/HTP-Twigs-TranslationPack-v1.0.0.zip",
+      "sha1": "f91977d0545b85e9d2323624eea494ecd0ddd356"
+    },
+    {
+      "name": "HTP-Grassoverhaul-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Grassoverhaul-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/IyuSNy0h/versions/HAP3rA6K/HTP-Grassoverhaul-TranslationPack-v1.0.0.zip",
+      "sha1": "b073904b12d162a95d12a30b8a8c74ab2f2fbce1"
+    },
+    {
+      "name": "lithium-fabric-mc1.20.1-0.11.4.jar",
+      "path": "mods/lithium-fabric-mc1.20.1-0.11.4.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar",
+      "sha1": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+    },
+    {
+      "name": "YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar",
+      "path": "mods/YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/4c00pjbt/YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar",
+      "sha1": "e4e512ae388a57d4eb383657e52707c01283d7be"
+    },
+    {
+      "name": "accessories_tclayer-3.8.1-beta.14+1.20.1.jar",
+      "path": "mods/accessories_tclayer-3.8.1-beta.14+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/TkWgV1AW/versions/dfzKbUiE/accessories_tclayer-3.8.1-beta.14%2B1.20.1.jar",
+      "sha1": "d64fa7d29699e5cb0849cede205a9a2841ffad9b"
+    },
+    {
+      "name": "TradingPost-v8.0.2-1.20.1-Fabric.jar",
+      "path": "mods/TradingPost-v8.0.2-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/8pcjMDgj/versions/Xc6BwCFB/TradingPost-v8.0.2-1.20.1-Fabric.jar",
+      "sha1": "9607ab265701c88e7d4568f5e9318c59ca494880"
+    },
+    {
+      "name": "PresenceFootsteps-1.10.1+1.20.1.jar",
+      "path": "mods/PresenceFootsteps-1.10.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/k0t6DSmw/PresenceFootsteps-1.10.1%2B1.20.1.jar",
+      "sha1": "8f88195dea52509564fabc3dfac966b09290d905"
+    },
+    {
+      "name": "colorwheel_patcher-fabric-1.0.5+mc1.20.1.jar",
+      "path": "mods/colorwheel_patcher-fabric-1.0.5+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/KPsw5jDu/versions/Y2YtN7G7/colorwheel_patcher-fabric-1.0.5%2Bmc1.20.1.jar",
+      "sha1": "7476a6e3670e3490a43e343c3be77752e86337c5"
+    },
+    {
+      "name": "HTP-Icarus-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Icarus-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/3Gc8VoVk/versions/WpjUdljn/HTP-Icarus-TranslationPack-v1.0.0.zip",
+      "sha1": "06ea553875e038b57e8a987efa172e4fc4cf70b7"
+    },
+    {
+      "name": "paladins-1.4.0+1.20.1.jar",
+      "path": "mods/paladins-1.4.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/jdQ0FXvF/paladins-1.4.0%2B1.20.1.jar",
+      "sha1": "0285345ee8b3f4684a64b9e2c011b965e7d4b9a3"
+    },
+    {
+      "name": "autotag-2.0.2+1.20.jar",
+      "path": "mods/autotag-2.0.2+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/8FdYDHF5/versions/ocD9XA8D/autotag-2.0.2%2B1.20.jar",
+      "sha1": "78183b1e5513c6b6d8bf5477b0cda9d8f86268c4"
+    },
+    {
+      "name": "cardinal-components-api-5.2.3.jar",
+      "path": "mods/cardinal-components-api-5.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/K01OU20C/versions/Ielhod3p/cardinal-components-api-5.2.3.jar",
+      "sha1": "d0d687d8fc3f367bf696fa0059bccdf0591c51f4"
+    },
+    {
+      "name": "moremobvariants-fabric+1.20.1-1.3.1.jar",
+      "path": "mods/moremobvariants-fabric+1.20.1-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/JiEhJ3WG/versions/o6yyhzgj/moremobvariants-fabric%2B1.20.1-1.3.1.jar",
+      "sha1": "9163c0ac4e4ec71f9c4989a0e3614c248222af8c"
+    },
+    {
+      "name": "kibe-1.10.1-BETA+1.20.jar",
+      "path": "mods/kibe-1.10.1-BETA+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/OvlwmUdC/versions/fhSgEP7Z/kibe-1.10.1-BETA%2B1.20.jar",
+      "sha1": "cf5035be0524cd5e7447af39c752aae174c28b15"
+    },
+    {
+      "name": "Grassoverhaul-PT-BR-v1.zip",
+      "path": "resourcepacks/Grassoverhaul-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/MlMKRXkF/versions/ObfzP7dF/Grassoverhaul-PT-BR-v1.zip",
+      "sha1": "884420d1bfe8dd81cddad1f0519685b894b85627"
+    },
+    {
+      "name": "ironchests-5.0.2-fabric.jar",
+      "path": "mods/ironchests-5.0.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/n2de3t2z/versions/gioHN8Aw/ironchests-5.0.2-fabric.jar",
+      "sha1": "d6a4e18873de5caa6456ee9f95d33b7e6904be5c"
+    },
+    {
+      "name": "Patchouli-1.20.1-85-FABRIC.jar",
+      "path": "mods/Patchouli-1.20.1-85-FABRIC.jar",
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/nm6fiGRx/Patchouli-1.20.1-85-FABRIC.jar",
+      "sha1": "0a77a88d465f4b14c376cbafa5c393507a97fe21"
+    },
+    {
+      "name": "Animation_Overhaul-fabric-1.20.x-1.3.1.jar",
+      "path": "mods/Animation_Overhaul-fabric-1.20.x-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/jCikwMS7/versions/oTwWDp7X/Animation_Overhaul-fabric-1.20.x-1.3.1.jar",
+      "sha1": "04c95790d4ab2f0a29709f446b4bac0577866f3c"
+    },
+    {
+      "name": "mousetweaks-x-accessories-fix-1.4.0.jar",
+      "path": "mods/mousetweaks-x-accessories-fix-1.4.0.jar",
+      "url": "https://cdn.modrinth.com/data/bFBJU91s/versions/znY5vYq7/mousetweaks-x-accessories-fix-1.4.0.jar",
+      "sha1": "4d47eea1921f4f2b2b8967487f287df0f3b26cfe"
+    },
+    {
+      "name": "combat_effects-fabric-1.0.0-1.20.1.jar",
+      "path": "mods/combat_effects-fabric-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/DRRYP3ch/versions/kiHxf9Ak/combat_effects-fabric-1.0.0-1.20.1.jar",
+      "sha1": "e94afd4ca84af3d3459d78fed8441ed9ef4c83bb"
+    },
+    {
+      "name": "Frosty-Deathchill.zip",
+      "path": "resourcepacks/Frosty-Deathchill.zip",
+      "url": "https://cdn.modrinth.com/data/zMki5qeL/versions/AARwoXsy/Frosty-Deathchill.zip",
+      "sha1": "63393f8bb5148b99a03099ca5c636e20f090a74d"
+    },
+    {
+      "name": "§cMine_Cells§6_3D_Weapons§8_1.0.1.zip",
+      "path": "resourcepacks/§cMine_Cells§6_3D_Weapons§8_1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/Dp3twuO6/versions/8c7ZovEr/%C2%A7cMine_Cells%C2%A76_3D_Weapons%C2%A78_1.0.1.zip",
+      "sha1": "7156783aef6e31cdd09e19bd81a7169b752a2b2e"
+    },
+    {
+      "name": "BOMD-1.7.5-1.20.1.jar",
+      "path": "mods/BOMD-1.7.5-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/du3UfiLL/versions/yoCCX4Cc/BOMD-1.7.5-1.20.1.jar",
+      "sha1": "6312dfbbc64f5621a3f5169ff6c53f567baee56b"
+    },
+    {
+      "name": "soulslike-weaponry-1.3.1-1.20.1-fabric.jar",
+      "path": "mods/soulslike-weaponry-1.3.1-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/oX6SohLj/versions/tEdCsSoG/soulslike-weaponry-1.3.1-1.20.1-fabric.jar",
+      "sha1": "d243144eda63a0f5bf1b416db2280f89d08ea4f5"
+    },
+    {
+      "name": "DarkUtilities-Fabric-1.20.1-17.0.6.jar",
+      "path": "mods/DarkUtilities-Fabric-1.20.1-17.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/CkqTAIaP/versions/5zG97cHT/DarkUtilities-Fabric-1.20.1-17.0.6.jar",
+      "sha1": "6434399f1cc8daa89636aca81e434cbb925e93b8"
+    },
+    {
+      "name": "distraction_free_recipes-fabric-1.2.1-1.20.1.jar",
+      "path": "mods/distraction_free_recipes-fabric-1.2.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/GdXrDwYH/distraction_free_recipes-fabric-1.2.1-1.20.1.jar",
+      "sha1": "1bef806e432adec90f514f61a4b46a36da6f1881"
+    },
+    {
+      "name": "mcw-holidays-1.1.2-mc1.20.1fabric.jar",
+      "path": "mods/mcw-holidays-1.1.2-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/rH20L2Lp/versions/dXB4GNTW/mcw-holidays-1.1.2-mc1.20.1fabric.jar",
+      "sha1": "18fcc81db1eb0f95b6fc87d1ee810f0562f18d4c"
+    },
+    {
+      "name": "cynosure-0.1.16-fabric.jar",
+      "path": "mods/cynosure-0.1.16-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4JVfdODB/versions/ERJwLCKb/cynosure-0.1.16-fabric.jar",
+      "sha1": "ae301baf5e4153920c7622aaba37f2c12cb8e765"
+    },
+    {
+      "name": "appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "path": "mods/appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/N5XeV21r/appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "sha1": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f"
+    },
+    {
+      "name": "fastpaintings-1.20-1.2.7-fabric.jar",
+      "path": "mods/fastpaintings-1.20-1.2.7-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/z3TzcquW/versions/1SN7K6ZX/fastpaintings-1.20-1.2.7-fabric.jar",
+      "sha1": "cc967836211a3e3b511486670bba712aab43df91"
+    },
+    {
+      "name": "Convenientdecor-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Convenientdecor-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/cBUOOirb/versions/Kv2KJvFj/Convenientdecor-Spanish-v1.0.0.zip",
+      "sha1": "94fb5c1d6c033347d088c9b0374d92faeec1002a"
+    },
+    {
+      "name": "ferritecore-6.0.1-fabric.jar",
+      "path": "mods/ferritecore-6.0.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
+      "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+    },
+    {
+      "name": "Necronomicon-Fabric-1.6.0+1.20.1.jar",
+      "path": "mods/Necronomicon-Fabric-1.6.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/bgc6xYvl/Necronomicon-Fabric-1.6.0%2B1.20.1.jar",
+      "sha1": "86e4ba3727be9ef8816844aa15f45db099ecb858"
+    },
+    {
+      "name": "idwtialsimmoedm-0.3.1+1.20.jar",
+      "path": "mods/idwtialsimmoedm-0.3.1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/ad89WlWh/versions/mt6ldABY/idwtialsimmoedm-0.3.1%2B1.20.jar",
+      "sha1": "492d28f486f5c55dc235be01842d6522bd5cc18c"
+    },
+    {
+      "name": "MobsOfMythology-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/MobsOfMythology-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/VkTrNSW8/versions/8zfdOfQW/MobsOfMythology-Spanish-v1.0.0.zip",
+      "sha1": "d360dd7220d26cdcaa2222a44b7382102d9e1dc7"
+    },
+    {
+      "name": "Betterarcheology-PT-BR-v1.zip",
+      "path": "resourcepacks/Betterarcheology-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/hhv0HVoN/versions/SEATAUZx/Betterarcheology-PT-BR-v1.zip",
+      "sha1": "82ab3da70e528f3dec0f214403f1470608385a8b"
+    },
+    {
+      "name": "promenade-4.1.1.jar",
+      "path": "mods/promenade-4.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/GuE5FpvB/versions/A5YD9uS3/promenade-4.1.1.jar",
+      "sha1": "a3386873538f4ca28f4761456d7461a4c846d892"
+    },
+    {
+      "name": "Daggers_Fix.zip",
+      "path": "resourcepacks/Daggers_Fix.zip",
+      "url": "https://cdn.modrinth.com/data/xdyTyVL5/versions/USNxnSwr/Daggers_Fix.zip",
+      "sha1": "61ea3f0d305c020eae29c7d41a3afadcc7ae474c"
+    },
+    {
+      "name": "things-0.3.3+1.20.jar",
+      "path": "mods/things-0.3.3+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/VzAGdu9D/versions/FLzUUyOd/things-0.3.3%2B1.20.jar",
+      "sha1": "7c1df2914ddda8b22b93d8823b8c5f3a7076afd4"
+    },
+    {
+      "name": "ShieldAPI-1.0.1+1.20.1.jar",
+      "path": "mods/ShieldAPI-1.0.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/y9clIFY4/versions/sLbfVkc1/ShieldAPI-1.0.1%2B1.20.1.jar",
+      "sha1": "3eff6896e92094df2fefc8175f8416d0532eec53"
+    },
+    {
+      "name": "cable-fixes-for-prom-1.1.0.jar",
+      "path": "mods/cable-fixes-for-prom-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/cLy3XGrM/versions/LXUnFyFP/cable-fixes-for-prom-1.1.0.jar",
+      "sha1": "3d2811b4930070c98df9f16b7e3b6d179a5c7818"
+    },
+    {
+      "name": "CustomEntityAttributes-FABRIC-1.20.X-1.0.0.jar",
+      "path": "mods/CustomEntityAttributes-FABRIC-1.20.X-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/HrX8DMup/versions/KxenaBoI/CustomEntityAttributes-FABRIC-1.20.X-1.0.0.jar",
+      "sha1": "75a2dc687022b0417f6b00642723c67bc16104c5"
+    },
+    {
+      "name": "combatroll-fabric-1.3.3+1.20.1.jar",
+      "path": "mods/combatroll-fabric-1.3.3+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/wGKYL7st/versions/FyOp03FS/combatroll-fabric-1.3.3%2B1.20.1.jar",
+      "sha1": "7711c08770aa5d15f215093b6884c473350e2e1f"
+    },
+    {
+      "name": "dummmmmmy-1.20-2.0.12-fabric.jar",
+      "path": "mods/dummmmmmy-1.20-2.0.12-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/Adega8YN/versions/6VosBxNt/dummmmmmy-1.20-2.0.12-fabric.jar",
+      "sha1": "4d34137a8bd1d8f6dd95473b6d15b75c417c269e"
+    },
+    {
+      "name": "HTP-Invoke-TranslationPack-vunknown.zip",
+      "path": "resourcepacks/HTP-Invoke-TranslationPack-vunknown.zip",
+      "url": "https://cdn.modrinth.com/data/KTpX4dHT/versions/DfUnvBHC/HTP-Invoke-TranslationPack-vunknown.zip",
+      "sha1": "56f0fd0ce806720b9bec543db31336a9504f07de"
+    },
+    {
+      "name": "loadmyresources_fabric_1.0.4-1_MC_1.20.jar",
+      "path": "mods/loadmyresources_fabric_1.0.4-1_MC_1.20.jar",
+      "url": "https://cdn.modrinth.com/data/TqCKvqjC/versions/vO7R2WNi/loadmyresources_fabric_1.0.4-1_MC_1.20.jar",
+      "sha1": "9d873d3ac0a95de8dcd29cdde362b7fe72c4dc04"
+    },
+    {
+      "name": "fakerlib-0.1.5.jar",
+      "path": "mods/fakerlib-0.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/ORX9fPw1/versions/X6Jnu4kO/fakerlib-0.1.5.jar",
+      "sha1": "1a7092b7986ebba46dbbfd7f7facb6401b57757a"
+    },
+    {
+      "name": "Ashen_Eating_Animation_Support_1.0.zip",
+      "path": "resourcepacks/Ashen_Eating_Animation_Support_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/shhv3Jy5/versions/7Pdry7jo/Ashen_Eating_Animation_Support_1.0.zip",
+      "sha1": "28f86fc1f4c7c8377d9719b916f4d8cba1ab379d"
+    },
+    {
+      "name": "CustomItemAttributes-FABRIC-1.20.X-2.0.0.jar",
+      "path": "mods/CustomItemAttributes-FABRIC-1.20.X-2.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/6wP3NByD/versions/CPxPGAIr/CustomItemAttributes-FABRIC-1.20.X-2.0.0.jar",
+      "sha1": "4e4f970276c1f901f065d377abb4313f4b039633"
+    },
+    {
+      "name": "betterend-crashed-ships-1.0.0.jar",
+      "path": "mods/betterend-crashed-ships-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/QmTVMKNG/versions/E4nLamkA/betterend-crashed-ships-1.0.0.jar",
+      "sha1": "63ea28f999b58d331f653d2611a414097d4ee6f4"
+    },
+    {
+      "name": "estrogen-5.0.8+1.20.1-fabric.jar",
+      "path": "mods/estrogen-5.0.8+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/HhIJW8n1/versions/ZnqWS7up/estrogen-5.0.8%2B1.20.1-fabric.jar",
+      "sha1": "c5172e3de883a59f44d7eb68fc5b3f60b41fb706"
+    },
+    {
+      "name": "betterthanmending-1.3.0.jar",
+      "path": "mods/betterthanmending-1.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/Lvv4SHrK/versions/1.3.0/betterthanmending-1.3.0.jar",
+      "sha1": "4e1b2c8baad90324d7b45eaa4c39f8249c3d0a64"
+    },
+    {
+      "name": "spellblades_unlimited_1.20.1-1.0.0.zip",
+      "path": "datapacks/spellblades_unlimited_1.20.1-1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/xQChK6dl/versions/I3RVKiFT/spellblades_unlimited_1.20.1-1.0.0.zip",
+      "sha1": "f789ca1efa5fba225cf6610aaac98516739d1095"
+    },
+    {
+      "name": "chipped-fabric-1.20.1-3.0.7.jar",
+      "path": "mods/chipped-fabric-1.20.1-3.0.7.jar",
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/pwyEaKDs/chipped-fabric-1.20.1-3.0.7.jar",
+      "sha1": "add35e79f6a930825e4dbe77d5d0468fb96c533f"
+    },
+    {
+      "name": "Item_Obliterator-MC1.20.1-Fabric_Quilt-2.3.0.jar",
+      "path": "mods/Item_Obliterator-MC1.20.1-Fabric_Quilt-2.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/3ESR84kR/versions/tl9Z9uga/Item_Obliterator-MC1.20.1-Fabric_Quilt-2.3.0.jar",
+      "sha1": "f03f73b69303aaf4306b6b35be223d780fc15f8d"
+    },
+    {
+      "name": "spellbladenext_spell_tweaks_1.20.1_1.0.0.zip",
+      "path": "datapacks/spellbladenext_spell_tweaks_1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/Oz9ivd28/versions/3pxDC3jX/spellbladenext_spell_tweaks_1.20.1_1.0.0.zip",
+      "sha1": "da48d8d9afcf4b07a2bd7d30be0d6d40bbbfe99e"
+    },
+    {
+      "name": "emiffect-fabric-2.1.5+mc1.20.1.jar",
+      "path": "mods/emiffect-fabric-2.1.5+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/705gWllI/versions/veoEeVpk/emiffect-fabric-2.1.5%2Bmc1.20.1.jar",
+      "sha1": "18711c0138626c1087836796074cc3a6bd83a0ca"
+    },
+    {
+      "name": "toofast-fabric-1.20-1.2.0.jar",
+      "path": "mods/toofast-fabric-1.20-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/w6JSkKSH/versions/ZyY2Xraw/toofast-fabric-1.20-1.2.0.jar",
+      "sha1": "f28b24f929ffbf960e096fa0327d0d318cb851b3"
+    },
+    {
+      "name": "zenith_renewed-2.0.2.jar",
+      "path": "mods/zenith_renewed-2.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/GTDFctVr/versions/T6bH9nd3/zenith_renewed-2.0.2.jar",
+      "sha1": "6d6524da092a9bf81f08b921b21cca21a83ebfd7"
+    },
+    {
+      "name": "wizards-1.4.1+1.20.1.jar",
+      "path": "mods/wizards-1.4.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/QPbAhJE1/wizards-1.4.1%2B1.20.1.jar",
+      "sha1": "f898ae53feaf42c0f14fb2b12ac52df84e215d8f"
+    },
+    {
+      "name": "konkrete_fabric_1.8.1_MC_1.20.1.jar",
+      "path": "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/RlBGFlWp/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+      "sha1": "38d3201d95a08bdeb12a8cd3687c6d0b8f5e7f3d"
+    },
+    {
+      "name": "sodium-extra-0.5.9+mc1.20.1.jar",
+      "path": "mods/sodium-extra-0.5.9+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/mDbF0LZT/sodium-extra-0.5.9%2Bmc1.20.1.jar",
+      "sha1": "0f97ec3f395b223848a63573b1a46cbecf97f19f"
+    },
+    {
+      "name": "Oxidized-PT-BR-v1.zip",
+      "path": "resourcepacks/Oxidized-PT-BR-v1.zip",
+      "url": "https://cdn.modrinth.com/data/Fh1aHTZG/versions/8Pt8fyJy/Oxidized-PT-BR-v1.zip",
+      "sha1": "ef373aee349a1c07cca6a26d508e58959f158fa3"
+    },
+    {
+      "name": "citresewn-1.2.2+1.20.1.jar",
+      "path": "mods/citresewn-1.2.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/otVJckYQ/versions/VzDTHJkq/citresewn-1.2.2%2B1.20.1.jar",
+      "sha1": "1197a13e1c69e808e0c5d992fb344840c99a15d6"
+    },
+    {
+      "name": "runes-0.9.13+1.20.1.jar",
+      "path": "mods/runes-0.9.13+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/Z915LCkR/runes-0.9.13%2B1.20.1.jar",
+      "sha1": "9a13275dc0cf1c092fda619bfb88415fee7e2e67"
+    },
+    {
+      "name": "Pehkui-3.8.3+1.14.4-1.21.jar",
+      "path": "mods/Pehkui-3.8.3+1.14.4-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/t5W7Jfwy/versions/6fzxx6SC/Pehkui-3.8.3%2B1.14.4-1.21.jar",
+      "sha1": "3ce548910f0aa2cef79dc333982493ccf8d73a3e"
+    },
+    {
+      "name": "sodium-fabric-0.5.13+mc1.20.1.jar",
+      "path": "mods/sodium-fabric-0.5.13+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar",
+      "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+    },
+    {
+      "name": "MouseTweaks-fabric-mc1.20-2.26.jar",
+      "path": "mods/MouseTweaks-fabric-mc1.20-2.26.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/mjuG4AYd/MouseTweaks-fabric-mc1.20-2.26.jar",
+      "sha1": "6a6b977e671b1ab625e740fc70fb5300c21bb841"
+    },
+    {
+      "name": "Obscure-API-16.jar",
+      "path": "mods/Obscure-API-16.jar",
+      "url": "https://cdn.modrinth.com/data/fU7jbFHc/versions/IWDYxZre/Obscure-API-16.jar",
+      "sha1": "0272d0e5ddddd63a57b27130f3e317efb60ef509"
+    },
+    {
+      "name": "Ashen_Eldritch_End_Support_1.0.zip",
+      "path": "resourcepacks/Ashen_Eldritch_End_Support_1.0.zip",
+      "url": "https://cdn.modrinth.com/data/cWBm5y89/versions/Ml59S6bx/Ashen_Eldritch_End_Support_1.0.zip",
+      "sha1": "482bdbece6ddcc18668f57f4aeb12a5e4b9ae76a"
+    },
+    {
+      "name": "HTP-Magnumtorch-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Magnumtorch-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/pGtnhHLW/versions/rXzXFCBI/HTP-Magnumtorch-TranslationPack-v1.0.0.zip",
+      "sha1": "5be25c42963996fe736593520b291ca627adcce7"
+    },
+    {
+      "name": "visuality-0.7.1+1.20.jar",
+      "path": "mods/visuality-0.7.1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/uhvQD6Ny/visuality-0.7.1%2B1.20.jar",
+      "sha1": "a4a5fc1edae49126432fc903dd6fdbb88b7251ed"
+    },
+    {
+      "name": "HardeningCatalystRebalance.zip",
+      "path": "resourcepacks/HardeningCatalystRebalance.zip",
+      "url": "https://cdn.modrinth.com/data/RRiqFGuV/versions/mswr3Ws1/HardeningCatalystRebalance.zip",
+      "sha1": "de85186041bb8d4ca43c332b946c7759ec09eb1f"
+    },
+    {
+      "name": "betternether_x_ashen.zip",
+      "path": "resourcepacks/betternether_x_ashen.zip",
+      "url": "https://cdn.modrinth.com/data/lnhV7lVu/versions/FFmYdGdh/betternether_x_ashen.zip",
+      "sha1": "d5b525a0758504f642258d69257e8cd3685768b2"
+    },
+    {
+      "name": "NaturesCompass-1.20.1-2.6.0-fabric.jar",
+      "path": "mods/NaturesCompass-1.20.1-2.6.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/3dox9JXF/NaturesCompass-1.20.1-2.6.0-fabric.jar",
+      "sha1": "632368dbfe05d11addc7e6bb6a7a5cc7e60e7828"
+    },
+    {
+      "name": "Kibe-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/Kibe-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/aPRuBFeu/versions/YYTZ7xiu/Kibe-Spanish-v1.0.0.zip",
+      "sha1": "8a92700e25e992123df86d0dc0802a566688220c"
+    },
+    {
+      "name": "enchanted_mutandis_tweaks.zip",
+      "path": "datapacks/enchanted_mutandis_tweaks.zip",
+      "url": "https://cdn.modrinth.com/data/EBO06Eqr/versions/EKNYwzMt/enchanted_mutandis_tweaks.zip",
+      "sha1": "2e206ecc768d691bc9a24ac162ffe2ad30b3a8d9"
+    },
+    {
+      "name": "bard-1.0.0-1.20.1.jar",
+      "path": "mods/bard-1.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/kL7Bjgmw/versions/P2FpaAGc/bard-1.0.0-1.20.1.jar",
+      "sha1": "447f4ac8223873332bc794d0002dc56b31afece0"
+    },
+    {
+      "name": "more_rpg_classes-1.2.22-1.20.1.jar",
+      "path": "mods/more_rpg_classes-1.2.22-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wkc3lwHo/versions/lmMRWC2t/more_rpg_classes-1.2.22-1.20.1.jar",
+      "sha1": "ad50ac9522a9b5191d3fd1633a0a4ff60be3b3be"
+    },
+    {
+      "name": "amendments-1.20-2.2.6-fabric.jar",
+      "path": "mods/amendments-1.20-2.2.6-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/Rk9Vg3PM/amendments-1.20-2.2.6-fabric.jar",
+      "sha1": "b4a296ab4ac87b00b9dbb530b4514b642be22335"
+    },
+    {
+      "name": "BuildGuide-1.20-0.4.9.jar",
+      "path": "mods/BuildGuide-1.20-0.4.9.jar",
+      "url": "https://cdn.modrinth.com/data/XwBDibES/versions/5Brt5UEX/BuildGuide-1.20-0.4.9.jar",
+      "sha1": "22557b6d2bb302ae109dc270e31477198e97c04d"
+    },
+    {
+      "name": "chat_heads-0.15.7-fabric-1.20.jar",
+      "path": "mods/chat_heads-0.15.7-fabric-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar",
+      "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce"
+    },
+    {
+      "name": "CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar",
+      "path": "mods/CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar",
+      "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/lUVoOA8s/CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar",
+      "sha1": "ed9b588b34a4389172d92cf9eb5d1206a051713b"
+    },
+    {
+      "name": "forcemaster-class-mod-1.2.7-1.20.1.jar",
+      "path": "mods/forcemaster-class-mod-1.2.7-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/K3yHebFL/versions/mpMlv1RJ/forcemaster-class-mod-1.2.7-1.20.1.jar",
+      "sha1": "446feb2dbe3a3695ea60f4fc3d11468ec106e8ef"
+    },
+    {
+      "name": "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+      "path": "mods/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/HvR3IdRE/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+      "sha1": "41f146d16a37f62e84e60cab226058d1a87f9cec"
+    },
+    {
+      "name": "Icarus-Fabric-2.14.1.jar",
+      "path": "mods/Icarus-Fabric-2.14.1.jar",
+      "url": "https://cdn.modrinth.com/data/Dw7M6XKW/versions/qi3ldOeT/Icarus-Fabric-2.14.1.jar",
+      "sha1": "1885e10e774da209aff5312f2e90f0b239a8250d"
+    },
+    {
+      "name": "Jade-1.20-Fabric-11.13.3.jar",
+      "path": "mods/Jade-1.20-Fabric-11.13.3.jar",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/ahavHbAT/Jade-1.20-Fabric-11.13.3.jar",
+      "sha1": "cf46f3ddc2a5b9751750671da26b48b20e93836b"
+    },
+    {
+      "name": "newblahaj-1.1.1.jar",
+      "path": "mods/newblahaj-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/PCLfY264/versions/KsEtWeCA/newblahaj-1.1.1.jar",
+      "sha1": "dc1959b65afbc4350252462c5f915fb7d53ef383"
+    },
+    {
+      "name": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
+    },
+    {
+      "name": "smwyg-fix-1.0.3.jar",
+      "path": "mods/smwyg-fix-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/R9ivmTL5/versions/cR7gJfrz/smwyg-fix-1.0.3.jar",
+      "sha1": "8fa5bfa983b1d9a034e47611ab6e76d45898e3f8"
+    },
+    {
+      "name": "JadeAddons-1.20.1-Fabric-5.5.2.jar",
+      "path": "mods/JadeAddons-1.20.1-Fabric-5.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/fThnVRli/versions/rVVb4MNE/JadeAddons-1.20.1-Fabric-5.5.2.jar",
+      "sha1": "ab09ea7ddf1dfce501269109bbd7ec32e199f160"
+    },
+    {
+      "name": "FarmersDelight-1.20.1-2.4.1+refabricated.jar",
+      "path": "mods/FarmersDelight-1.20.1-2.4.1+refabricated.jar",
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/Z8UNayLO/FarmersDelight-1.20.1-2.4.1%2Brefabricated.jar",
+      "sha1": "b8dded252730b2d47655813dde9d743785c0b107"
+    },
+    {
+      "name": "tierify-prominence-tweaks-2.0.2.zip",
+      "path": "datapacks/tierify-prominence-tweaks-2.0.2.zip",
+      "url": "https://cdn.modrinth.com/data/wHWRlaT7/versions/whO2km2d/tierify-prominence-tweaks-2.0.2.zip",
+      "sha1": "48f871124d17fac72f594e6bd84ecd9bd7866be2"
+    },
+    {
+      "name": "BetterAdvancements-Fabric-1.20.1-0.4.2.60.jar",
+      "path": "mods/BetterAdvancements-Fabric-1.20.1-0.4.2.60.jar",
+      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/vNHwWDLM/BetterAdvancements-Fabric-1.20.1-0.4.2.60.jar",
+      "sha1": "b21a37c0686de09d6a5c7b1a405d8a2d7e7263de"
+    },
+    {
+      "name": "glfw-x11-fix-1.0.0.jar",
+      "path": "mods/glfw-x11-fix-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/2Q6jUEQa/versions/YIDHXSu0/glfw-x11-fix-1.0.0.jar",
+      "sha1": "23287643c02f91f2b234b6d6b4904b41d13c771d"
+    },
+    {
+      "name": "SimplyTooltips-fabric-0.1.5-1.20.1.jar",
+      "path": "mods/SimplyTooltips-fabric-0.1.5-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/MAwQRftH/SimplyTooltips-fabric-0.1.5-1.20.1.jar",
+      "sha1": "754b2989e11389f99a032b9031e28b90d8f63205"
+    },
+    {
+      "name": "simplyswords-fabric-1.70.2-1.20.1.jar",
+      "path": "mods/simplyswords-fabric-1.70.2-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/Tq7tcDiO/simplyswords-fabric-1.70.2-1.20.1.jar",
+      "sha1": "902fd3ac7558bebb249f61572227d499f51b3bde"
+    },
+    {
+      "name": "Ad-Astra-Giselle-Addon-fabric-1.20.1-6.19.jar",
+      "path": "mods/Ad-Astra-Giselle-Addon-fabric-1.20.1-6.19.jar",
+      "url": "https://cdn.modrinth.com/data/XQDxCBVw/versions/GN1gqTEK/Ad-Astra-Giselle-Addon-fabric-1.20.1-6.19.jar",
+      "sha1": "ebcb28413f21abebcbb103a4c583c4d6bd147c2e"
+    },
+    {
+      "name": "create-new-age-1.1.7f+fabric-mc1.20.1.jar",
+      "path": "mods/create-new-age-1.1.7f+fabric-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/ILLS3a8B/create-new-age-1.1.7f%2Bfabric-mc1.20.1.jar",
+      "sha1": "ed528252ce75b9e16d90578fb9dea72f3960519d"
+    },
+    {
+      "name": "[1.6] Enhanced Boss Bars.zip",
+      "path": "resourcepacks/[1.6] Enhanced Boss Bars.zip",
+      "url": "https://cdn.modrinth.com/data/U5SedJ9S/versions/fzlnlUF3/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip",
+      "sha1": "0c4978ce9daa8343189cffb55f0ad0f096718f50"
+    },
+    {
+      "name": "copycats-3.0.10+mc.1.20.1-fabric.jar",
+      "path": "mods/copycats-3.0.10+mc.1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/E0aagkjc/copycats-3.0.10%2Bmc.1.20.1-fabric.jar",
+      "sha1": "63b396c6abaeba52eeb403cb095682a603700629"
+    },
+    {
+      "name": "Botania-1.20.1-456-FABRIC.jar",
+      "path": "mods/Botania-1.20.1-456-FABRIC.jar",
+      "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/n4HwegBU/Botania-1.20.1-456-FABRIC.jar",
+      "sha1": "5dac641d57f29ec3927bfab33c8d19d0d4b0a1e8"
+    },
+    {
+      "name": "OnlyExcavators-1.20.1-1.0.1.jar",
+      "path": "mods/OnlyExcavators-1.20.1-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/xkayuCFC/versions/1qDV9k5K/OnlyExcavators-1.20.1-1.0.1.jar",
+      "sha1": "9cbe062685a8b8b502a2d0b4a1bd958c80897fda"
+    },
+    {
+      "name": "simplyswords_all_the_death_strike-1.20.1_1.1.0.zip",
+      "path": "datapacks/simplyswords_all_the_death_strike-1.20.1_1.1.0.zip",
+      "url": "https://cdn.modrinth.com/data/rwGfM44i/versions/eR7iM6yI/simplyswords_all_the_death_strike-1.20.1_1.1.0.zip",
+      "sha1": "de55239c86b928eddbe849ca2991dce9a7541b5a"
+    },
+    {
+      "name": "simplyswords_all_the_festering_strike-1.20.1_1.1.0.zip",
+      "path": "datapacks/simplyswords_all_the_festering_strike-1.20.1_1.1.0.zip",
+      "url": "https://cdn.modrinth.com/data/7geFttOM/versions/qaIXgjsV/simplyswords_all_the_festering_strike-1.20.1_1.1.0.zip",
+      "sha1": "3f392d87726dc59517afd53cb0c5a1e42043a33b"
+    },
+    {
+      "name": "simplyswords_all_the_smites-1.20.1_1.1.0.zip",
+      "path": "datapacks/simplyswords_all_the_smites-1.20.1_1.1.0.zip",
+      "url": "https://cdn.modrinth.com/data/HMA5ao8U/versions/zOL8fEJx/simplyswords_all_the_smites-1.20.1_1.1.0.zip",
+      "sha1": "4cfddf7d8b93eb39aeb8fe41cbe53dffdf149eb4"
+    },
+    {
+      "name": "simplycompat-1.2.5.jar",
+      "path": "mods/simplycompat-1.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/bVuIOMUO/versions/PXsGvV8i/simplycompat-1.2.5.jar",
+      "sha1": "8dc2ccf846a3598dca9c285267ed19192da3d8a6"
+    },
+    {
+      "name": "regions_unexplored_farmers_delight_compat_1.20.1_1.0.0.zip",
+      "path": "datapacks/regions_unexplored_farmers_delight_compat_1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/3gNv0a0y/versions/asIGdmNL/regions_unexplored_farmers_delight_compat_1.20.1_1.0.0.zip",
+      "sha1": "f59d2bc559f7af474a533f8b14d48f45c0c8ecdc"
+    },
+    {
+      "name": "bundles_no_more_loot_table_tweaks_1.20.1_1.0.0.zip",
+      "path": "datapacks/bundles_no_more_loot_table_tweaks_1.20.1_1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/WCaUD5iq/versions/cTYMYa2f/bundles_no_more_loot_table_tweaks_1.20.1_1.0.0.zip",
+      "sha1": "74b80759523d1b2c499bd6d8bb7f2a88b54e996c"
+    },
+    {
+      "name": "testosterone-tweaks-1.0.0.jar",
+      "path": "mods/testosterone-tweaks-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/1ZpIVjxk/versions/DnuVfrjl/testosterone-tweaks-1.0.0.jar",
+      "sha1": "d0dbed2cc4d814b8e89d302f686a66691cc328e1"
+    },
+    {
+      "name": "Supplementaries Compat 1.2.zip",
+      "path": "datapacks/Supplementaries Compat 1.2.zip",
+      "url": "https://cdn.modrinth.com/data/dlx4kLtI/versions/k9gJV2NC/Supplementaries%20Compat%201.2.zip",
+      "sha1": "5fc547471d225f557bbd64dbf1cf5bf53513caf2"
+    },
+    {
+      "name": "emicompat-1.1.4.jar",
+      "path": "mods/emicompat-1.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/JCEMZgpO/versions/qT4EyESK/emicompat-1.1.4.jar",
+      "sha1": "db677fb6aa55d185a4106af51df7a929754a7efb"
+    },
+    {
+      "name": "Geophilic v3.7.mod.jar",
+      "path": "mods/Geophilic v3.7.mod.jar",
+      "url": "https://cdn.modrinth.com/data/hl5OLM95/versions/5kFV8CEz/Geophilic%20v3.7.mod.jar",
+      "sha1": "4d668978e18b450c030ed4be096fce52d3a9ceca"
+    },
+    {
+      "name": "ItemLocks-Fabric-1.20.1-1.3.13.jar",
+      "path": "mods/ItemLocks-Fabric-1.20.1-1.3.13.jar",
+      "url": "https://cdn.modrinth.com/data/tJzrFuyy/versions/J7g0lhGV/ItemLocks-Fabric-1.20.1-1.3.13.jar",
+      "sha1": "e0ea56ce19b50fc6df0aacb338aa491ce8538ca6"
+    },
+    {
+      "name": "midnightlib-fabric-1.9.3+1.20.1.jar",
+      "path": "mods/midnightlib-fabric-1.9.3+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/rXX4FCV8/midnightlib-fabric-1.9.3%2B1.20.1.jar",
+      "sha1": "fe3ad2975295cf1c5eaa47b83d84a9c7a4c00f8f"
+    },
+    {
+      "name": "more_armor_trims-1.5.4.1-1.20.1.jar",
+      "path": "mods/more_armor_trims-1.5.4.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/FGNYBAJ6/versions/8Lu62nYd/more_armor_trims-1.5.4.1-1.20.1.jar",
+      "sha1": "39dba1acfcd144332f8f98ce6da5944e8b056e8a"
+    },
+    {
+      "name": "unsafe-world-random-access-detector-1.1.4.jar",
+      "path": "mods/unsafe-world-random-access-detector-1.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/MsGuTgPJ/versions/E6mFGJWv/unsafe-world-random-access-detector-1.1.4.jar",
+      "sha1": "832fa9a499c46341b4e9b0367d8009d5d92884fa"
+    },
+    {
+      "name": "fzzy_config-0.7.0+1.20.1.jar",
+      "path": "mods/fzzy_config-0.7.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/tbpj74o7/fzzy_config-0.7.0%2B1.20.1.jar",
+      "sha1": "bd952feb3885966d66b4d53ab9eb9689b28e6384"
+    },
+    {
+      "name": "mcdw-9.0.4.jar",
+      "path": "mods/mcdw-9.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/FZmGDE43/versions/S2yuB3CX/mcdw-9.0.4.jar",
+      "sha1": "3412ce494badd3b583d2f7c9a3460511db38d11b"
+    },
+    {
+      "name": "xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "path": "mods/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/rjV8OOdS/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "sha1": "eab3fd66485e245c824de40657877c41df5d247d"
+    },
+    {
+      "name": "xaerominimap-fabric-1.20.1-26.6.0.jar",
+      "path": "mods/xaerominimap-fabric-1.20.1-26.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/PTqhBV8t/xaerominimap-fabric-1.20.1-26.6.0.jar",
+      "sha1": "6f51d266bac01f03d8d3a36d3a68c68cb6313ce8"
+    },
+    {
+      "name": "opac_fixes-1.1.5.jar",
+      "path": "mods/opac_fixes-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/2lbmzYV3/versions/Q4wq0x2w/opac_fixes-1.1.5.jar",
+      "sha1": "91943db86183e03d5ce9bebbede35c2e146df697"
+    },
+    {
+      "name": "open-parties-and-claims-fabric-1.20.1-0.33.0.jar",
+      "path": "mods/open-parties-and-claims-fabric-1.20.1-0.33.0.jar",
+      "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/vhlyXP4C/open-parties-and-claims-fabric-1.20.1-0.33.0.jar",
+      "sha1": "f614d51a29c52f285b0ece662c18c861ab57ec1d"
+    },
+    {
+      "name": "phasing-1.0.0+1.20.1.jar",
+      "path": "mods/phasing-1.0.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/cML3ncte/versions/mK0eOFLj/phasing-1.0.0%2B1.20.1.jar",
+      "sha1": "7e6b46ebab2aa20f8703cc6b4a52d7fd5140d6bb"
+    },
+    {
+      "name": "xaero_ui_tweaks-1.0.0+1.20.1.jar",
+      "path": "mods/xaero_ui_tweaks-1.0.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/V22touYI/versions/b3nGlKP3/xaero_ui_tweaks-1.0.0%2B1.20.1.jar",
+      "sha1": "85e47cbe335e551b60dcb7453b4b73cd2f2f360a"
+    },
+    {
+      "name": "wizards_spell_tweaks_1.20.1_1.0.1.zip",
+      "path": "datapacks/wizards_spell_tweaks_1.20.1_1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/doCIX4UN/versions/1SgBVGI8/wizards_spell_tweaks_1.20.1_1.0.1.zip",
+      "sha1": "42bd105c450444b4adb1eaab228e22f52a04ddc5"
+    },
+    {
+      "name": "accessories-fabric-1.0.0-beta.49+1.20.1.jar",
+      "path": "mods/accessories-fabric-1.0.0-beta.49+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/mee7rWXz/accessories-fabric-1.0.0-beta.49%2B1.20.1.jar",
+      "sha1": "d974b50d00ed0eabdce593edeb9e4cbbe7bb0e35"
+    },
+    {
+      "name": "appliedenergistics2-fabric-15.4.12.jar",
+      "path": "mods/appliedenergistics2-fabric-15.4.12.jar",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/hRMIJ07u/appliedenergistics2-fabric-15.4.12.jar",
+      "sha1": "fd62f9ed1177bc3c9a48f114e73d600ea399c854"
+    },
+    {
+      "name": "concrete_lib-fabric-1.0.0.jar",
+      "path": "mods/concrete_lib-fabric-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/UMo9gmnI/versions/7W8Gbn06/concrete_lib-fabric-1.0.0.jar",
+      "sha1": "929b396234b487387a7c25649ab62aebc2d83bde"
+    },
+    {
+      "name": "testosterone-2.0.5.jar",
+      "path": "mods/testosterone-2.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/pIwmV2xi/versions/FgV2O5sW/testosterone-2.0.5.jar",
+      "sha1": "7158a6164751ebea1145d0fa65d24c3b1f4c6cd6"
+    },
+    {
+      "name": "Ashen_16x.zip",
+      "path": "resourcepacks/Ashen_16x.zip",
+      "url": "https://cdn.modrinth.com/data/LSmohupN/versions/VE50eCZT/Ashen_16x.zip",
+      "sha1": "7a5973385b1e566dcaa851aec1d45269872d754b"
+    },
+    {
+      "name": "doubledoors-1.20.1-7.5.jar",
+      "path": "mods/doubledoors-1.20.1-7.5.jar",
+      "url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/C5MJRKmD/doubledoors-1.20.1-7.5.jar",
+      "sha1": "22f8460831cc245abdd3ae32004c266f14410e64"
+    },
+    {
+      "name": "emi_loot-0.7.10-1.20.1-fabric.jar",
+      "path": "mods/emi_loot-0.7.10-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/qbbO7Jns/versions/ReMcDZZO/emi_loot-0.7.10%2B1.20.1%2Bfabric.jar",
+      "sha1": "0596955885c6f9630bbc9d6ce4df139b81c1cfa3"
+    },
+    {
+      "name": "lithostitched-fabric-1.20.1-1.4.12.jar",
+      "path": "mods/lithostitched-fabric-1.20.1-1.4.12.jar",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/f9bClSa7/lithostitched-fabric-1.20.1-1.4.12.jar",
+      "sha1": "ed928326ea68db000a191d57e1e177044362aaac"
+    },
+    {
+      "name": "enchantedcauldronfix-1.0.0.jar",
+      "path": "mods/enchantedcauldronfix-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/sxJYul0C/versions/Fy3r5ZZJ/enchantedcauldronfix-1.0.0.jar",
+      "sha1": "3a5064a148adf4aa3b905dc760de3329c88643ad"
+    },
+    {
+      "name": "villages_fwaystonesCompat.zip",
+      "path": "datapacks/villages_fwaystonesCompat.zip",
+      "url": "https://cdn.modrinth.com/data/bhVtxvPj/versions/QEIZaGLn/villages_fwaystonesCompat.zip",
+      "sha1": "d60dc3da349fe177fcdd0abda2f47c5339d5afb3"
+    },
+    {
+      "name": "SimplySwords-Awakening_fix_1.0.1-1.20.1.zip.zip",
+      "path": "datapacks/SimplySwords-Awakening_fix_1.0.1-1.20.1.zip.zip",
+      "url": "https://cdn.modrinth.com/data/njtaortf/versions/jUrBCa8S/SimplySwords-Awakening_fix_1.0.1-1.20.1.zip.zip",
+      "sha1": "0f4c7d9d2f3d5865d56da0176e1fe68d0bd382fb"
+    },
+    {
+      "name": "explorations-fabric-1.20.1-1.6.5.jar",
+      "path": "mods/explorations-fabric-1.20.1-1.6.5.jar",
+      "url": "https://cdn.modrinth.com/data/pcGnjJ39/versions/B2S7ASOP/explorations-fabric-1.20.1-1.6.5.jar",
+      "sha1": "e2344908b181dc57c62f03b27bb321a3419b08bc"
+    },
+    {
+      "name": "Explorify-v1.6.6.mod.jar",
+      "path": "mods/Explorify-v1.6.6.mod.jar",
+      "url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar",
+      "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063"
+    },
+    {
+      "name": "moonlight-1.20-2.16.39-fabric.jar",
+      "path": "mods/moonlight-1.20-2.16.39-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/AHGZEddk/moonlight-1.20-2.16.39-fabric.jar",
+      "sha1": "857ac68b1733cfa7e1f775724bf9393040d06039"
+    },
+    {
+      "name": "opacui-fabric-1.20.1-1.2.0.jar",
+      "path": "mods/opacui-fabric-1.20.1-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/PriJM6Wm/versions/6GYdPf9I/opacui-fabric-1.20.1-1.2.0.jar",
+      "sha1": "926cb6f87d711b8d1190313146ed66e0d6916a8e"
+    },
+    {
+      "name": "PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/QSW0oJPl/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
+      "sha1": "0a256fa6230f6cc22b7291e6b224769628095f5f"
+    },
+    {
+      "name": "reactivemusic-fabric-1.3.5+1.20.1.jar",
+      "path": "mods/reactivemusic-fabric-1.3.5+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/gPWhlfJm/reactivemusic-fabric-1.3.5%2B1.20.1.jar",
+      "sha1": "2e77e3d18b4b6c8c491947e726bbb6b75ce9cb47"
+    },
+    {
+      "name": "RebornCore-5.8.15.jar",
+      "path": "mods/RebornCore-5.8.15.jar",
+      "url": "https://cdn.modrinth.com/data/3NCrJdj3/versions/sWpmIISP/RebornCore-5.8.15.jar",
+      "sha1": "1b9dffd938a8bba25c5282521e80244f84294ce1"
+    },
+    {
+      "name": "OctoLib-FABRIC-0.5.0.2-1.20.1.jar",
+      "path": "mods/OctoLib-FABRIC-0.5.0.2-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/iOz6j3eM/OctoLib-FABRIC-0.5.0.2%2B1.20.1.jar",
+      "sha1": "a8b0f7e503fb40a479c7aaf241f5a3f9c0bb540c"
+    },
+    {
+      "name": "supplementaries-1.20-3.1.45-fabric.jar",
+      "path": "mods/supplementaries-1.20-3.1.45-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/EyaXbzzW/supplementaries-1.20-3.1.45-fabric.jar",
+      "sha1": "516b139c3ff9a06669546ae073d0e82c60c9f5b2"
+    },
+    {
+      "name": "TechReborn-5.8.15.jar",
+      "path": "mods/TechReborn-5.8.15.jar",
+      "url": "https://cdn.modrinth.com/data/3eMENr4V/versions/5ordAPa5/TechReborn-5.8.15.jar",
+      "sha1": "d0eef40b106f6595f1d8a85654edc83ce8002c8a"
+    },
+    {
+      "name": "modernfix-fabric-5.25.2+mc1.20.1.jar",
+      "path": "mods/modernfix-fabric-5.25.2+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/rPmgLeZC/modernfix-fabric-5.25.2%2Bmc1.20.1.jar",
+      "sha1": "be03b9eb570c1e9df7593e68623f0fecbd039460"
+    },
+    {
+      "name": "BadOptimizations-2.4.1-1.20.1.jar",
+      "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/DIugITgU/BadOptimizations-2.4.1-1.20.1.jar",
+      "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f"
+    },
+    {
+      "name": "graveyard-FABRIC-4.0.1+mc1.20.1.jar",
+      "path": "mods/graveyard-FABRIC-4.0.1+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/QivVPB8W/versions/EOb8Is0J/graveyard-FABRIC-4.0.1%2Bmc1.20.1.jar",
+      "sha1": "bc0d05d3748100800fceddc65bd967be96dcf4d6"
+    },
+    {
+      "name": "villagersplus-fabric-mc1.20.1-4.1.1.jar",
+      "path": "mods/villagersplus-fabric-mc1.20.1-4.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/oHGMwNDR/versions/UTmIQRzR/villagersplus-fabric-mc1.20.1-4.1.1.jar",
+      "sha1": "6426835efcad5a4b77f762344986e415c6c23f2f"
+    },
+    {
+      "name": "villagertradingplus-fabric-mc1.20.1-1.1.1.jar",
+      "path": "mods/villagertradingplus-fabric-mc1.20.1-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/DhOXUfnP/versions/hSF37DpJ/villagertradingplus-fabric-mc1.20.1-1.1.1.jar",
+      "sha1": "7c87f222c70e0cc31a8e095dede52e7f46515317"
+    },
+    {
+      "name": "villagernames-1.20.1-9.0.jar",
+      "path": "mods/villagernames-1.20.1-9.0.jar",
+      "url": "https://cdn.modrinth.com/data/gqRXDo8B/versions/H2laOFO6/villagernames-1.20.1-9.0.jar",
+      "sha1": "be31be9378b90fe95ec3476dd91e52d581ce3f14"
+    },
+    {
+      "name": "naturalist-2.0.9-fabric-1.20.1.jar",
+      "path": "mods/naturalist-2.0.9-fabric-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/LsY1qeF6/naturalist-2.0.9-fabric-1.20.1.jar",
+      "sha1": "a8f0286c04c3f68246b3deadc47e9be214c5bbd1"
+    },
+    {
+      "name": "neruina-3.3.5+1.20.1-fabric.jar",
+      "path": "mods/neruina-3.3.5+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1s5x833P/versions/KlsqJPQH/neruina-3.3.5%2B1.20.1-fabric.jar",
+      "sha1": "3ba01211255ce3b09d3eca94fad099c80890e49b"
+    },
+    {
+      "name": "better-end-4.0.14.jar",
+      "path": "mods/better-end-4.0.14.jar",
+      "url": "https://cdn.modrinth.com/data/gc8OEnCC/versions/CUsOiyHa/better-end-4.0.14.jar",
+      "sha1": "1589980a5ab5b10fd3d1b074428d558d5a61f441"
+    },
+    {
+      "name": "better-nether-9.0.13.jar",
+      "path": "mods/better-nether-9.0.13.jar",
+      "url": "https://cdn.modrinth.com/data/MpzVLzy5/versions/Bsjj579o/better-nether-9.0.13.jar",
+      "sha1": "df092a62b786bc00441846dc9a6fc4df2d6bb627"
+    },
+    {
+      "name": "bclib-3.0.18.jar",
+      "path": "mods/bclib-3.0.18.jar",
+      "url": "https://cdn.modrinth.com/data/BgNRHReB/versions/t2JmkvrM/bclib-3.0.18.jar",
+      "sha1": "fb861a3f99a60e09f6992f4f271155a31b1ba691"
+    },
+    {
+      "name": "emi-letsdo-compat-1.8.2.jar",
+      "path": "mods/emi-letsdo-compat-1.8.2.jar",
+      "url": "https://cdn.modrinth.com/data/k6hi4lMv/versions/MmMTCEB5/emi-letsdo-compat-1.8.2.jar",
+      "sha1": "238d346d83b63732c986560448b6596abc8ed43b"
+    },
+    {
+      "name": "polymorph-fabric-0.49.11+1.20.1.jar",
+      "path": "mods/polymorph-fabric-0.49.11+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/YGcahGOD/polymorph-fabric-0.49.11%2B1.20.1.jar",
+      "sha1": "90669063d2abd60b62c0a92ecc64efb0d30a403c"
+    },
+    {
+      "name": "supermartijn642configlib-1.1.8a-fabric-mc1.20.jar",
+      "path": "mods/supermartijn642configlib-1.1.8a-fabric-mc1.20.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/Ur02nrUT/supermartijn642configlib-1.1.8a-fabric-mc1.20.jar",
+      "sha1": "964df96c16afe775efd467b22f24458915805ad8"
+    },
+    {
+      "name": "rpg-minibosses-1.2.0-1.20.1.jar",
+      "path": "mods/rpg-minibosses-1.2.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/miIoki2r/versions/VT77hRNy/rpg-minibosses-1.2.0%2B1.20.1.jar",
+      "sha1": "c566df451fd112c9a02624908671465ed066bcbf"
+    },
+    {
+      "name": "FreshAnimations_v1.11.2_1.20.zip",
+      "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "name": "immersive_optimization-fabric-1.20.1-0.3.0.jar",
+      "path": "mods/immersive_optimization-fabric-1.20.1-0.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/vNZgQmjg/versions/pUVO5O26/immersive_optimization-fabric-1.20.1-0.3.0.jar",
+      "sha1": "d3d411e6318dba6813409d23a2270f2b1e27cd42"
+    },
+    {
+      "name": "integrated_villages-1.4.0-1.20.1-fabric.jar",
+      "path": "mods/integrated_villages-1.4.0-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/o1qh5qIF/versions/9W2ZT3W6/integrated_villages-1.4.0%2B1.20.1-fabric.jar",
+      "sha1": "14e4e7b749a739a051c90641bdf6dd8fb50f51b0"
+    },
+    {
+      "name": "puffish_attributes-0.8.4-1.20-fabric.jar",
+      "path": "mods/puffish_attributes-0.8.4-1.20-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/FCFcFw09/versions/xclqeg45/puffish_attributes-0.8.4-1.20-fabric.jar",
+      "sha1": "4c05e3084e5c7de76ebb47135b579889f104baa4"
+    },
+    {
+      "name": "invocations_spell_tweaks_1.20.1_1.0.1.zip",
+      "path": "datapacks/invocations_spell_tweaks_1.20.1_1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/yDzudIWR/versions/1EXA88pL/invocations_spell_tweaks_1.20.1_1.0.1.zip",
+      "sha1": "a7e5299b719d57f5403c0527576ea20612c0d72d"
+    },
+    {
+      "name": "BuildingWands_3.3.4_release_fabric_1.20.1.jar",
+      "path": "mods/BuildingWands_3.3.4_release_fabric_1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/XkisZUfp/versions/SUINyoHA/BuildingWands_3.3.4_release_fabric_1.20.1.jar",
+      "sha1": "83b06a185072a56d9dbdb621fa2b1274d4389b74"
+    },
+    {
+      "name": "colorwheel-fabric-1.3.3-mc1.20.1.jar",
+      "path": "mods/colorwheel-fabric-1.3.3-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/f0rZ01T7/colorwheel-fabric-1.3.3%2Bmc1.20.1.jar",
+      "sha1": "e004732e6ff1c0532b3fe780ba0126e376f8799c"
+    },
+    {
+      "name": "ComplementaryReimagined_r5.10.1.zip",
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+    },
+    {
+      "name": "Steam_Rails-1.7.4-fabric-mc1.20.1.jar",
+      "path": "mods/Steam_Rails-1.7.4-fabric-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/f1qqv2gc/Steam_Rails-1.7.4%2Bfabric-mc1.20.1.jar",
+      "sha1": "c761216c32587cd4b1e5b938339771a0d78f4255"
+    },
+    {
+      "name": "entityculling-fabric-1.12.3-mc1.20.1.jar",
+      "path": "mods/entityculling-fabric-1.12.3-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/UwqQdksx/entityculling-fabric-1.12.3-mc1.20.1.jar",
+      "sha1": "1b40f512aceca84f457312460b1d8f5ab54f69fa"
+    },
+    {
+      "name": "geckolib-fabric-1.20.1-4.8.6.jar",
+      "path": "mods/geckolib-fabric-1.20.1-4.8.6.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/rt5We1KU/geckolib-fabric-1.20.1-4.8.6.jar",
+      "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b"
+    },
+    {
+      "name": "immersive_melodies-0.8.6-1.20.1-fabric.jar",
+      "path": "mods/immersive_melodies-0.8.6-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/tE8gKXId/immersive_melodies-0.8.6%2B1.20.1-fabric.jar",
+      "sha1": "66a9964a90aaab0df213c5fd28dd640c8032b3f5"
+    },
+    {
+      "name": "ad_astra-fabric-1.20.1-1.15.21.jar",
+      "path": "mods/ad_astra-fabric-1.20.1-1.15.21.jar",
+      "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/18wLDrwY/ad_astra-fabric-1.20.1-1.15.21.jar",
+      "sha1": "098d64f9d45fb0122fddd4ebcf411f5b3e5f36d7"
+    },
+    {
+      "name": "amecs-bundle-1.6.7-mc1.20.jar",
+      "path": "mods/amecs-bundle-1.6.7-mc1.20.jar",
+      "url": "https://cdn.modrinth.com/data/rcLriA4v/versions/Nn6k55d5/amecs-bundle-1.6.7%2Bmc1.20.jar",
+      "sha1": "13c11704e374e17be9052b78738292bb627162ec"
+    },
+    {
+      "name": "chatanimation-fabric-1.3.6-mc1.20.1.jar",
+      "path": "mods/chatanimation-fabric-1.3.6-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/aeGcn4NZ/chatanimation-fabric-1.3.6%2Bmc1.20.1.jar",
+      "sha1": "c4066d4891ae7ab503a5005129dcf1c1f496b29a"
+    },
+    {
+      "name": "cloth-config-11.1.165-fabric.jar",
+      "path": "mods/cloth-config-11.1.165-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/skiAGc3N/cloth-config-11.1.165-fabric.jar",
+      "sha1": "3ec7e3df1e2c60891b9a247f673c5e0ba772af9e"
+    },
+    {
+      "name": "collective-1.20.1-8.99.jar",
+      "path": "mods/collective-1.20.1-8.99.jar",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tMjTlruc/collective-1.20.1-8.99.jar",
+      "sha1": "2450d39727050637c80c6b24efe1960fec79e026"
+    },
+    {
+      "name": "custom_tooltip_api-fabric-6.0.0-1.20.1.jar",
+      "path": "mods/custom_tooltip_api-fabric-6.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/RGKUGobH/versions/fVN5UVxd/custom_tooltip_api-fabric-6.0.0%2B1.20.1.jar",
+      "sha1": "4cbee9456b6a444aada207da1e04d91390e46d46"
+    },
+    {
+      "name": "drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+      "path": "mods/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/rmsy6SzJ/drippyloadingscreen_fabric_3.2.1_MC_1.20.1.jar",
+      "sha1": "7da272e8b47bc424adb0c3b36f98acfac9dbb41b"
+    },
+    {
+      "name": "Essential_1-5-3_fabric_1-20-1.jar",
+      "path": "mods/Essential_1-5-3_fabric_1-20-1.jar",
+      "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/EWyXUCJC/Essential_1-5-3_fabric_1-20-1.jar",
+      "sha1": "30599f11470c2b4ed08198e691ddce06655d48e9"
+    },
+    {
+      "name": "fabric-api-0.92.13-1.20.1.jar",
+      "path": "mods/fabric-api-0.92.13-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+      "sha1": "075a98bb7ad393f2965f10a129302074e1d61074"
+    },
+    {
+      "name": "fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+      "path": "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+    },
+    {
+      "name": "fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+      "path": "mods/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/LbbGylPd/fancymenu_fabric_3.11.2_MC_1.20.1.jar",
+      "sha1": "73a26d30c6970527e8d026e9e813fb70941a3479"
+    },
+    {
+      "name": "fragmentum-5.6.0-1.20.1-fabric.jar",
+      "path": "mods/fragmentum-5.6.0-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/H0dseADS/fragmentum-5.6.0%2B1.20.1-fabric.jar",
+      "sha1": "9a68dd3fc4ac0e03dacb2dde0691b7f5bda35f73"
+    },
+    {
+      "name": "ImmediatelyFast-Fabric-1.5.6-1.20.4.jar",
+      "path": "mods/ImmediatelyFast-Fabric-1.5.6-1.20.4.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/Idc4tXPI/ImmediatelyFast-Fabric-1.5.6%2B1.20.4.jar",
+      "sha1": "5828fb11141fb1a0c1372b49a95c80945f4345de"
+    },
+    {
+      "name": "integrated_api-fabric-1.20.1-1.10.1.jar",
+      "path": "mods/integrated_api-fabric-1.20.1-1.10.1.jar",
+      "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/CuWgobzR/integrated_api-fabric-1.20.1-1.10.1.jar",
+      "sha1": "14cb4c075a3d95828242688712dd5b39a2e4557e"
+    },
+    {
+      "name": "IrisSearch-1.9.0-fabric.jar",
+      "path": "mods/IrisSearch-1.9.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/bkAgg84v/versions/8Y2FB9Sz/IrisSearch-1.9.0-fabric.jar",
+      "sha1": "88f4e883e2917e186d80f62b1a1605c9e85a17fa"
+    },
+    {
+      "name": "MoogsEndStructures-universal-1.20-2.2.0.jar",
+      "path": "mods/MoogsEndStructures-universal-1.20-2.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/go76wyIR/MoogsEndStructures-universal-1.20-2.2.0.jar",
+      "sha1": "f34f71768bf7fa8ab48904f1d7710d643e73e635"
+    },
+    {
+      "name": "MoogsStructureLib-fabric-1.20-4.1.1.jar",
+      "path": "mods/MoogsStructureLib-fabric-1.20-4.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/56TlEBkJ/MoogsStructureLib-fabric-1.20-4.1.1.jar",
+      "sha1": "dcf7b175fc9769ea77baf61fc04d2553a9720251"
+    },
+    {
+      "name": "mutant-skeleton-armor-tweaks-fabric-4.0.0-1.20.1.jar",
+      "path": "mods/mutant-skeleton-armor-tweaks-fabric-4.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/tFH21o8r/versions/BEkzGMyT/mutant-skeleton-armor-tweaks-fabric-4.0.0%2B1.20.1.jar",
+      "sha1": "cfbfdbd31ef578a94558fc8f0a0b1c14e62a172f"
+    },
+    {
+      "name": "MoogsVoyagerStructures-universal-1.20-5.2.0.jar",
+      "path": "mods/MoogsVoyagerStructures-universal-1.20-5.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/SDoFSlpx/MoogsVoyagerStructures-universal-1.20-5.2.0.jar",
+      "sha1": "48237f841035d787256b0f20acea796faf5b9761"
+    },
+    {
+      "name": "notenoughanimations-fabric-1.12.8-mc1.20.1.jar",
+      "path": "mods/notenoughanimations-fabric-1.12.8-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/r6VLcYEG/notenoughanimations-fabric-1.12.8-mc1.20.1.jar",
+      "sha1": "e71de37db44d5deee5d7f6a5e55a7365dc3b53c1"
+    },
+    {
+      "name": "quests_teams_fixes-fabric-1.1.0-1.20.1.jar",
+      "path": "mods/quests_teams_fixes-fabric-1.1.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/SWZGEk5x/versions/ih3QkTQE/quests_teams_fixes-fabric-1.1.0%2B1.20.1.jar",
+      "sha1": "2cc553ed3696eaf9c82bf09a863094d44c302149"
+    },
+    {
+      "name": "s-lib-fabric-4.1.1-1.20.1.jar",
+      "path": "mods/s-lib-fabric-4.1.1-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/VtMfe1Va/versions/jZEz0N5z/s-lib-fabric-4.1.1%2B1.20.1.jar",
+      "sha1": "f9c1f232c1b652a781fb999772e963da7285013e"
+    },
+    {
+      "name": "simply_skills_tweaks-fabric-2.0.0-1.20.1.jar",
+      "path": "mods/simply_skills_tweaks-fabric-2.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/CDTwtpeD/versions/fX3TTJcd/simply_skills_tweaks-fabric-2.0.0%2B1.20.1.jar",
+      "sha1": "f6329c85b7505ed65b6cc0f0dffd4ebd9a3bb1c4"
+    },
+    {
+      "name": "simply_swords_tweaks-fabric-3.0.0-1.20.1.jar",
+      "path": "mods/simply_swords_tweaks-fabric-3.0.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/jZp8yNTq/versions/SIBJEsjg/simply_swords_tweaks-fabric-3.0.0%2B1.20.1.jar",
+      "sha1": "b7ce5c14c2acb214992a65b663a1739b10ce3ae6"
+    },
+    {
+      "name": "skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+      "path": "mods/skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/wg8JlEK4/skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+      "sha1": "cb1ea69fb1a6d293205c491062b296db790cc09a"
+    },
+    {
+      "name": "smart_tooltip_scroll-fabric-3.0.0-1.20-1.20.1.jar",
+      "path": "mods/smart_tooltip_scroll-fabric-3.0.0-1.20-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZdbrmhGV/versions/iUYKZTDt/smart_tooltip_scroll-fabric-3.0.0%2B1.20-1.20.1.jar",
+      "sha1": "9141f9c066ce1f18d2f4a3bcc736a0a0361487eb"
+    },
+    {
+      "name": "unrestricted_enchanting-fabric-2.0.0-1.20-1.20.1.jar",
+      "path": "mods/unrestricted_enchanting-fabric-2.0.0-1.20-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/JnC2EWFR/versions/eN3F83au/unrestricted_enchanting-fabric-2.0.0%2B1.20-1.20.1.jar",
+      "sha1": "80472f7edfd4a76690503d79a1a7a653ff899d78"
+    },
+    {
+      "name": "when-biomes-arise-1.0.1.zip",
+      "path": "datapacks/when-biomes-arise-1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/3G1byKkE/versions/jYeq99N4/when-biomes-arise-1.0.1.zip",
+      "sha1": "e3ebce0debb5341f30da12efe3ae5321ccdc1530"
+    },
+    {
+      "name": "MoogsMineshaftsReimagined-universal-1.20-1.2.0.jar",
+      "path": "mods/MoogsMineshaftsReimagined-universal-1.20-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/z25hqseO/versions/zJYSGc8Y/MoogsMineshaftsReimagined-universal-1.20-1.2.0.jar",
+      "sha1": "64e9f91118c1cf2fd0999157d34834f97f1df421"
+    },
+    {
+      "name": "MoogsOceanStructures-universal-1.20-1.2.0.jar",
+      "path": "mods/MoogsOceanStructures-universal-1.20-1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/ZKBkklMv/versions/LOQlnoQf/MoogsOceanStructures-universal-1.20-1.2.0.jar",
+      "sha1": "0316fce4cd504afa0559086d79241a4b7c911c65"
+    },
+    {
+      "name": "MoogsTemplesReimagined-universal-1.20-2.1.0.jar",
+      "path": "mods/MoogsTemplesReimagined-universal-1.20-2.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/UNanzCXS/versions/zNLz81CQ/MoogsTemplesReimagined-universal-1.20-2.1.0.jar",
+      "sha1": "a090a1ca32d15eb1ef7ceb0cb6d2d16f201aa530"
+    },
+    {
+      "name": "MoogsNetherStructures-universal-1.20-3.2.0.jar",
+      "path": "mods/MoogsNetherStructures-universal-1.20-3.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/dtJgFb6Y/MoogsNetherStructures-universal-1.20-3.2.0.jar",
+      "sha1": "44a8fb31fd1d04f6ce095e7cab89bee78d60017f"
+    },
+    {
+      "name": "MoogsFortressReimagined-universal-1.20-1.0.0.jar",
+      "path": "mods/MoogsFortressReimagined-universal-1.20-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/BKn4wrii/versions/OfEpHlWP/MoogsFortressReimagined-universal-1.20-1.0.0.jar",
+      "sha1": "afc4b27fccab4a1e00b87dc9f305a08f3dffef68"
+    },
+    {
+      "name": "MoogsPaths-fabric-1.20.1-1.2.1.jar",
+      "path": "mods/MoogsPaths-fabric-1.20.1-1.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/HDB8pnki/versions/u0VRFe9s/MoogsPaths-fabric-1.20.1-1.2.1.jar",
+      "sha1": "b293476fd770016e4b141c54aa241e53d4579a11"
+    },
+    {
+      "name": "disable-lightning-render-fabric-1.1.0-1.20-1.21.11.jar",
+      "path": "mods/disable-lightning-render-fabric-1.1.0-1.20-1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/3UyF1FkJ/versions/u3ncFzzz/disable-lightning-render-fabric-1.1.0%2B1.20-1.21.11.jar",
+      "sha1": "70af405fe404d3ee241e8bec08f7429126cb145a"
+    },
+    {
+      "name": "alms_recipe_additions-1.20.1_1.10.1.zip",
+      "path": "datapacks/alms_recipe_additions-1.20.1_1.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/1OO8szeJ/versions/6gWE8a5e/alms_recipe_additions-1.20.1_1.10.1.zip",
+      "sha1": "7fbb918d1c3d52a68c5504d56d8993d9e5f04aae"
+    },
+    {
+      "name": "travelertoolbelt-fabric-1.20.1-1.0.8.jar",
+      "path": "mods/travelertoolbelt-fabric-1.20.1-1.0.8.jar",
+      "url": "https://cdn.modrinth.com/data/oQxD3huq/versions/5W5a4wy6/travelertoolbelt-fabric-1.20.1-1.0.8.jar",
+      "sha1": "2e9b88695507f1a3cdda0a500c7a03b015d00098"
+    },
+    {
+      "name": "ZenithEs-Spanish-v1.0.0.zip",
+      "path": "resourcepacks/ZenithEs-Spanish-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/cHrlAiEi/versions/sTthLnbR/ZenithEs-Spanish-v1.0.0.zip",
+      "sha1": "f6465deddb37f3e19627fd7939fb7e81e1640573"
+    },
+    {
+      "name": "HTP-Zenith_attributes-TranslationPack-v1.0.0.zip",
+      "path": "resourcepacks/HTP-Zenith_attributes-TranslationPack-v1.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/kg7D7P2k/versions/hFesZshm/HTP-Zenith_attributes-TranslationPack-v1.0.0.zip",
+      "sha1": "047e11b86833fe7921a4986fb48a6b3c5bac9547"
+    },
+    {
+      "name": "entity_model_features-3.3.17-1.20.1-fabric.jar",
+      "path": "mods/entity_model_features-3.3.17-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/WpwVKrAj/entity_model_features-3.3.17-1.20.1-fabric.jar",
+      "sha1": "cf08e8a5061d50c4bd7f4d1305b44d14a208e779"
+    },
+    {
+      "name": "entity_texture_features-7.2.11-1.20.1-fabric.jar",
+      "path": "mods/entity_texture_features-7.2.11-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/gMgPmOYX/entity_texture_features-7.2.11-1.20.1-fabric.jar",
+      "sha1": "22e5ee58658290c891129545621784fd3e5205eb"
+    },
+    {
+      "name": "AmbientSounds_FABRIC_v6.4.1_mc1.20.1.jar",
+      "path": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/Ej2gsSX0/AmbientSounds_FABRIC_v6.4.1_mc1.20.1.jar",
+      "sha1": "dc7c344f3919c5cb17fcc0023bc1a13b54e5bb18"
+    },
+    {
+      "name": "CreativeCore_FABRIC_v2.12.44_mc1.20.1.jar",
+      "path": "mods/CreativeCore_FABRIC_v2.12.44_mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/OVgTcJfi/CreativeCore_FABRIC_v2.12.44_mc1.20.1.jar",
+      "sha1": "5fa9ba2b38f171798452a2af4440a1091bf1e81c"
+    },
+    {
+      "name": "EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "path": "mods/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "sha1": "91d60ded7697eff982fc1b9e7d8e4e6333fafc95"
+    },
+    {
+      "name": "friendsandfoes-fabric-5.0.9-mc1.20.1.jar",
+      "path": "mods/friendsandfoes-fabric-5.0.9-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/POQ2i9zu/versions/cz4a7Eil/friendsandfoes-fabric-5.0.9%2Bmc1.20.1.jar",
+      "sha1": "b23bfabca1c927855d04a159d9b555d8274a9143"
+    },
+    {
+      "name": "Ping-Wheel-1.13.0-fabric-1.20.1.jar",
+      "path": "mods/Ping-Wheel-1.13.0-fabric-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/FcrNfazt/Ping-Wheel-1.13.0-fabric-1.20.1.jar",
+      "sha1": "2cb6154dbce06bcbfedb55f9a5514088e1e440ea"
+    },
+    {
+      "name": "travelersbackpack-fabric-1.20.1-9.1.58.jar",
+      "path": "mods/travelersbackpack-fabric-1.20.1-9.1.58.jar",
+      "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/3asBYxI1/travelersbackpack-fabric-1.20.1-9.1.58.jar",
+      "sha1": "d3b92454ca4cdea6d04b6ee595d5a1582d46a1f8"
+    },
+    {
+      "name": "JustEnoughStructures-fabric-1.20.1-1.4.1.jar",
+      "path": "mods/JustEnoughStructures-fabric-1.20.1-1.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/FLDP7V2S/versions/E50hrzNb/JustEnoughStructures-fabric-1.20.1-1.4.1.jar",
+      "sha1": "453f13bded1d480ad704442db1dd67506b2b8ca7"
+    },
+    {
+      "name": "obe-1.20.1-1.3.4.jar",
+      "path": "mods/obe-1.20.1-1.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/uuSwqpdN/obe%2B1.20.1-1.3.4.jar",
+      "sha1": "4afba0a322ab34f09757230cc377aa8a7e89473a"
+    },
+    {
+      "name": "bard_spell_tweaks_1.20.1_1.0.2.zip",
+      "path": "datapacks/bard_spell_tweaks_1.20.1_1.0.2.zip",
+      "url": "https://cdn.modrinth.com/data/WjYwVaML/versions/yK9XN2SY/bard_spell_tweaks_1.20.1_1.0.2.zip",
+      "sha1": "d9f82140c7bb1ceda790cd22cebba1ab57b74598"
+    },
+    {
+      "name": "soulmaster-fabric-1.1.0-1.20.1.jar",
+      "path": "mods/soulmaster-fabric-1.1.0-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Eb9MCw6F/versions/MbKyjPvv/soulmaster-fabric-1.1.0%2B1.20.1.jar",
+      "sha1": "96f2a6a7059ca6c5325f44aaa1c50cc29d68a356"
+    },
+    {
+      "name": "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+      "path": "mods/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+      "sha1": "096c8946aee20df4fd78aa89882f6e3eb08b7982"
+    },
+    {
+      "name": "zenith_attributes_renewed-1.1.0.jar",
+      "path": "mods/zenith_attributes_renewed-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ewlys7Si/versions/92XAM1Fb/zenith_attributes_renewed-1.1.0.jar",
+      "sha1": "81388660fac64f3a010163cbe95c24db0d2aba13"
+    },
+    {
+      "name": "spell_enchants_for_all_armor_edition_1.20.1-1.5.0.zip",
+      "path": "datapacks/spell_enchants_for_all_armor_edition_1.20.1-1.5.0.zip",
+      "url": "https://cdn.modrinth.com/data/w3xOFTxv/versions/Ix7r79EP/spell_enchants_for_all_armor_edition_1.20.1-1.5.0.zip",
+      "sha1": "b21b1591eaae18941a4e1d0c31ed46f46421f788"
+    },
+    {
+      "name": "Create_Questing-FABRIC-1.0.1.jar",
+      "path": "mods/Create_Questing-FABRIC-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/jUlR3XZM/versions/aqdJaQxc/Create_Questing-FABRIC-1.0.1.jar",
+      "sha1": "2ed5a21ff1591ff403f31bfac332dfd0f95938da"
+    },
+    {
+      "name": "peterwolf's Splinecart (ajout LAN)",
+      "path": "mods/splinecart-1.20.1-0.5.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/8k5WFoGm/versions/hadpoRFG/splinecart-1.20.1-0.5.1%2B1.20.1.jar",
+      "sha1": "9cd35cd8038cec41543f72459e4dc1e25f886337"
+    },
+    {
+      "name": "SmoothCoasters (ajout LAN)",
+      "path": "mods/SmoothCoasters-1.20-v2.jar",
+      "url": "https://cdn.modrinth.com/data/XqNNpHvS/versions/R9iOJAi2/SmoothCoasters-1.20-v2.jar",
+      "sha1": "b396d1f5930f763d6b2cff63284d715f663534de"
+    },
+    {
+      "name": "Legacy: [Let's Do] Candlelight (ajout LAN)",
+      "path": "mods/letsdo-candlelight-fabric-1.2.13.jar",
+      "url": "https://cdn.modrinth.com/data/mPND0Adp/versions/vhHARmTB/letsdo-candlelight-fabric-1.2.13.jar",
+      "sha1": "a5651e1820b0c970385dae036f8ec0f059a57257"
+    },
+    {
+      "name": "Legacy: [Let's Do] Bakery (ajout LAN)",
+      "path": "mods/letsdo-bakery-fabric-1.1.15.jar",
+      "url": "https://cdn.modrinth.com/data/WFwYiVoG/versions/Fywe1lBT/letsdo-bakery-fabric-1.1.15.jar",
+      "sha1": "e48ea2a659e0f57a7d1b1cc055a1451bd354898f"
+    },
+    {
+      "name": "Cooking for Blockheads (ajout LAN)",
+      "path": "mods/cookingforblockheads-fabric-1.20.1-16.0.17.jar",
+      "url": "https://cdn.modrinth.com/data/vJnhuDde/versions/TYDAFm7r/cookingforblockheads-fabric-1.20.1-16.0.17.jar",
+      "sha1": "71b314aa5b174eef06eeba1c147283bb948864f6"
+    },
+    {
+      "name": "Cultural Delights [Fabric] (ajout LAN)",
+      "path": "mods/cultural-delights-fabric-1.0.5+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/9Gy8sTXS/versions/VmsNBbCQ/cultural-delights-fabric-1.0.5%2B1.20.1.jar",
+      "sha1": "9301a8df3a5d2fd70092bfebe59131a68a756a11"
+    },
+    {
+      "name": "Storage Delight (ajout LAN)",
+      "path": "mods/storagedelight-26.07.01-1.20-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/n7A4N7vn/storagedelight-26.07.01-1.20-fabric.jar",
+      "sha1": "03919aa4bac6117fd145a0b3e99e5f68d6ebf221"
+    },
+    {
+      "name": "Another Furniture (ajout LAN)",
+      "path": "mods/another_furniture-fabric-1.20.1-3.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/1vh8oWy3/another_furniture-fabric-1.20.1-3.0.5.jar",
+      "sha1": "c0cd2d6e8035809b845c22a554038e1dba179bac"
+    },
+    {
+      "name": "Macaw's Furniture (ajout LAN)",
+      "path": "mods/mcw-furniture-3.4.1-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/Pv6Czgi4/mcw-furniture-3.4.1-mc1.20.1fabric.jar",
+      "sha1": "9cbd93106dd90fcb94962783b4f0f571b7902fce"
+    },
+    {
+      "name": "Macaw's Windows (ajout LAN)",
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/dGiIkdi3/mcw-mcwwindows-2.4.2-mc1.20.1fabric.jar",
+      "sha1": "90ef895d64169afd1d5aafd83cb338eb2a43fc59"
+    },
+    {
+      "name": "Macaw's Roofs (ajout LAN)",
+      "path": "mods/mcw-roofs-2.3.2-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/BMjP4VXn/mcw-roofs-2.3.2-mc1.20.1fabric.jar",
+      "sha1": "1f1802782bca49fd0dea7ee9377e9272df75f7ed"
+    },
+    {
+      "name": "Macaw's Doors (ajout LAN)",
+      "path": "mods/mcw-doors-1.1.5-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/RCkniG7P/mcw-doors-1.1.5-mc1.20.1fabric.jar",
+      "sha1": "adec37f897df3b7a1c17c3681651f8af3729addc"
+    },
+    {
+      "name": "Macaw's Bridges (ajout LAN)",
+      "path": "mods/mcw-bridges-3.1.2-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/bt7noi5F/mcw-bridges-3.1.2-mc1.20.1fabric.jar",
+      "sha1": "097e84a2289a4ba3a2fababad0a56faad712b9d3"
+    },
+    {
+      "name": "Macaw's Lights and Lamps (ajout LAN)",
+      "path": "mods/mcw-lights-1.1.5-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/w4an97C2/versions/H7VSU9EX/mcw-lights-1.1.5-mc1.20.1fabric.jar",
+      "sha1": "950659b91b780e07dbf370d4a3d9df390777e1ac"
+    },
+    {
+      "name": "Macaw's Paths and Pavings (ajout LAN)",
+      "path": "mods/mcw-paths-1.1.2-mc1.20.1fabric.jar",
+      "url": "https://cdn.modrinth.com/data/VRLhWB91/versions/mT7zAF5u/mcw-paths-1.1.2-mc1.20.1fabric.jar",
+      "sha1": "11f20d0386c6454f73dab3a07ded1adc1c639be2"
+    },
+    {
+      "name": "Beautify: Refabricated (ajout LAN)",
+      "path": "mods/beautify-3.7.6-fabric+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/DhSSvaxs/versions/6nJucq7C/beautify-3.7.6-fabric%2B1.20.1.jar",
+      "sha1": "1af363c2ab2aabc683be5697a75bdbe5acbd287c"
+    },
+    {
+      "name": "Fairy Lights (ajout LAN)",
+      "path": "mods/fairylights-1.1.5_fabric.jar",
+      "url": "https://cdn.modrinth.com/data/OuLVx5LM/versions/OnCgQR7J/fairylights-1.1.5_fabric.jar",
+      "sha1": "13c6e642d38d0a7aa8d1b9d1dc34cac0ceff985b"
+    },
+    {
+      "name": "Create Deco (ajout LAN)",
+      "path": "mods/createdeco-2.1.1-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/OHgy53E6/createdeco-2.1.1-1.20.1-fabric.jar",
+      "sha1": "8af20ce558c8027016dfd99cc118a7bc1289a7f7"
+    },
+    {
+      "name": "Every Compat (Wood Good) (ajout LAN)",
+      "path": "mods/everycomp-1.20-2.9.33-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/DEHUkPCF/everycomp-1.20-2.9.33-fabric.jar",
+      "sha1": "3d1e536f92399347c8b37039b01fd6679a3ff03f"
     }
   ],
   "archives": [
     {
-      "name": "Modpack complet (146 mods)",
+      "name": "Prominence II - Overrides (configs, mods additionnels, shaders, resourcepacks)",
       "path": ".",
-      "url": "https://github.com/Pab-69/Minkey-Syndicraft-v1/releases/download/mods-assets-4/mods.zip",
-      "sha1": "ae1199f310e7e8adc652d5dcb600459e8f905827"
+      "url": "PENDING_UPLOAD",
+      "sha1": "PENDING_UPLOAD"
     }
   ],
-  "excludes": [
-    "mods/tims-ultimately-comprehensive-cobblemon-edits-of-destiny-1.6.1-4.zip",
-    "mods/shinyfossils-0.9.3.jar"
-  ]
+  "excludes": []
 }
