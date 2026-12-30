@@ -146,7 +146,24 @@ async function syncArchive(archive, instanceDir) {
     }
   }
   await fsp.mkdir(destDir, { recursive: true });
-  await extractZip(tmpZip, { dir: destDir });
+
+  if (archive.stripPrefix) {
+    // Certains zips sont crees en compressant un dossier plutot que son
+    // contenu (ex: "overrides/config/..." au lieu de "config/..."). Plutot
+    // que d'exiger un zip parfait de l'hote, on extrait dans un dossier
+    // temporaire puis on ne recupere que ce qu'il y a sous stripPrefix.
+    const tmpExtractDir = path.join(os.tmpdir(), `minkey-archive-extract-${crypto.randomUUID()}`);
+    await extractZip(tmpZip, { dir: tmpExtractDir });
+    const sourceDir = path.join(tmpExtractDir, archive.stripPrefix);
+    const entries = await fsp.readdir(sourceDir);
+    for (const entry of entries) {
+      await fsp.cp(path.join(sourceDir, entry), path.join(destDir, entry), { recursive: true, force: true });
+    }
+    await fsp.rm(tmpExtractDir, { recursive: true, force: true });
+  } else {
+    await extractZip(tmpZip, { dir: destDir });
+  }
+
   await fsp.rm(tmpZip, { force: true });
 }
 

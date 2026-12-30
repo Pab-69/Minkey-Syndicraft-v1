@@ -3235,8 +3235,9 @@
     {
       "name": "Prominence II - Overrides (configs, mods additionnels, shaders, resourcepacks)",
       "path": ".",
-      "url": "PENDING_UPLOAD",
-      "sha1": "PENDING_UPLOAD"
+      "url": "https://github.com/Pab-69/Minkey-Syndicraft-v1/releases/download/prominence2-overrides/overrides.zip",
+      "sha1": "e20090df0658ea70328efa3e109f9831d3b97cee",
+      "stripPrefix": "overrides"
     }
   ],
   "excludes": []
