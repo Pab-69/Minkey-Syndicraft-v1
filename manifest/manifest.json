@@ -1,5 +1,5 @@
 {
-  "modpackVersion": "7.0.0",
+  "modpackVersion": "7.1.0",
   "minecraft": {
     "version": "1.20.1",
     "type": "release",
@@ -3229,6 +3229,30 @@
       "path": "mods/everycomp-1.20-2.9.33-fabric.jar",
       "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/DEHUkPCF/everycomp-1.20-2.9.33-fabric.jar",
       "sha1": "3d1e536f92399347c8b37039b01fd6679a3ff03f"
+    },
+    {
+      "name": "FTB Library",
+      "path": "mods/ftb-library-fabric-2001.2.12.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/ftb-library-fabric-2001.2.12.jar",
+      "sha1": "974823aa0fcb3420cae1e7a0148469672d0bc186"
+    },
+    {
+      "name": "FTB Teams",
+      "path": "mods/ftb-teams-fabric-2001.3.2.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/ftb-teams-fabric-2001.3.2.jar",
+      "sha1": "fcfc1afb1aef5a7878f56a09868b9b6a74bf841b"
+    },
+    {
+      "name": "FTB Quests",
+      "path": "mods/ftb-quests-fabric-2001.4.18.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/ftb-quests-fabric-2001.4.18.jar",
+      "sha1": "22d2bd6481bf108e6d08ae03296392fec5195adc"
+    },
+    {
+      "name": "FTB XMod Compat",
+      "path": "mods/ftb-xmod-compat-fabric-2.1.3.jar",
+      "url": "https://raw.githubusercontent.com/Pab-69/Minkey-Syndicraft-v1/main/mods/ftb-xmod-compat-fabric-2.1.3.jar",
+      "sha1": "20ff2644eb3580563e9b47758487fed2686682f3"
     }
   ],
   "archives": [
